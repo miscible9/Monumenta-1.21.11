@@ -21,28 +21,176 @@
                                                                                                 {
                                                                                                     "when":  "1",
                                                                                                     "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_1_arrow"
+                                                                                                                  "type":  "minecraft:condition",
+                                                                                                                  "property":  "minecraft:using_item",
+                                                                                                                  "on_false":  {
+                                                                                                                                   "type":  "minecraft:condition",
+                                                                                                                                   "property":  "minecraft:has_component",
+                                                                                                                                   "component":  "minecraft:charged_projectiles",
+                                                                                                                                   "on_false":  {
+                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_1_standby"
+                                                                                                                                                },
+                                                                                                                                   "on_true":  {
+                                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_1_arrow"
+                                                                                                                                               }
+                                                                                                                               },
+                                                                                                                  "on_true":  {
+                                                                                                                                  "type":  "minecraft:range_dispatch",
+                                                                                                                                  "property":  "minecraft:crossbow/pull",
+                                                                                                                                  "entries":  [
+                                                                                                                                                  {
+                                                                                                                                                      "threshold":  0.58,
+                                                                                                                                                      "model":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_1_standby"
+                                                                                                                                                                }
+                                                                                                                                                  },
+                                                                                                                                                  {
+                                                                                                                                                      "threshold":  1,
+                                                                                                                                                      "model":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_1_standby"
+                                                                                                                                                                }
+                                                                                                                                                  }
+                                                                                                                                              ],
+                                                                                                                                  "fallback":  {
+                                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_1_standby"
+                                                                                                                                               }
+                                                                                                                              }
                                                                                                               }
                                                                                                 },
                                                                                                 {
                                                                                                     "when":  "2",
                                                                                                     "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_2_arrow"
+                                                                                                                  "type":  "minecraft:condition",
+                                                                                                                  "property":  "minecraft:using_item",
+                                                                                                                  "on_false":  {
+                                                                                                                                   "type":  "minecraft:condition",
+                                                                                                                                   "property":  "minecraft:has_component",
+                                                                                                                                   "component":  "minecraft:charged_projectiles",
+                                                                                                                                   "on_false":  {
+                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_2_standby"
+                                                                                                                                                },
+                                                                                                                                   "on_true":  {
+                                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_2_arrow"
+                                                                                                                                               }
+                                                                                                                               },
+                                                                                                                  "on_true":  {
+                                                                                                                                  "type":  "minecraft:range_dispatch",
+                                                                                                                                  "property":  "minecraft:crossbow/pull",
+                                                                                                                                  "entries":  [
+                                                                                                                                                  {
+                                                                                                                                                      "threshold":  0.58,
+                                                                                                                                                      "model":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_2_standby"
+                                                                                                                                                                }
+                                                                                                                                                  },
+                                                                                                                                                  {
+                                                                                                                                                      "threshold":  1,
+                                                                                                                                                      "model":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_2_standby"
+                                                                                                                                                                }
+                                                                                                                                                  }
+                                                                                                                                              ],
+                                                                                                                                  "fallback":  {
+                                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_2_standby"
+                                                                                                                                               }
+                                                                                                                              }
                                                                                                               }
                                                                                                 },
                                                                                                 {
                                                                                                     "when":  "3",
                                                                                                     "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3_arrow"
+                                                                                                                  "type":  "minecraft:condition",
+                                                                                                                  "property":  "minecraft:using_item",
+                                                                                                                  "on_false":  {
+                                                                                                                                   "type":  "minecraft:condition",
+                                                                                                                                   "property":  "minecraft:has_component",
+                                                                                                                                   "component":  "minecraft:charged_projectiles",
+                                                                                                                                   "on_false":  {
+                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3_standby"
+                                                                                                                                                },
+                                                                                                                                   "on_true":  {
+                                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3_arrow"
+                                                                                                                                               }
+                                                                                                                               },
+                                                                                                                  "on_true":  {
+                                                                                                                                  "type":  "minecraft:range_dispatch",
+                                                                                                                                  "property":  "minecraft:crossbow/pull",
+                                                                                                                                  "entries":  [
+                                                                                                                                                  {
+                                                                                                                                                      "threshold":  0.58,
+                                                                                                                                                      "model":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3_standby"
+                                                                                                                                                                }
+                                                                                                                                                  },
+                                                                                                                                                  {
+                                                                                                                                                      "threshold":  1,
+                                                                                                                                                      "model":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3_standby"
+                                                                                                                                                                }
+                                                                                                                                                  }
+                                                                                                                                              ],
+                                                                                                                                  "fallback":  {
+                                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3_standby"
+                                                                                                                                               }
+                                                                                                                              }
                                                                                                               }
                                                                                                 }
                                                                                             ],
                                                                                   "fallback":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow"
+                                                                                                   "type":  "minecraft:condition",
+                                                                                                   "property":  "minecraft:using_item",
+                                                                                                   "on_false":  {
+                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                    "property":  "minecraft:has_component",
+                                                                                                                    "component":  "minecraft:charged_projectiles",
+                                                                                                                    "on_false":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_standby"
+                                                                                                                                 },
+                                                                                                                    "on_true":  {
+                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow"
+                                                                                                                                }
+                                                                                                                },
+                                                                                                   "on_true":  {
+                                                                                                                   "type":  "minecraft:range_dispatch",
+                                                                                                                   "property":  "minecraft:crossbow/pull",
+                                                                                                                   "entries":  [
+                                                                                                                                   {
+                                                                                                                                       "threshold":  0.58,
+                                                                                                                                       "model":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_pulling_1"
+                                                                                                                                                 }
+                                                                                                                                   },
+                                                                                                                                   {
+                                                                                                                                       "threshold":  1,
+                                                                                                                                       "model":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_pulling_2"
+                                                                                                                                                 }
+                                                                                                                                   }
+                                                                                                                               ],
+                                                                                                                   "fallback":  {
+                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_pulling_0"
+                                                                                                                                }
+                                                                                                               }
                                                                                                }
                                                                               }
                                                                 }
@@ -71,28 +219,176 @@
                                                                                                                  {
                                                                                                                      "when":  "1",
                                                                                                                      "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_1_arrow"
+                                                                                                                                   "type":  "minecraft:condition",
+                                                                                                                                   "property":  "minecraft:using_item",
+                                                                                                                                   "on_false":  {
+                                                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                                                    "property":  "minecraft:has_component",
+                                                                                                                                                    "component":  "minecraft:charged_projectiles",
+                                                                                                                                                    "on_false":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_1_standby"
+                                                                                                                                                                 },
+                                                                                                                                                    "on_true":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_1_arrow"
+                                                                                                                                                                }
+                                                                                                                                                },
+                                                                                                                                   "on_true":  {
+                                                                                                                                                   "type":  "minecraft:range_dispatch",
+                                                                                                                                                   "property":  "minecraft:crossbow/pull",
+                                                                                                                                                   "entries":  [
+                                                                                                                                                                   {
+                                                                                                                                                                       "threshold":  0.58,
+                                                                                                                                                                       "model":  {
+                                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_1_standby"
+                                                                                                                                                                                 }
+                                                                                                                                                                   },
+                                                                                                                                                                   {
+                                                                                                                                                                       "threshold":  1,
+                                                                                                                                                                       "model":  {
+                                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_1_standby"
+                                                                                                                                                                                 }
+                                                                                                                                                                   }
+                                                                                                                                                               ],
+                                                                                                                                                   "fallback":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_1_standby"
+                                                                                                                                                                }
+                                                                                                                                               }
                                                                                                                                }
                                                                                                                  },
                                                                                                                  {
                                                                                                                      "when":  "2",
                                                                                                                      "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_2_arrow"
+                                                                                                                                   "type":  "minecraft:condition",
+                                                                                                                                   "property":  "minecraft:using_item",
+                                                                                                                                   "on_false":  {
+                                                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                                                    "property":  "minecraft:has_component",
+                                                                                                                                                    "component":  "minecraft:charged_projectiles",
+                                                                                                                                                    "on_false":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_2_standby"
+                                                                                                                                                                 },
+                                                                                                                                                    "on_true":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_2_arrow"
+                                                                                                                                                                }
+                                                                                                                                                },
+                                                                                                                                   "on_true":  {
+                                                                                                                                                   "type":  "minecraft:range_dispatch",
+                                                                                                                                                   "property":  "minecraft:crossbow/pull",
+                                                                                                                                                   "entries":  [
+                                                                                                                                                                   {
+                                                                                                                                                                       "threshold":  0.58,
+                                                                                                                                                                       "model":  {
+                                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_2_standby"
+                                                                                                                                                                                 }
+                                                                                                                                                                   },
+                                                                                                                                                                   {
+                                                                                                                                                                       "threshold":  1,
+                                                                                                                                                                       "model":  {
+                                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_2_standby"
+                                                                                                                                                                                 }
+                                                                                                                                                                   }
+                                                                                                                                                               ],
+                                                                                                                                                   "fallback":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_2_standby"
+                                                                                                                                                                }
+                                                                                                                                               }
                                                                                                                                }
                                                                                                                  },
                                                                                                                  {
                                                                                                                      "when":  "3",
                                                                                                                      "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3_arrow"
+                                                                                                                                   "type":  "minecraft:condition",
+                                                                                                                                   "property":  "minecraft:using_item",
+                                                                                                                                   "on_false":  {
+                                                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                                                    "property":  "minecraft:has_component",
+                                                                                                                                                    "component":  "minecraft:charged_projectiles",
+                                                                                                                                                    "on_false":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3_standby"
+                                                                                                                                                                 },
+                                                                                                                                                    "on_true":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3_arrow"
+                                                                                                                                                                }
+                                                                                                                                                },
+                                                                                                                                   "on_true":  {
+                                                                                                                                                   "type":  "minecraft:range_dispatch",
+                                                                                                                                                   "property":  "minecraft:crossbow/pull",
+                                                                                                                                                   "entries":  [
+                                                                                                                                                                   {
+                                                                                                                                                                       "threshold":  0.58,
+                                                                                                                                                                       "model":  {
+                                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3_standby"
+                                                                                                                                                                                 }
+                                                                                                                                                                   },
+                                                                                                                                                                   {
+                                                                                                                                                                       "threshold":  1,
+                                                                                                                                                                       "model":  {
+                                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3_standby"
+                                                                                                                                                                                 }
+                                                                                                                                                                   }
+                                                                                                                                                               ],
+                                                                                                                                                   "fallback":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3_standby"
+                                                                                                                                                                }
+                                                                                                                                               }
                                                                                                                                }
                                                                                                                  }
                                                                                                              ],
                                                                                                    "fallback":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow"
+                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                    "property":  "minecraft:using_item",
+                                                                                                                    "on_false":  {
+                                                                                                                                     "type":  "minecraft:condition",
+                                                                                                                                     "property":  "minecraft:has_component",
+                                                                                                                                     "component":  "minecraft:charged_projectiles",
+                                                                                                                                     "on_false":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_standby"
+                                                                                                                                                  },
+                                                                                                                                     "on_true":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow"
+                                                                                                                                                 }
+                                                                                                                                 },
+                                                                                                                    "on_true":  {
+                                                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                                                    "property":  "minecraft:crossbow/pull",
+                                                                                                                                    "entries":  [
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.58,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_pulling_1"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  1,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_pulling_2"
+                                                                                                                                                                  }
+                                                                                                                                                    }
+                                                                                                                                                ],
+                                                                                                                                    "fallback":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_pulling_0"
+                                                                                                                                                 }
+                                                                                                                                }
                                                                                                                 }
                                                                                                }
                                                                                  }
@@ -339,8 +635,45 @@
                                                                 {
                                                                     "when":  "Shadowstone Ballista",
                                                                     "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_shadowstone_ballista/manmonkes_shadowstone_ballista_arrow"
+                                                                                  "type":  "minecraft:condition",
+                                                                                  "property":  "minecraft:using_item",
+                                                                                  "on_false":  {
+                                                                                                   "type":  "minecraft:condition",
+                                                                                                   "property":  "minecraft:has_component",
+                                                                                                   "component":  "minecraft:charged_projectiles",
+                                                                                                   "on_false":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_shadowstone_ballista/manmonkes_shadowstone_ballista"
+                                                                                                                },
+                                                                                                   "on_true":  {
+                                                                                                                   "type":  "minecraft:model",
+                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_shadowstone_ballista/manmonkes_shadowstone_ballista_arrow"
+                                                                                                               }
+                                                                                               },
+                                                                                  "on_true":  {
+                                                                                                  "type":  "minecraft:range_dispatch",
+                                                                                                  "property":  "minecraft:crossbow/pull",
+                                                                                                  "entries":  [
+                                                                                                                  {
+                                                                                                                      "threshold":  0.58,
+                                                                                                                      "model":  {
+                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_shadowstone_ballista/manmonkes_shadowstone_ballista_pulling_1"
+                                                                                                                                }
+                                                                                                                  },
+                                                                                                                  {
+                                                                                                                      "threshold":  1,
+                                                                                                                      "model":  {
+                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_shadowstone_ballista/manmonkes_shadowstone_ballista_pulling_2"
+                                                                                                                                }
+                                                                                                                  }
+                                                                                                              ],
+                                                                                                  "fallback":  {
+                                                                                                                   "type":  "minecraft:model",
+                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_shadowstone_ballista/manmonkes_shadowstone_ballista_pulling_0"
+                                                                                                               }
+                                                                                              }
                                                                               }
                                                                 }
                                                             ],
@@ -361,8 +694,45 @@
                                                                                  {
                                                                                      "when":  "Shadowstone Ballista",
                                                                                      "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_shadowstone_ballista/manmonkes_shadowstone_ballista_arrow"
+                                                                                                   "type":  "minecraft:condition",
+                                                                                                   "property":  "minecraft:using_item",
+                                                                                                   "on_false":  {
+                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                    "property":  "minecraft:has_component",
+                                                                                                                    "component":  "minecraft:charged_projectiles",
+                                                                                                                    "on_false":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_shadowstone_ballista/manmonkes_shadowstone_ballista"
+                                                                                                                                 },
+                                                                                                                    "on_true":  {
+                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_shadowstone_ballista/manmonkes_shadowstone_ballista_arrow"
+                                                                                                                                }
+                                                                                                                },
+                                                                                                   "on_true":  {
+                                                                                                                   "type":  "minecraft:range_dispatch",
+                                                                                                                   "property":  "minecraft:crossbow/pull",
+                                                                                                                   "entries":  [
+                                                                                                                                   {
+                                                                                                                                       "threshold":  0.58,
+                                                                                                                                       "model":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_shadowstone_ballista/manmonkes_shadowstone_ballista_pulling_1"
+                                                                                                                                                 }
+                                                                                                                                   },
+                                                                                                                                   {
+                                                                                                                                       "threshold":  1,
+                                                                                                                                       "model":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_shadowstone_ballista/manmonkes_shadowstone_ballista_pulling_2"
+                                                                                                                                                 }
+                                                                                                                                   }
+                                                                                                                               ],
+                                                                                                                   "fallback":  {
+                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_shadowstone_ballista/manmonkes_shadowstone_ballista_pulling_0"
+                                                                                                                                }
+                                                                                                               }
                                                                                                }
                                                                                  }
                                                                              ],
@@ -615,28 +985,176 @@
                                                                                                 {
                                                                                                     "when":  "1",
                                                                                                     "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_1_arrow"
+                                                                                                                  "type":  "minecraft:condition",
+                                                                                                                  "property":  "minecraft:using_item",
+                                                                                                                  "on_false":  {
+                                                                                                                                   "type":  "minecraft:condition",
+                                                                                                                                   "property":  "minecraft:has_component",
+                                                                                                                                   "component":  "minecraft:charged_projectiles",
+                                                                                                                                   "on_false":  {
+                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_1_standby"
+                                                                                                                                                },
+                                                                                                                                   "on_true":  {
+                                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_1_arrow"
+                                                                                                                                               }
+                                                                                                                               },
+                                                                                                                  "on_true":  {
+                                                                                                                                  "type":  "minecraft:range_dispatch",
+                                                                                                                                  "property":  "minecraft:crossbow/pull",
+                                                                                                                                  "entries":  [
+                                                                                                                                                  {
+                                                                                                                                                      "threshold":  0.58,
+                                                                                                                                                      "model":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_1_standby"
+                                                                                                                                                                }
+                                                                                                                                                  },
+                                                                                                                                                  {
+                                                                                                                                                      "threshold":  1,
+                                                                                                                                                      "model":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_1_standby"
+                                                                                                                                                                }
+                                                                                                                                                  }
+                                                                                                                                              ],
+                                                                                                                                  "fallback":  {
+                                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_1_standby"
+                                                                                                                                               }
+                                                                                                                              }
                                                                                                               }
                                                                                                 },
                                                                                                 {
                                                                                                     "when":  "2",
                                                                                                     "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_2_arrow"
+                                                                                                                  "type":  "minecraft:condition",
+                                                                                                                  "property":  "minecraft:using_item",
+                                                                                                                  "on_false":  {
+                                                                                                                                   "type":  "minecraft:condition",
+                                                                                                                                   "property":  "minecraft:has_component",
+                                                                                                                                   "component":  "minecraft:charged_projectiles",
+                                                                                                                                   "on_false":  {
+                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_2_standby"
+                                                                                                                                                },
+                                                                                                                                   "on_true":  {
+                                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_2_arrow"
+                                                                                                                                               }
+                                                                                                                               },
+                                                                                                                  "on_true":  {
+                                                                                                                                  "type":  "minecraft:range_dispatch",
+                                                                                                                                  "property":  "minecraft:crossbow/pull",
+                                                                                                                                  "entries":  [
+                                                                                                                                                  {
+                                                                                                                                                      "threshold":  0.58,
+                                                                                                                                                      "model":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_2_standby"
+                                                                                                                                                                }
+                                                                                                                                                  },
+                                                                                                                                                  {
+                                                                                                                                                      "threshold":  1,
+                                                                                                                                                      "model":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_2_standby"
+                                                                                                                                                                }
+                                                                                                                                                  }
+                                                                                                                                              ],
+                                                                                                                                  "fallback":  {
+                                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_2_standby"
+                                                                                                                                               }
+                                                                                                                              }
                                                                                                               }
                                                                                                 },
                                                                                                 {
                                                                                                     "when":  "3",
                                                                                                     "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_3_arrow"
+                                                                                                                  "type":  "minecraft:condition",
+                                                                                                                  "property":  "minecraft:using_item",
+                                                                                                                  "on_false":  {
+                                                                                                                                   "type":  "minecraft:condition",
+                                                                                                                                   "property":  "minecraft:has_component",
+                                                                                                                                   "component":  "minecraft:charged_projectiles",
+                                                                                                                                   "on_false":  {
+                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_3_standby"
+                                                                                                                                                },
+                                                                                                                                   "on_true":  {
+                                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_3_arrow"
+                                                                                                                                               }
+                                                                                                                               },
+                                                                                                                  "on_true":  {
+                                                                                                                                  "type":  "minecraft:range_dispatch",
+                                                                                                                                  "property":  "minecraft:crossbow/pull",
+                                                                                                                                  "entries":  [
+                                                                                                                                                  {
+                                                                                                                                                      "threshold":  0.58,
+                                                                                                                                                      "model":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_3_standby"
+                                                                                                                                                                }
+                                                                                                                                                  },
+                                                                                                                                                  {
+                                                                                                                                                      "threshold":  1,
+                                                                                                                                                      "model":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_3_standby"
+                                                                                                                                                                }
+                                                                                                                                                  }
+                                                                                                                                              ],
+                                                                                                                                  "fallback":  {
+                                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_3_standby"
+                                                                                                                                               }
+                                                                                                                              }
                                                                                                               }
                                                                                                 }
                                                                                             ],
                                                                                   "fallback":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_arrow"
+                                                                                                   "type":  "minecraft:condition",
+                                                                                                   "property":  "minecraft:using_item",
+                                                                                                   "on_false":  {
+                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                    "property":  "minecraft:has_component",
+                                                                                                                    "component":  "minecraft:charged_projectiles",
+                                                                                                                    "on_false":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_standby"
+                                                                                                                                 },
+                                                                                                                    "on_true":  {
+                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_arrow"
+                                                                                                                                }
+                                                                                                                },
+                                                                                                   "on_true":  {
+                                                                                                                   "type":  "minecraft:range_dispatch",
+                                                                                                                   "property":  "minecraft:crossbow/pull",
+                                                                                                                   "entries":  [
+                                                                                                                                   {
+                                                                                                                                       "threshold":  0.58,
+                                                                                                                                       "model":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_pulling_1"
+                                                                                                                                                 }
+                                                                                                                                   },
+                                                                                                                                   {
+                                                                                                                                       "threshold":  1,
+                                                                                                                                       "model":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_pulling_2"
+                                                                                                                                                 }
+                                                                                                                                   }
+                                                                                                                               ],
+                                                                                                                   "fallback":  {
+                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_pulling_0"
+                                                                                                                                }
+                                                                                                               }
                                                                                                }
                                                                               }
                                                                 }
@@ -665,28 +1183,176 @@
                                                                                                                  {
                                                                                                                      "when":  "1",
                                                                                                                      "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_1_arrow"
+                                                                                                                                   "type":  "minecraft:condition",
+                                                                                                                                   "property":  "minecraft:using_item",
+                                                                                                                                   "on_false":  {
+                                                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                                                    "property":  "minecraft:has_component",
+                                                                                                                                                    "component":  "minecraft:charged_projectiles",
+                                                                                                                                                    "on_false":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_1_standby"
+                                                                                                                                                                 },
+                                                                                                                                                    "on_true":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_1_arrow"
+                                                                                                                                                                }
+                                                                                                                                                },
+                                                                                                                                   "on_true":  {
+                                                                                                                                                   "type":  "minecraft:range_dispatch",
+                                                                                                                                                   "property":  "minecraft:crossbow/pull",
+                                                                                                                                                   "entries":  [
+                                                                                                                                                                   {
+                                                                                                                                                                       "threshold":  0.58,
+                                                                                                                                                                       "model":  {
+                                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_1_standby"
+                                                                                                                                                                                 }
+                                                                                                                                                                   },
+                                                                                                                                                                   {
+                                                                                                                                                                       "threshold":  1,
+                                                                                                                                                                       "model":  {
+                                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_1_standby"
+                                                                                                                                                                                 }
+                                                                                                                                                                   }
+                                                                                                                                                               ],
+                                                                                                                                                   "fallback":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_1_standby"
+                                                                                                                                                                }
+                                                                                                                                               }
                                                                                                                                }
                                                                                                                  },
                                                                                                                  {
                                                                                                                      "when":  "2",
                                                                                                                      "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_2_arrow"
+                                                                                                                                   "type":  "minecraft:condition",
+                                                                                                                                   "property":  "minecraft:using_item",
+                                                                                                                                   "on_false":  {
+                                                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                                                    "property":  "minecraft:has_component",
+                                                                                                                                                    "component":  "minecraft:charged_projectiles",
+                                                                                                                                                    "on_false":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_2_standby"
+                                                                                                                                                                 },
+                                                                                                                                                    "on_true":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_2_arrow"
+                                                                                                                                                                }
+                                                                                                                                                },
+                                                                                                                                   "on_true":  {
+                                                                                                                                                   "type":  "minecraft:range_dispatch",
+                                                                                                                                                   "property":  "minecraft:crossbow/pull",
+                                                                                                                                                   "entries":  [
+                                                                                                                                                                   {
+                                                                                                                                                                       "threshold":  0.58,
+                                                                                                                                                                       "model":  {
+                                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_2_standby"
+                                                                                                                                                                                 }
+                                                                                                                                                                   },
+                                                                                                                                                                   {
+                                                                                                                                                                       "threshold":  1,
+                                                                                                                                                                       "model":  {
+                                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_2_standby"
+                                                                                                                                                                                 }
+                                                                                                                                                                   }
+                                                                                                                                                               ],
+                                                                                                                                                   "fallback":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_2_standby"
+                                                                                                                                                                }
+                                                                                                                                               }
                                                                                                                                }
                                                                                                                  },
                                                                                                                  {
                                                                                                                      "when":  "3",
                                                                                                                      "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_3_arrow"
+                                                                                                                                   "type":  "minecraft:condition",
+                                                                                                                                   "property":  "minecraft:using_item",
+                                                                                                                                   "on_false":  {
+                                                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                                                    "property":  "minecraft:has_component",
+                                                                                                                                                    "component":  "minecraft:charged_projectiles",
+                                                                                                                                                    "on_false":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_3_standby"
+                                                                                                                                                                 },
+                                                                                                                                                    "on_true":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_3_arrow"
+                                                                                                                                                                }
+                                                                                                                                                },
+                                                                                                                                   "on_true":  {
+                                                                                                                                                   "type":  "minecraft:range_dispatch",
+                                                                                                                                                   "property":  "minecraft:crossbow/pull",
+                                                                                                                                                   "entries":  [
+                                                                                                                                                                   {
+                                                                                                                                                                       "threshold":  0.58,
+                                                                                                                                                                       "model":  {
+                                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_3_standby"
+                                                                                                                                                                                 }
+                                                                                                                                                                   },
+                                                                                                                                                                   {
+                                                                                                                                                                       "threshold":  1,
+                                                                                                                                                                       "model":  {
+                                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_3_standby"
+                                                                                                                                                                                 }
+                                                                                                                                                                   }
+                                                                                                                                                               ],
+                                                                                                                                                   "fallback":  {
+                                                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_3_standby"
+                                                                                                                                                                }
+                                                                                                                                               }
                                                                                                                                }
                                                                                                                  }
                                                                                                              ],
                                                                                                    "fallback":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_arrow"
+                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                    "property":  "minecraft:using_item",
+                                                                                                                    "on_false":  {
+                                                                                                                                     "type":  "minecraft:condition",
+                                                                                                                                     "property":  "minecraft:has_component",
+                                                                                                                                     "component":  "minecraft:charged_projectiles",
+                                                                                                                                     "on_false":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_standby"
+                                                                                                                                                  },
+                                                                                                                                     "on_true":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_arrow"
+                                                                                                                                                 }
+                                                                                                                                 },
+                                                                                                                    "on_true":  {
+                                                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                                                    "property":  "minecraft:crossbow/pull",
+                                                                                                                                    "entries":  [
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.58,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_pulling_1"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  1,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_pulling_2"
+                                                                                                                                                                  }
+                                                                                                                                                    }
+                                                                                                                                                ],
+                                                                                                                                    "fallback":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_pulling_0"
+                                                                                                                                                 }
+                                                                                                                                }
                                                                                                                 }
                                                                                                }
                                                                                  }
