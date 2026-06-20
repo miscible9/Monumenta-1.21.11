@@ -2,64 +2,786 @@
     "model":  {
                   "type":  "minecraft:select",
                   "property":  "monumenta:custom_data",
-                  "path":  "plain.display.Name",
-                  "fallback_paths":  [
-                                         "display.Name"
-                                     ],
-                  "matches":  [
-                                  {
-                                      "contains":  "Forgeflame Liquor",
-                                      "value":  "Forgeflame Liquor"
-                                  },
-                                  {
-                                      "contains":  "Mountain\u0027s Dew",
-                                      "value":  "Mountain\u0027s Dew"
-                                  },
-                                  {
-                                      "contains":  "Serebrian Godbrew",
-                                      "value":  "Serebrian Godbrew"
-                                  }
-                              ],
+                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
                   "cases":  [
                                 {
-                                    "when":  "Forgeflame Liquor",
+                                    "when":  "f055173c-1eea-40b0-b517-e2dd42ae5cdd",
                                     "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Mountain\u0027s Dew",
+                                                                      "value":  "Mountain\u0027s Dew"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Mountain\u0027s Dew",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/emmyyxoxo_mountains_dew/emmyyxoxo_mountains_dew_cooldown"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Forgeflame Liquor",
+                                                                                       "value":  "Forgeflame Liquor"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Mountain\u0027s Dew",
+                                                                                       "value":  "Mountain\u0027s Dew"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Serebrian Godbrew",
+                                                                                       "value":  "Serebrian Godbrew"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Forgeflame Liquor",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Mountain\u0027s Dew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Serebrian Godbrew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Mountain\u0027s Dew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Forgeflame Liquor",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Serebrian Godbrew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/glass_bottle"
+                                                                                                 }
+                                                                                }
+                                                               }
                                               }
                                 },
                                 {
-                                    "when":  "Mountain\u0027s Dew",
+                                    "when":  "75020851-9667-4af8-aa83-895e516e6c73",
                                     "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Mountain\u0027s Dew",
+                                                                      "value":  "Mountain\u0027s Dew"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Mountain\u0027s Dew",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/felinkaas_mountains_dew/felinkaas_mountains_dew_cooldown"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Forgeflame Liquor",
+                                                                                       "value":  "Forgeflame Liquor"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Mountain\u0027s Dew",
+                                                                                       "value":  "Mountain\u0027s Dew"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Serebrian Godbrew",
+                                                                                       "value":  "Serebrian Godbrew"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Forgeflame Liquor",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Mountain\u0027s Dew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Serebrian Godbrew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Mountain\u0027s Dew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Forgeflame Liquor",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Serebrian Godbrew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/glass_bottle"
+                                                                                                 }
+                                                                                }
+                                                               }
                                               }
                                 },
                                 {
-                                    "when":  "Serebrian Godbrew",
+                                    "when":  "d3ec9f37-c765-48cb-b8b9-c43d0b801b9d",
                                     "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Forgeflame Liquor",
+                                                                      "value":  "Forgeflame Liquor"
+                                                                  },
+                                                                  {
+                                                                      "contains":  "Mountain\u0027s Dew",
+                                                                      "value":  "Mountain\u0027s Dew"
+                                                                  },
+                                                                  {
+                                                                      "contains":  "Serebrian Godbrew",
+                                                                      "value":  "Serebrian Godbrew"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Forgeflame Liquor",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/memelord1625s_forgeflame_liquor/memelord1625s_forgeflame_liquor_cooldown"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "Mountain\u0027s Dew",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/memelord1625s_mountains_dew/memelord1625s_mountains_dew_cooldown"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "Serebrian Godbrew",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/memelord1625s_serebrian_godbrew/memelord1625s_serebrian_godbrew_cooldown"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Forgeflame Liquor",
+                                                                                       "value":  "Forgeflame Liquor"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Mountain\u0027s Dew",
+                                                                                       "value":  "Mountain\u0027s Dew"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Serebrian Godbrew",
+                                                                                       "value":  "Serebrian Godbrew"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Forgeflame Liquor",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Mountain\u0027s Dew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Serebrian Godbrew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Mountain\u0027s Dew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Forgeflame Liquor",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Serebrian Godbrew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/glass_bottle"
+                                                                                                 }
+                                                                                }
+                                                               }
+                                              }
+                                },
+                                {
+                                    "when":  "ebe798c5-f94d-4b5a-af35-00af435226af",
+                                    "model":  {
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Serebrian Godbrew",
+                                                                      "value":  "Serebrian Godbrew"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Serebrian Godbrew",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/paperboxs_serebrian_godbrew/paperboxs_serebrian_godbrew_cooldown"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Forgeflame Liquor",
+                                                                                       "value":  "Forgeflame Liquor"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Mountain\u0027s Dew",
+                                                                                       "value":  "Mountain\u0027s Dew"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Serebrian Godbrew",
+                                                                                       "value":  "Serebrian Godbrew"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Forgeflame Liquor",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Mountain\u0027s Dew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Serebrian Godbrew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Mountain\u0027s Dew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Forgeflame Liquor",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Serebrian Godbrew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/glass_bottle"
+                                                                                                 }
+                                                                                }
+                                                               }
+                                              }
+                                },
+                                {
+                                    "when":  "7dc9f5e5-3c34-45e0-a473-956f2ad1a5f4",
+                                    "model":  {
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Forgeflame Liquor",
+                                                                      "value":  "Forgeflame Liquor"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Forgeflame Liquor",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/qwq_yingbing_forgeflame_liquor/qwq_yingbing_forgeflame_liquor_cooldown"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Forgeflame Liquor",
+                                                                                       "value":  "Forgeflame Liquor"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Mountain\u0027s Dew",
+                                                                                       "value":  "Mountain\u0027s Dew"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Serebrian Godbrew",
+                                                                                       "value":  "Serebrian Godbrew"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Forgeflame Liquor",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Mountain\u0027s Dew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Serebrian Godbrew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Mountain\u0027s Dew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Forgeflame Liquor",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Serebrian Godbrew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/glass_bottle"
+                                                                                                 }
+                                                                                }
+                                                               }
+                                              }
+                                },
+                                {
+                                    "when":  "13ac1c8f-bdf4-4d8b-ba62-66ade197d031",
+                                    "model":  {
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Forgeflame Liquor",
+                                                                      "value":  "Forgeflame Liquor"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Forgeflame Liquor",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/spy21dds_forgeflame_liquor/spy21dds_forgeflame_liquor_cooldown"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Forgeflame Liquor",
+                                                                                       "value":  "Forgeflame Liquor"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Mountain\u0027s Dew",
+                                                                                       "value":  "Mountain\u0027s Dew"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Serebrian Godbrew",
+                                                                                       "value":  "Serebrian Godbrew"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Forgeflame Liquor",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Mountain\u0027s Dew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Serebrian Godbrew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Mountain\u0027s Dew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Forgeflame Liquor",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Serebrian Godbrew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/glass_bottle"
+                                                                                                 }
+                                                                                }
+                                                               }
+                                              }
+                                },
+                                {
+                                    "when":  "0d562c37-795c-41d4-90e5-7beb4fe7c8aa",
+                                    "model":  {
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Forgeflame Liquor",
+                                                                      "value":  "Forgeflame Liquor"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Forgeflame Liquor",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/suscatha_forgeflame_liquor/suscatha_forgeflame_liquor"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Forgeflame Liquor",
+                                                                                       "value":  "Forgeflame Liquor"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Mountain\u0027s Dew",
+                                                                                       "value":  "Mountain\u0027s Dew"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Serebrian Godbrew",
+                                                                                       "value":  "Serebrian Godbrew"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Forgeflame Liquor",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Mountain\u0027s Dew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Serebrian Godbrew",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Mountain\u0027s Dew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Forgeflame Liquor",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Serebrian Godbrew",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/glass_bottle"
+                                                                                                 }
+                                                                                }
+                                                               }
                                               }
                                 }
                             ],
                   "fallback":  {
                                    "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
+                                   "property":  "monumenta:custom_data",
+                                   "path":  "plain.display.Name",
+                                   "fallback_paths":  [
+                                                          "display.Name"
+                                                      ],
+                                   "matches":  [
+                                                   {
+                                                       "contains":  "Forgeflame Liquor",
+                                                       "value":  "Forgeflame Liquor"
+                                                   },
+                                                   {
+                                                       "contains":  "Mountain\u0027s Dew",
+                                                       "value":  "Mountain\u0027s Dew"
+                                                   },
+                                                   {
+                                                       "contains":  "Serebrian Godbrew",
+                                                       "value":  "Serebrian Godbrew"
+                                                   }
+                                               ],
                                    "cases":  [
-                                                 {
-                                                     "when":  "Mountain\u0027s Dew",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
-                                                               }
-                                                 },
                                                  {
                                                      "when":  "Forgeflame Liquor",
                                                      "model":  {
                                                                    "type":  "minecraft:model",
                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Mountain\u0027s Dew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
                                                                }
                                                  },
                                                  {
@@ -71,8 +793,36 @@
                                                  }
                                              ],
                                    "fallback":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "minecraft:item/glass_bottle"
+                                                    "type":  "minecraft:select",
+                                                    "property":  "minecraft:component",
+                                                    "component":  "minecraft:custom_name",
+                                                    "cases":  [
+                                                                  {
+                                                                      "when":  "Mountain\u0027s Dew",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew_cooldown"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Forgeflame Liquor",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Serebrian Godbrew",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                                                }
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:model",
+                                                                     "model":  "minecraft:item/glass_bottle"
+                                                                 }
                                                 }
                                }
               },

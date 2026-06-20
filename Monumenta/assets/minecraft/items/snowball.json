@@ -1,54 +1,219 @@
 ﻿{
     "model":  {
                   "type":  "minecraft:select",
-                  "property":  "minecraft:component",
-                  "component":  "minecraft:custom_name",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
                   "cases":  [
                                 {
-                                    "when":  "Hypersonic Screwdriver",
+                                    "when":  "6054c85b-c331-42d1-8900-93428702a26c",
                                     "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/hypersonic_screwdriver/hypersonic_screwdriver"
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Silverscale Razor",
+                                                                      "value":  "Silverscale Razor"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Silverscale Razor",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/nipnops_silverscale_razor/nip_nops_silverscale_razor"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "minecraft:component",
+                                                                   "component":  "minecraft:custom_name",
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Hypersonic Screwdriver",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/hypersonic_screwdriver/hypersonic_screwdriver"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Portal Core",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/portal/portal_core/portal_core"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Silverscale Razor",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/starbound_sanctuary/silverscale_razor/silverscale_razor"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Ice Lance",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/frostborn/ice_lance/ice_lance"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "Gui.texture",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Blizzard",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/mage/skills/blizzard"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/snowball"
+                                                                                                 }
+                                                                                }
+                                                               }
                                               }
                                 },
                                 {
-                                    "when":  "Portal Core",
+                                    "when":  "f309f1a6-9440-4b18-adea-cab20217eb52",
                                     "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/portal/portal_core/portal_core"
-                                              }
-                                },
-                                {
-                                    "when":  "Silverscale Razor",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/starbound_sanctuary/silverscale_razor/silverscale_razor"
-                                              }
-                                },
-                                {
-                                    "when":  "Ice Lance",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/monumenta/gui/depths/frostborn/ice_lance/ice_lance"
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Versatile Vase",
+                                                                      "value":  "Versatile Vase"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Versatile Vase",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/tabyco_versatile_vase/tabyco_versatile_vase"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "minecraft:component",
+                                                                   "component":  "minecraft:custom_name",
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Hypersonic Screwdriver",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/hypersonic_screwdriver/hypersonic_screwdriver"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Portal Core",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/portal/portal_core/portal_core"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Silverscale Razor",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/starbound_sanctuary/silverscale_razor/silverscale_razor"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Ice Lance",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/frostborn/ice_lance/ice_lance"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "Gui.texture",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Blizzard",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/mage/skills/blizzard"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/snowball"
+                                                                                                 }
+                                                                                }
+                                                               }
                                               }
                                 }
                             ],
                   "fallback":  {
                                    "type":  "minecraft:select",
-                                   "property":  "monumenta:custom_data",
-                                   "path":  "Gui.texture",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
                                    "cases":  [
                                                  {
-                                                     "when":  "Blizzard",
+                                                     "when":  "Hypersonic Screwdriver",
                                                      "model":  {
                                                                    "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/mage/skills/blizzard"
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/hypersonic_screwdriver/hypersonic_screwdriver"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Portal Core",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/portal/portal_core/portal_core"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Silverscale Razor",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/starbound_sanctuary/silverscale_razor/silverscale_razor"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Ice Lance",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/frostborn/ice_lance/ice_lance"
                                                                }
                                                  }
                                              ],
                                    "fallback":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "minecraft:item/snowball"
+                                                    "type":  "minecraft:select",
+                                                    "property":  "monumenta:custom_data",
+                                                    "path":  "Gui.texture",
+                                                    "cases":  [
+                                                                  {
+                                                                      "when":  "Blizzard",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/mage/skills/blizzard"
+                                                                                }
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:model",
+                                                                     "model":  "minecraft:item/snowball"
+                                                                 }
                                                 }
                                }
               },

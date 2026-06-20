@@ -1,7 +1,44 @@
 ﻿{
     "model":  {
-                  "type":  "minecraft:model",
-                  "model":  "minecraft:item/cooked_salmon"
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+                  "cases":  [
+                                {
+                                    "when":  "3c655e0f-f652-4bdd-9d8d-5df8489472c9",
+                                    "model":  {
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Fruits of the Catch",
+                                                                      "value":  "Fruits of the Catch"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Fruits of the Catch",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/darwin_arrowoods_fruits_of_the_catch/darwin_arrowoods_fruits_of_the_catch"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "minecraft:item/cooked_salmon"
+                                                               }
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/cooked_salmon"
+                               }
               },
     "oversized_in_gui":  true
 }

@@ -2,390 +2,612 @@
     "model":  {
                   "type":  "minecraft:select",
                   "property":  "monumenta:custom_data",
-                  "path":  "plain.display.Name",
-                  "fallback_paths":  [
-                                         "display.Name"
-                                     ],
-                  "matches":  [
-                                  {
-                                      "contains":  "Scout (No Specialization)",
-                                      "value":  "Scout (No Specialization)"
-                                  },
-                                  {
-                                      "contains":  "Scout Class Skills",
-                                      "value":  "Scout Class Skills"
-                                  },
-                                  {
-                                      "contains":  "Scout (Hunter)",
-                                      "value":  "Scout (Hunter)"
-                                  },
-                                  {
-                                      "contains":  "Scout (Ranger)",
-                                      "value":  "Scout (Ranger)"
-                                  },
-                                  {
-                                      "contains":  "Scout",
-                                      "value":  "Scout"
-                                  },
-                                  {
-                                      "contains":  "Roar of the Valley",
-                                      "value":  "Roar of the Valley"
-                                  }
-                              ],
+                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
                   "cases":  [
                                 {
-                                    "when":  "Scout",
+                                    "when":  "b8e3615f-9bc2-4f6d-b22c-9888c4ec2955",
                                     "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout"
-                                              }
-                                },
-                                {
-                                    "when":  "Scout (Hunter)",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/scout/hunter2"
-                                              }
-                                },
-                                {
-                                    "when":  "Scout (No Specialization)",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout2"
-                                              }
-                                },
-                                {
-                                    "when":  "Scout (Ranger)",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/scout/ranger2"
-                                              }
-                                },
-                                {
-                                    "when":  "Scout Class Skills",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout"
-                                              }
-                                },
-                                {
-                                    "when":  "Roar of the Valley",
-                                    "model":  {
-                                                  "type":  "minecraft:condition",
-                                                  "property":  "minecraft:using_item",
-                                                  "on_false":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley"
-                                                               },
-                                                  "on_true":  {
-                                                                  "type":  "minecraft:range_dispatch",
-                                                                  "property":  "minecraft:use_duration",
-                                                                  "scale":  0.05,
-                                                                  "entries":  [
-                                                                                  {
-                                                                                      "threshold":  0.35,
-                                                                                      "model":  {
-                                                                                                    "type":  "minecraft:model",
-                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_1"
-                                                                                                }
-                                                                                  },
-                                                                                  {
-                                                                                      "threshold":  0.55,
-                                                                                      "model":  {
-                                                                                                    "type":  "minecraft:model",
-                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_2"
-                                                                                                }
-                                                                                  },
-                                                                                  {
-                                                                                      "threshold":  0.75,
-                                                                                      "model":  {
-                                                                                                    "type":  "minecraft:model",
-                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_3"
-                                                                                                }
-                                                                                  },
-                                                                                  {
-                                                                                      "threshold":  0.95,
-                                                                                      "model":  {
-                                                                                                    "type":  "minecraft:model",
-                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_4"
-                                                                                                }
-                                                                                  }
-                                                                              ],
-                                                                  "fallback":  {
-                                                                                   "type":  "minecraft:model",
-                                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_0"
-                                                                               }
-                                                              }
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Word of the Architect",
+                                                                      "value":  "Word of the Architect"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Word of the Architect",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/klaetius_wota/klaetius_wota"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Scout (No Specialization)",
+                                                                                       "value":  "Scout (No Specialization)"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Scout Class Skills",
+                                                                                       "value":  "Scout Class Skills"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Scout (Hunter)",
+                                                                                       "value":  "Scout (Hunter)"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Scout (Ranger)",
+                                                                                       "value":  "Scout (Ranger)"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Scout",
+                                                                                       "value":  "Scout"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Roar of the Valley",
+                                                                                       "value":  "Roar of the Valley"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Scout",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Scout (Hunter)",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/hunter2"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Scout (No Specialization)",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout2"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Scout (Ranger)",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/ranger2"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Scout Class Skills",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Roar of the Valley",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:condition",
+                                                                                                   "property":  "minecraft:using_item",
+                                                                                                   "on_false":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley"
+                                                                                                                },
+                                                                                                   "on_true":  {
+                                                                                                                   "type":  "minecraft:range_dispatch",
+                                                                                                                   "property":  "minecraft:use_duration",
+                                                                                                                   "scale":  0.05,
+                                                                                                                   "entries":  [
+                                                                                                                                   {
+                                                                                                                                       "threshold":  0.35,
+                                                                                                                                       "model":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_1"
+                                                                                                                                                 }
+                                                                                                                                   },
+                                                                                                                                   {
+                                                                                                                                       "threshold":  0.55,
+                                                                                                                                       "model":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_2"
+                                                                                                                                                 }
+                                                                                                                                   },
+                                                                                                                                   {
+                                                                                                                                       "threshold":  0.75,
+                                                                                                                                       "model":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_3"
+                                                                                                                                                 }
+                                                                                                                                   },
+                                                                                                                                   {
+                                                                                                                                       "threshold":  0.95,
+                                                                                                                                       "model":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_4"
+                                                                                                                                                 }
+                                                                                                                                   }
+                                                                                                                               ],
+                                                                                                                   "fallback":  {
+                                                                                                                                    "type":  "minecraft:model",
+                                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_0"
+                                                                                                                                }
+                                                                                                               }
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Projectile Mastery",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/steelsage/projectile_mastery"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Mechanized Pipepuncher",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                    "property":  "minecraft:using_item",
+                                                                                                                    "on_false":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher"
+                                                                                                                                 },
+                                                                                                                    "on_true":  {
+                                                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                                                    "property":  "minecraft:use_duration",
+                                                                                                                                    "scale":  0.05,
+                                                                                                                                    "entries":  [
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.35,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_1"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.55,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_2"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.75,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_3"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.95,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_4"
+                                                                                                                                                                  }
+                                                                                                                                                    }
+                                                                                                                                                ],
+                                                                                                                                    "fallback":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_0"
+                                                                                                                                                 }
+                                                                                                                                }
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Death\u0027s Gaze",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                    "property":  "minecraft:using_item",
+                                                                                                                    "on_false":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze"
+                                                                                                                                 },
+                                                                                                                    "on_true":  {
+                                                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                                                    "property":  "minecraft:use_duration",
+                                                                                                                                    "scale":  0.05,
+                                                                                                                                    "entries":  [
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.35,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_1"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.55,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_2"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.75,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_3"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.95,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_4"
+                                                                                                                                                                  }
+                                                                                                                                                    }
+                                                                                                                                                ],
+                                                                                                                                    "fallback":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_0"
+                                                                                                                                                 }
+                                                                                                                                }
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Wind\u0027s Gaze",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                    "property":  "minecraft:using_item",
+                                                                                                                    "on_false":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze"
+                                                                                                                                 },
+                                                                                                                    "on_true":  {
+                                                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                                                    "property":  "minecraft:use_duration",
+                                                                                                                                    "scale":  0.05,
+                                                                                                                                    "entries":  [
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.35,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_1"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.55,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_2"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.75,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_3"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.95,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_4"
+                                                                                                                                                                  }
+                                                                                                                                                    }
+                                                                                                                                                ],
+                                                                                                                                    "fallback":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_0"
+                                                                                                                                                 }
+                                                                                                                                }
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Mycelian Crescent",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                    "property":  "minecraft:using_item",
+                                                                                                                    "on_false":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent"
+                                                                                                                                 },
+                                                                                                                    "on_true":  {
+                                                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                                                    "property":  "minecraft:use_duration",
+                                                                                                                                    "scale":  0.05,
+                                                                                                                                    "entries":  [
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.35,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_1"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.55,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_2"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.75,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_3"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.95,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_4"
+                                                                                                                                                                  }
+                                                                                                                                                    }
+                                                                                                                                                ],
+                                                                                                                                    "fallback":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_0"
+                                                                                                                                                 }
+                                                                                                                                }
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Word of the Architect",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                    "property":  "minecraft:using_item",
+                                                                                                                    "on_false":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect"
+                                                                                                                                 },
+                                                                                                                    "on_true":  {
+                                                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                                                    "property":  "minecraft:use_duration",
+                                                                                                                                    "scale":  0.05,
+                                                                                                                                    "entries":  [
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.35,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_1"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.55,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_2"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.75,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_3"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.95,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_4"
+                                                                                                                                                                  }
+                                                                                                                                                    }
+                                                                                                                                                ],
+                                                                                                                                    "fallback":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_0"
+                                                                                                                                                 }
+                                                                                                                                }
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Aspect of the Bow",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_bow/aspect_of_the_bow"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Scout (Hunter)",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/hunter2"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Scout (Ranger)",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/ranger2"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Scout",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Scout Class Skills",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Scout (No Specialization)",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout2"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Roar of the Valley",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:condition",
+                                                                                                                    "property":  "minecraft:using_item",
+                                                                                                                    "on_false":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley"
+                                                                                                                                 },
+                                                                                                                    "on_true":  {
+                                                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                                                    "property":  "minecraft:use_duration",
+                                                                                                                                    "scale":  0.05,
+                                                                                                                                    "entries":  [
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.35,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_1"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.55,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_2"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.75,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_3"
+                                                                                                                                                                  }
+                                                                                                                                                    },
+                                                                                                                                                    {
+                                                                                                                                                        "threshold":  0.95,
+                                                                                                                                                        "model":  {
+                                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                                      "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_4"
+                                                                                                                                                                  }
+                                                                                                                                                    }
+                                                                                                                                                ],
+                                                                                                                                    "fallback":  {
+                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                     "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_0"
+                                                                                                                                                 }
+                                                                                                                                }
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:select",
+                                                                                                     "property":  "monumenta:custom_data",
+                                                                                                     "path":  "Gui.texture",
+                                                                                                     "cases":  [
+                                                                                                                   {
+                                                                                                                       "when":  "trigger_detail_empty",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_empty"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Hallowed Beam",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/skills/hallowed_beam"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Grasping Claws",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/skills/grasping_claws"
+                                                                                                                                 }
+                                                                                                                   }
+                                                                                                               ],
+                                                                                                     "fallback":  {
+                                                                                                                      "type":  "minecraft:condition",
+                                                                                                                      "property":  "minecraft:using_item",
+                                                                                                                      "on_false":  {
+                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                       "model":  "minecraft:item/bow"
+                                                                                                                                   },
+                                                                                                                      "on_true":  {
+                                                                                                                                      "type":  "minecraft:range_dispatch",
+                                                                                                                                      "property":  "minecraft:use_duration",
+                                                                                                                                      "scale":  0.05,
+                                                                                                                                      "entries":  [
+                                                                                                                                                      {
+                                                                                                                                                          "threshold":  0.65,
+                                                                                                                                                          "model":  {
+                                                                                                                                                                        "type":  "minecraft:model",
+                                                                                                                                                                        "model":  "minecraft:item/bow_pulling_1"
+                                                                                                                                                                    }
+                                                                                                                                                      },
+                                                                                                                                                      {
+                                                                                                                                                          "threshold":  0.9,
+                                                                                                                                                          "model":  {
+                                                                                                                                                                        "type":  "minecraft:model",
+                                                                                                                                                                        "model":  "minecraft:item/bow_pulling_2"
+                                                                                                                                                                    }
+                                                                                                                                                      }
+                                                                                                                                                  ],
+                                                                                                                                      "fallback":  {
+                                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                                       "model":  "minecraft:item/bow_pulling_0"
+                                                                                                                                                   }
+                                                                                                                                  }
+                                                                                                                  }
+                                                                                                 }
+                                                                                }
+                                                               }
                                               }
                                 }
                             ],
                   "fallback":  {
                                    "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
+                                   "property":  "monumenta:custom_data",
+                                   "path":  "plain.display.Name",
+                                   "fallback_paths":  [
+                                                          "display.Name"
+                                                      ],
+                                   "matches":  [
+                                                   {
+                                                       "contains":  "Scout (No Specialization)",
+                                                       "value":  "Scout (No Specialization)"
+                                                   },
+                                                   {
+                                                       "contains":  "Scout Class Skills",
+                                                       "value":  "Scout Class Skills"
+                                                   },
+                                                   {
+                                                       "contains":  "Scout (Hunter)",
+                                                       "value":  "Scout (Hunter)"
+                                                   },
+                                                   {
+                                                       "contains":  "Scout (Ranger)",
+                                                       "value":  "Scout (Ranger)"
+                                                   },
+                                                   {
+                                                       "contains":  "Scout",
+                                                       "value":  "Scout"
+                                                   },
+                                                   {
+                                                       "contains":  "Roar of the Valley",
+                                                       "value":  "Roar of the Valley"
+                                                   }
+                                               ],
                                    "cases":  [
                                                  {
-                                                     "when":  "Projectile Mastery",
+                                                     "when":  "Scout",
                                                      "model":  {
                                                                    "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/steelsage/projectile_mastery"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Mechanized Pipepuncher",
-                                                     "model":  {
-                                                                   "type":  "minecraft:condition",
-                                                                   "property":  "minecraft:using_item",
-                                                                   "on_false":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher"
-                                                                                },
-                                                                   "on_true":  {
-                                                                                   "type":  "minecraft:range_dispatch",
-                                                                                   "property":  "minecraft:use_duration",
-                                                                                   "scale":  0.05,
-                                                                                   "entries":  [
-                                                                                                   {
-                                                                                                       "threshold":  0.35,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_1"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.55,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_2"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.75,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_3"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.95,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_4"
-                                                                                                                 }
-                                                                                                   }
-                                                                                               ],
-                                                                                   "fallback":  {
-                                                                                                    "type":  "minecraft:model",
-                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_0"
-                                                                                                }
-                                                                               }
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Death\u0027s Gaze",
-                                                     "model":  {
-                                                                   "type":  "minecraft:condition",
-                                                                   "property":  "minecraft:using_item",
-                                                                   "on_false":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze"
-                                                                                },
-                                                                   "on_true":  {
-                                                                                   "type":  "minecraft:range_dispatch",
-                                                                                   "property":  "minecraft:use_duration",
-                                                                                   "scale":  0.05,
-                                                                                   "entries":  [
-                                                                                                   {
-                                                                                                       "threshold":  0.35,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_1"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.55,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_2"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.75,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_3"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.95,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_4"
-                                                                                                                 }
-                                                                                                   }
-                                                                                               ],
-                                                                                   "fallback":  {
-                                                                                                    "type":  "minecraft:model",
-                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_0"
-                                                                                                }
-                                                                               }
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Wind\u0027s Gaze",
-                                                     "model":  {
-                                                                   "type":  "minecraft:condition",
-                                                                   "property":  "minecraft:using_item",
-                                                                   "on_false":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze"
-                                                                                },
-                                                                   "on_true":  {
-                                                                                   "type":  "minecraft:range_dispatch",
-                                                                                   "property":  "minecraft:use_duration",
-                                                                                   "scale":  0.05,
-                                                                                   "entries":  [
-                                                                                                   {
-                                                                                                       "threshold":  0.35,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_1"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.55,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_2"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.75,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_3"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.95,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_4"
-                                                                                                                 }
-                                                                                                   }
-                                                                                               ],
-                                                                                   "fallback":  {
-                                                                                                    "type":  "minecraft:model",
-                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_0"
-                                                                                                }
-                                                                               }
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Mycelian Crescent",
-                                                     "model":  {
-                                                                   "type":  "minecraft:condition",
-                                                                   "property":  "minecraft:using_item",
-                                                                   "on_false":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent"
-                                                                                },
-                                                                   "on_true":  {
-                                                                                   "type":  "minecraft:range_dispatch",
-                                                                                   "property":  "minecraft:use_duration",
-                                                                                   "scale":  0.05,
-                                                                                   "entries":  [
-                                                                                                   {
-                                                                                                       "threshold":  0.35,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_1"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.55,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_2"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.75,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_3"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.95,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_4"
-                                                                                                                 }
-                                                                                                   }
-                                                                                               ],
-                                                                                   "fallback":  {
-                                                                                                    "type":  "minecraft:model",
-                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_0"
-                                                                                                }
-                                                                               }
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Word of the Architect",
-                                                     "model":  {
-                                                                   "type":  "minecraft:condition",
-                                                                   "property":  "minecraft:using_item",
-                                                                   "on_false":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect"
-                                                                                },
-                                                                   "on_true":  {
-                                                                                   "type":  "minecraft:range_dispatch",
-                                                                                   "property":  "minecraft:use_duration",
-                                                                                   "scale":  0.05,
-                                                                                   "entries":  [
-                                                                                                   {
-                                                                                                       "threshold":  0.35,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_1"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.55,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_2"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.75,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_3"
-                                                                                                                 }
-                                                                                                   },
-                                                                                                   {
-                                                                                                       "threshold":  0.95,
-                                                                                                       "model":  {
-                                                                                                                     "type":  "minecraft:model",
-                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_4"
-                                                                                                                 }
-                                                                                                   }
-                                                                                               ],
-                                                                                   "fallback":  {
-                                                                                                    "type":  "minecraft:model",
-                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_0"
-                                                                                                }
-                                                                               }
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Aspect of the Bow",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_bow/aspect_of_the_bow"
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout"
                                                                }
                                                  },
                                                  {
@@ -396,6 +618,13 @@
                                                                }
                                                  },
                                                  {
+                                                     "when":  "Scout (No Specialization)",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout2"
+                                                               }
+                                                 },
+                                                 {
                                                      "when":  "Scout (Ranger)",
                                                      "model":  {
                                                                    "type":  "minecraft:model",
@@ -403,24 +632,10 @@
                                                                }
                                                  },
                                                  {
-                                                     "when":  "Scout",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout"
-                                                               }
-                                                 },
-                                                 {
                                                      "when":  "Scout Class Skills",
                                                      "model":  {
                                                                    "type":  "minecraft:model",
                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Scout (No Specialization)",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout2"
                                                                }
                                                  },
                                                  {
@@ -476,63 +691,419 @@
                                              ],
                                    "fallback":  {
                                                     "type":  "minecraft:select",
-                                                    "property":  "monumenta:custom_data",
-                                                    "path":  "Gui.texture",
+                                                    "property":  "minecraft:component",
+                                                    "component":  "minecraft:custom_name",
                                                     "cases":  [
                                                                   {
-                                                                      "when":  "trigger_detail_empty",
+                                                                      "when":  "Projectile Mastery",
                                                                       "model":  {
                                                                                     "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_empty"
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/steelsage/projectile_mastery"
                                                                                 }
                                                                   },
                                                                   {
-                                                                      "when":  "Hallowed Beam",
+                                                                      "when":  "Mechanized Pipepuncher",
                                                                       "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/skills/hallowed_beam"
+                                                                                    "type":  "minecraft:condition",
+                                                                                    "property":  "minecraft:using_item",
+                                                                                    "on_false":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher"
+                                                                                                 },
+                                                                                    "on_true":  {
+                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                    "property":  "minecraft:use_duration",
+                                                                                                    "scale":  0.05,
+                                                                                                    "entries":  [
+                                                                                                                    {
+                                                                                                                        "threshold":  0.35,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_1"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.55,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_2"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.75,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_3"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.95,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_4"
+                                                                                                                                  }
+                                                                                                                    }
+                                                                                                                ],
+                                                                                                    "fallback":  {
+                                                                                                                     "type":  "minecraft:model",
+                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/mechanized_pipepuncher/mechanized_pipepuncher_pulling_0"
+                                                                                                                 }
+                                                                                                }
                                                                                 }
                                                                   },
                                                                   {
-                                                                      "when":  "Grasping Claws",
+                                                                      "when":  "Death\u0027s Gaze",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:condition",
+                                                                                    "property":  "minecraft:using_item",
+                                                                                    "on_false":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze"
+                                                                                                 },
+                                                                                    "on_true":  {
+                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                    "property":  "minecraft:use_duration",
+                                                                                                    "scale":  0.05,
+                                                                                                    "entries":  [
+                                                                                                                    {
+                                                                                                                        "threshold":  0.35,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_1"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.55,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_2"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.75,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_3"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.95,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_4"
+                                                                                                                                  }
+                                                                                                                    }
+                                                                                                                ],
+                                                                                                    "fallback":  {
+                                                                                                                     "type":  "minecraft:model",
+                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/deaths_gaze/deaths_gaze_pulling_0"
+                                                                                                                 }
+                                                                                                }
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Wind\u0027s Gaze",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:condition",
+                                                                                    "property":  "minecraft:using_item",
+                                                                                    "on_false":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze"
+                                                                                                 },
+                                                                                    "on_true":  {
+                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                    "property":  "minecraft:use_duration",
+                                                                                                    "scale":  0.05,
+                                                                                                    "entries":  [
+                                                                                                                    {
+                                                                                                                        "threshold":  0.35,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_1"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.55,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_2"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.75,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_3"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.95,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_4"
+                                                                                                                                  }
+                                                                                                                    }
+                                                                                                                ],
+                                                                                                    "fallback":  {
+                                                                                                                     "type":  "minecraft:model",
+                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/winds_gaze/winds_gaze_pulling_0"
+                                                                                                                 }
+                                                                                                }
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Mycelian Crescent",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:condition",
+                                                                                    "property":  "minecraft:using_item",
+                                                                                    "on_false":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent"
+                                                                                                 },
+                                                                                    "on_true":  {
+                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                    "property":  "minecraft:use_duration",
+                                                                                                    "scale":  0.05,
+                                                                                                    "entries":  [
+                                                                                                                    {
+                                                                                                                        "threshold":  0.35,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_1"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.55,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_2"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.75,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_3"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.95,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_4"
+                                                                                                                                  }
+                                                                                                                    }
+                                                                                                                ],
+                                                                                                    "fallback":  {
+                                                                                                                     "type":  "minecraft:model",
+                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/mycelian_crescent/mycelian_crescent_pulling_0"
+                                                                                                                 }
+                                                                                                }
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Word of the Architect",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:condition",
+                                                                                    "property":  "minecraft:using_item",
+                                                                                    "on_false":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect"
+                                                                                                 },
+                                                                                    "on_true":  {
+                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                    "property":  "minecraft:use_duration",
+                                                                                                    "scale":  0.05,
+                                                                                                    "entries":  [
+                                                                                                                    {
+                                                                                                                        "threshold":  0.35,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_1"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.55,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_2"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.75,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_3"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.95,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_4"
+                                                                                                                                  }
+                                                                                                                    }
+                                                                                                                ],
+                                                                                                    "fallback":  {
+                                                                                                                     "type":  "minecraft:model",
+                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/word_of_the_architect/word_of_the_architect_pulling_0"
+                                                                                                                 }
+                                                                                                }
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Aspect of the Bow",
                                                                       "model":  {
                                                                                     "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/skills/grasping_claws"
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_bow/aspect_of_the_bow"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Scout (Hunter)",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/hunter2"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Scout (Ranger)",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/ranger2"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Scout",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Scout Class Skills",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Scout (No Specialization)",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout2"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Roar of the Valley",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:condition",
+                                                                                    "property":  "minecraft:using_item",
+                                                                                    "on_false":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley"
+                                                                                                 },
+                                                                                    "on_true":  {
+                                                                                                    "type":  "minecraft:range_dispatch",
+                                                                                                    "property":  "minecraft:use_duration",
+                                                                                                    "scale":  0.05,
+                                                                                                    "entries":  [
+                                                                                                                    {
+                                                                                                                        "threshold":  0.35,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_1"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.55,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_2"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.75,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_3"
+                                                                                                                                  }
+                                                                                                                    },
+                                                                                                                    {
+                                                                                                                        "threshold":  0.95,
+                                                                                                                        "model":  {
+                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                      "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_4"
+                                                                                                                                  }
+                                                                                                                    }
+                                                                                                                ],
+                                                                                                    "fallback":  {
+                                                                                                                     "type":  "minecraft:model",
+                                                                                                                     "model":  "monumenta_reborn:item/kings_valley/epic/delves/roar_of_the_valley/roar_of_the_valley_pulling_0"
+                                                                                                                 }
+                                                                                                }
                                                                                 }
                                                                   }
                                                               ],
                                                     "fallback":  {
-                                                                     "type":  "minecraft:condition",
-                                                                     "property":  "minecraft:using_item",
-                                                                     "on_false":  {
-                                                                                      "type":  "minecraft:model",
-                                                                                      "model":  "minecraft:item/bow"
-                                                                                  },
-                                                                     "on_true":  {
-                                                                                     "type":  "minecraft:range_dispatch",
-                                                                                     "property":  "minecraft:use_duration",
-                                                                                     "scale":  0.05,
-                                                                                     "entries":  [
-                                                                                                     {
-                                                                                                         "threshold":  0.65,
-                                                                                                         "model":  {
+                                                                     "type":  "minecraft:select",
+                                                                     "property":  "monumenta:custom_data",
+                                                                     "path":  "Gui.texture",
+                                                                     "cases":  [
+                                                                                   {
+                                                                                       "when":  "trigger_detail_empty",
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_empty"
+                                                                                                 }
+                                                                                   },
+                                                                                   {
+                                                                                       "when":  "Hallowed Beam",
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/skills/hallowed_beam"
+                                                                                                 }
+                                                                                   },
+                                                                                   {
+                                                                                       "when":  "Grasping Claws",
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/skills/grasping_claws"
+                                                                                                 }
+                                                                                   }
+                                                                               ],
+                                                                     "fallback":  {
+                                                                                      "type":  "minecraft:condition",
+                                                                                      "property":  "minecraft:using_item",
+                                                                                      "on_false":  {
+                                                                                                       "type":  "minecraft:model",
+                                                                                                       "model":  "minecraft:item/bow"
+                                                                                                   },
+                                                                                      "on_true":  {
+                                                                                                      "type":  "minecraft:range_dispatch",
+                                                                                                      "property":  "minecraft:use_duration",
+                                                                                                      "scale":  0.05,
+                                                                                                      "entries":  [
+                                                                                                                      {
+                                                                                                                          "threshold":  0.65,
+                                                                                                                          "model":  {
+                                                                                                                                        "type":  "minecraft:model",
+                                                                                                                                        "model":  "minecraft:item/bow_pulling_1"
+                                                                                                                                    }
+                                                                                                                      },
+                                                                                                                      {
+                                                                                                                          "threshold":  0.9,
+                                                                                                                          "model":  {
+                                                                                                                                        "type":  "minecraft:model",
+                                                                                                                                        "model":  "minecraft:item/bow_pulling_2"
+                                                                                                                                    }
+                                                                                                                      }
+                                                                                                                  ],
+                                                                                                      "fallback":  {
                                                                                                                        "type":  "minecraft:model",
-                                                                                                                       "model":  "minecraft:item/bow_pulling_1"
+                                                                                                                       "model":  "minecraft:item/bow_pulling_0"
                                                                                                                    }
-                                                                                                     },
-                                                                                                     {
-                                                                                                         "threshold":  0.9,
-                                                                                                         "model":  {
-                                                                                                                       "type":  "minecraft:model",
-                                                                                                                       "model":  "minecraft:item/bow_pulling_2"
-                                                                                                                   }
-                                                                                                     }
-                                                                                                 ],
-                                                                                     "fallback":  {
-                                                                                                      "type":  "minecraft:model",
-                                                                                                      "model":  "minecraft:item/bow_pulling_0"
                                                                                                   }
-                                                                                 }
+                                                                                  }
                                                                  }
                                                 }
                                }

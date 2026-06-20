@@ -1,52 +1,211 @@
 ﻿{
     "model":  {
                   "type":  "minecraft:select",
-                  "property":  "minecraft:component",
-                  "component":  "minecraft:custom_name",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
                   "cases":  [
                                 {
-                                    "when":  "Iridium Injector",
+                                    "when":  "b8e3615f-9bc2-4f6d-b22c-9888c4ec2955",
                                     "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_green"
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Iridium Injector",
+                                                                      "value":  "Iridium Injector"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Iridium Injector",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/klaetius_iridium_injector/klaetius_iridium_injector_blue"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "minecraft:component",
+                                                                   "component":  "minecraft:custom_name",
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Iridium Injector",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_green"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Carrier of Emotion",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Remnant of the Rose",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/green/remnant_of_the_rose_green"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Box of Endless Echoes",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/green/box_of_endless_echoes_green"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Potion Injector",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_green"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:special",
+                                                                                    "base":  "minecraft:item/green_shulker_box",
+                                                                                    "model":  {
+                                                                                                  "type":  "minecraft:shulker_box",
+                                                                                                  "texture":  "minecraft:shulker_green"
+                                                                                              }
+                                                                                }
+                                                               }
                                               }
                                 },
                                 {
-                                    "when":  "Carrier of Emotion",
+                                    "when":  "78b8630f-7a8c-418e-b26d-79226fb755f4",
                                     "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
-                                              }
-                                },
-                                {
-                                    "when":  "Remnant of the Rose",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/green/remnant_of_the_rose_green"
-                                              }
-                                },
-                                {
-                                    "when":  "Box of Endless Echoes",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/green/box_of_endless_echoes_green"
-                                              }
-                                },
-                                {
-                                    "when":  "Potion Injector",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_green"
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Iridium Injector",
+                                                                      "value":  "Iridium Injector"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Iridium Injector",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "minecraft:component",
+                                                                   "component":  "minecraft:custom_name",
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Iridium Injector",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_green"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Carrier of Emotion",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Remnant of the Rose",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/green/remnant_of_the_rose_green"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Box of Endless Echoes",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/green/box_of_endless_echoes_green"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Potion Injector",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_green"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:special",
+                                                                                    "base":  "minecraft:item/green_shulker_box",
+                                                                                    "model":  {
+                                                                                                  "type":  "minecraft:shulker_box",
+                                                                                                  "texture":  "minecraft:shulker_green"
+                                                                                              }
+                                                                                }
+                                                               }
                                               }
                                 }
                             ],
                   "fallback":  {
-                                   "type":  "minecraft:special",
-                                   "base":  "minecraft:item/green_shulker_box",
-                                   "model":  {
-                                                 "type":  "minecraft:shulker_box",
-                                                 "texture":  "minecraft:shulker_green"
-                                             }
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Iridium Injector",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_green"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Carrier of Emotion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Remnant of the Rose",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/green/remnant_of_the_rose_green"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Box of Endless Echoes",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/green/box_of_endless_echoes_green"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Potion Injector",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_green"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:special",
+                                                    "base":  "minecraft:item/green_shulker_box",
+                                                    "model":  {
+                                                                  "type":  "minecraft:shulker_box",
+                                                                  "texture":  "minecraft:shulker_green"
+                                                              }
+                                                }
                                }
               },
     "oversized_in_gui":  true

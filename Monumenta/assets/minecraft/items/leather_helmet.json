@@ -1,237 +1,506 @@
 ﻿{
     "model":  {
                   "type":  "minecraft:select",
-                  "property":  "minecraft:component",
-                  "component":  "minecraft:custom_name",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
                   "cases":  [
                                 {
-                                    "when":  "Eternal Resolve",
+                                    "when":  "64136b77-ec92-4b65-86f6-efcf62ea3f08",
                                     "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/eternal_resolve/eternal_resolve_icon"
-                                              }
-                                },
-                                {
-                                    "when":  "Falling Blades",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/falling_blades/falling_blades_icon"
-                                              }
-                                },
-                                {
-                                    "when":  "Resilient Growth",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/resilient_growth/resilient_growth_icon"
-                                              }
-                                },
-                                {
-                                    "when":  "Bismuth Mask",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/bismuth_mask/bismuth_mask_icon"
-                                              }
-                                },
-                                {
-                                    "when":  "Cowl of the Coven",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/cowl_of_the_coven/cowl_of_the_coven_icon"
-                                              }
-                                },
-                                {
-                                    "when":  "Tradewind Cap",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/tradewind_cap/tradewind_cap_icon"
-                                              }
-                                },
-                                {
-                                    "when":  "Sanguine Hood",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/sanguine_halls/sanguine_hood/sanguine_hood_icon"
-                                              }
-                                },
-                                {
-                                    "when":  "Blackblade Mask",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/blackblade_mask/blackblade_mask_icon"
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Blackblade Mask",
+                                                                      "value":  "Blackblade Mask"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Blackblade Mask",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/michthemoo_blackblade_mask/mich_blackblade_mask_icon"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "minecraft:component",
+                                                                   "component":  "minecraft:custom_name",
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Eternal Resolve",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/eternal_resolve/eternal_resolve_icon"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Falling Blades",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/falling_blades/falling_blades_icon"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Resilient Growth",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/resilient_growth/resilient_growth_icon"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Bismuth Mask",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/bismuth_mask/bismuth_mask_icon"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Cowl of the Coven",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/cowl_of_the_coven/cowl_of_the_coven_icon"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Tradewind Cap",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/tradewind_cap/tradewind_cap_icon"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Sanguine Hood",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/sanguine_halls/sanguine_hood/sanguine_hood_icon"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Blackblade Mask",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/blackblade_mask/blackblade_mask_icon"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "Monumenta.Invisible",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "1",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/helmet_invisible_icon"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:select",
+                                                                                                     "cases":  [
+                                                                                                                   {
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "minecraft:item/leather_helmet_quartz_trim",
+                                                                                                                                     "tints":  [
+                                                                                                                                                   {
+                                                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                                                       "default":  -6265536
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                                 },
+                                                                                                                       "when":  "minecraft:quartz"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "minecraft:item/leather_helmet_iron_trim",
+                                                                                                                                     "tints":  [
+                                                                                                                                                   {
+                                                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                                                       "default":  -6265536
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                                 },
+                                                                                                                       "when":  "minecraft:iron"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "minecraft:item/leather_helmet_netherite_trim",
+                                                                                                                                     "tints":  [
+                                                                                                                                                   {
+                                                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                                                       "default":  -6265536
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                                 },
+                                                                                                                       "when":  "minecraft:netherite"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "minecraft:item/leather_helmet_redstone_trim",
+                                                                                                                                     "tints":  [
+                                                                                                                                                   {
+                                                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                                                       "default":  -6265536
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                                 },
+                                                                                                                       "when":  "minecraft:redstone"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "minecraft:item/leather_helmet_copper_trim",
+                                                                                                                                     "tints":  [
+                                                                                                                                                   {
+                                                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                                                       "default":  -6265536
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                                 },
+                                                                                                                       "when":  "minecraft:copper"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "minecraft:item/leather_helmet_gold_trim",
+                                                                                                                                     "tints":  [
+                                                                                                                                                   {
+                                                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                                                       "default":  -6265536
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                                 },
+                                                                                                                       "when":  "minecraft:gold"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "minecraft:item/leather_helmet_emerald_trim",
+                                                                                                                                     "tints":  [
+                                                                                                                                                   {
+                                                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                                                       "default":  -6265536
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                                 },
+                                                                                                                       "when":  "minecraft:emerald"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "minecraft:item/leather_helmet_diamond_trim",
+                                                                                                                                     "tints":  [
+                                                                                                                                                   {
+                                                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                                                       "default":  -6265536
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                                 },
+                                                                                                                       "when":  "minecraft:diamond"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "minecraft:item/leather_helmet_lapis_trim",
+                                                                                                                                     "tints":  [
+                                                                                                                                                   {
+                                                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                                                       "default":  -6265536
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                                 },
+                                                                                                                       "when":  "minecraft:lapis"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "minecraft:item/leather_helmet_amethyst_trim",
+                                                                                                                                     "tints":  [
+                                                                                                                                                   {
+                                                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                                                       "default":  -6265536
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                                 },
+                                                                                                                       "when":  "minecraft:amethyst"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "minecraft:item/leather_helmet_resin_trim",
+                                                                                                                                     "tints":  [
+                                                                                                                                                   {
+                                                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                                                       "default":  -6265536
+                                                                                                                                                   }
+                                                                                                                                               ]
+                                                                                                                                 },
+                                                                                                                       "when":  "minecraft:resin"
+                                                                                                                   }
+                                                                                                               ],
+                                                                                                     "fallback":  {
+                                                                                                                      "type":  "minecraft:model",
+                                                                                                                      "model":  "minecraft:item/leather_helmet",
+                                                                                                                      "tints":  [
+                                                                                                                                    {
+                                                                                                                                        "type":  "minecraft:dye",
+                                                                                                                                        "default":  -6265536
+                                                                                                                                    }
+                                                                                                                                ]
+                                                                                                                  },
+                                                                                                     "property":  "minecraft:trim_material"
+                                                                                                 }
+                                                                                }
+                                                               }
                                               }
                                 }
                             ],
                   "fallback":  {
                                    "type":  "minecraft:select",
-                                   "property":  "monumenta:custom_data",
-                                   "path":  "Monumenta.Invisible",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
                                    "cases":  [
                                                  {
-                                                     "when":  "1",
+                                                     "when":  "Eternal Resolve",
                                                      "model":  {
                                                                    "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/helmet_invisible_icon"
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/eternal_resolve/eternal_resolve_icon"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Falling Blades",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/falling_blades/falling_blades_icon"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Resilient Growth",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/resilient_growth/resilient_growth_icon"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Bismuth Mask",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/bismuth_mask/bismuth_mask_icon"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Cowl of the Coven",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/cowl_of_the_coven/cowl_of_the_coven_icon"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Tradewind Cap",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/tradewind_cap/tradewind_cap_icon"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Sanguine Hood",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/sanguine_halls/sanguine_hood/sanguine_hood_icon"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Blackblade Mask",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/blackblade_mask/blackblade_mask_icon"
                                                                }
                                                  }
                                              ],
                                    "fallback":  {
                                                     "type":  "minecraft:select",
+                                                    "property":  "monumenta:custom_data",
+                                                    "path":  "Monumenta.Invisible",
                                                     "cases":  [
                                                                   {
+                                                                      "when":  "1",
                                                                       "model":  {
                                                                                     "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/leather_helmet_quartz_trim",
-                                                                                    "tints":  [
-                                                                                                  {
-                                                                                                      "type":  "minecraft:dye",
-                                                                                                      "default":  -6265536
-                                                                                                  }
-                                                                                              ]
-                                                                                },
-                                                                      "when":  "minecraft:quartz"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/leather_helmet_iron_trim",
-                                                                                    "tints":  [
-                                                                                                  {
-                                                                                                      "type":  "minecraft:dye",
-                                                                                                      "default":  -6265536
-                                                                                                  }
-                                                                                              ]
-                                                                                },
-                                                                      "when":  "minecraft:iron"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/leather_helmet_netherite_trim",
-                                                                                    "tints":  [
-                                                                                                  {
-                                                                                                      "type":  "minecraft:dye",
-                                                                                                      "default":  -6265536
-                                                                                                  }
-                                                                                              ]
-                                                                                },
-                                                                      "when":  "minecraft:netherite"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/leather_helmet_redstone_trim",
-                                                                                    "tints":  [
-                                                                                                  {
-                                                                                                      "type":  "minecraft:dye",
-                                                                                                      "default":  -6265536
-                                                                                                  }
-                                                                                              ]
-                                                                                },
-                                                                      "when":  "minecraft:redstone"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/leather_helmet_copper_trim",
-                                                                                    "tints":  [
-                                                                                                  {
-                                                                                                      "type":  "minecraft:dye",
-                                                                                                      "default":  -6265536
-                                                                                                  }
-                                                                                              ]
-                                                                                },
-                                                                      "when":  "minecraft:copper"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/leather_helmet_gold_trim",
-                                                                                    "tints":  [
-                                                                                                  {
-                                                                                                      "type":  "minecraft:dye",
-                                                                                                      "default":  -6265536
-                                                                                                  }
-                                                                                              ]
-                                                                                },
-                                                                      "when":  "minecraft:gold"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/leather_helmet_emerald_trim",
-                                                                                    "tints":  [
-                                                                                                  {
-                                                                                                      "type":  "minecraft:dye",
-                                                                                                      "default":  -6265536
-                                                                                                  }
-                                                                                              ]
-                                                                                },
-                                                                      "when":  "minecraft:emerald"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/leather_helmet_diamond_trim",
-                                                                                    "tints":  [
-                                                                                                  {
-                                                                                                      "type":  "minecraft:dye",
-                                                                                                      "default":  -6265536
-                                                                                                  }
-                                                                                              ]
-                                                                                },
-                                                                      "when":  "minecraft:diamond"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/leather_helmet_lapis_trim",
-                                                                                    "tints":  [
-                                                                                                  {
-                                                                                                      "type":  "minecraft:dye",
-                                                                                                      "default":  -6265536
-                                                                                                  }
-                                                                                              ]
-                                                                                },
-                                                                      "when":  "minecraft:lapis"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/leather_helmet_amethyst_trim",
-                                                                                    "tints":  [
-                                                                                                  {
-                                                                                                      "type":  "minecraft:dye",
-                                                                                                      "default":  -6265536
-                                                                                                  }
-                                                                                              ]
-                                                                                },
-                                                                      "when":  "minecraft:amethyst"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/leather_helmet_resin_trim",
-                                                                                    "tints":  [
-                                                                                                  {
-                                                                                                      "type":  "minecraft:dye",
-                                                                                                      "default":  -6265536
-                                                                                                  }
-                                                                                              ]
-                                                                                },
-                                                                      "when":  "minecraft:resin"
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/helmet_invisible_icon"
+                                                                                }
                                                                   }
                                                               ],
                                                     "fallback":  {
-                                                                     "type":  "minecraft:model",
-                                                                     "model":  "minecraft:item/leather_helmet",
-                                                                     "tints":  [
+                                                                     "type":  "minecraft:select",
+                                                                     "cases":  [
                                                                                    {
-                                                                                       "type":  "minecraft:dye",
-                                                                                       "default":  -6265536
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_helmet_quartz_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:quartz"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_helmet_iron_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:iron"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_helmet_netherite_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:netherite"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_helmet_redstone_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:redstone"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_helmet_copper_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:copper"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_helmet_gold_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:gold"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_helmet_emerald_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:emerald"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_helmet_diamond_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:diamond"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_helmet_lapis_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:lapis"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_helmet_amethyst_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:amethyst"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_helmet_resin_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:resin"
                                                                                    }
-                                                                               ]
-                                                                 },
-                                                    "property":  "minecraft:trim_material"
+                                                                               ],
+                                                                     "fallback":  {
+                                                                                      "type":  "minecraft:model",
+                                                                                      "model":  "minecraft:item/leather_helmet",
+                                                                                      "tints":  [
+                                                                                                    {
+                                                                                                        "type":  "minecraft:dye",
+                                                                                                        "default":  -6265536
+                                                                                                    }
+                                                                                                ]
+                                                                                  },
+                                                                     "property":  "minecraft:trim_material"
+                                                                 }
                                                 }
                                }
               },

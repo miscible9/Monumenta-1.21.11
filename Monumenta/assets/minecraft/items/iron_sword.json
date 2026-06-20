@@ -2,135 +2,879 @@
     "model":  {
                   "type":  "minecraft:select",
                   "property":  "monumenta:custom_data",
-                  "path":  "plain.display.Name",
-                  "fallback_paths":  [
-                                         "display.Name"
-                                     ],
-                  "matches":  [
-                                  {
-                                      "contains":  "Frost Giant\u0027s Greatsword",
-                                      "value":  "Frost Giant\u0027s Greatsword"
-                                  }
-                              ],
+                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
                   "cases":  [
                                 {
-                                    "when":  "Frost Giant\u0027s Greatsword",
+                                    "when":  "ac1c346e-a789-48cc-939c-fbf26012b82e",
                                     "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_greatsword/frost_giant_greatsword"
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Harrakfar\u0027s Claw",
+                                                                      "value":  "Harrakfar\u0027s Claw"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Harrakfar\u0027s Claw",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/owopineplayers_harrakfars_claw/owopineplayers_harrakfars_claw"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Frost Giant\u0027s Greatsword",
+                                                                                       "value":  "Frost Giant\u0027s Greatsword"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Frost Giant\u0027s Greatsword",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_greatsword/frost_giant_greatsword"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Nalatia\u0027s Galeblade",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/nalatias_galeblade/nalatias_galeblade"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Regulated Cogblade",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/regulated_cogblade/regulated_cogblade"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Seafarer\u0027s Rapier",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/fishing/seafarers_rapier/seafarers_rapier"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Argentum Arbitrium",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/sanguine_halls/argentum_arbitrium/argentum_arbitrium"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Blade of Reclamation",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/blade_of_reclamation/blade_of_reclamation"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Adanartis",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/arx_spirensis/adanartis/adanartis"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Will of the Codex",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/will_of_the_codex/will_of_the_codex"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Aggripa\u0027s Gearshredder",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skr/aggripas_gearshredder/aggripas_gearshredder"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Moonscarred Clockblade",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/the_tolumaeus/moonscarred_clockblade/moonscarred_clockblade"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Overgrown Bodkin",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/bewitched_dominion/overgrown_bodkin/overgrown_bodkin"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Harrakfar\u0027s Claw",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/locum_vernantia/harrakfars_claw/harrakfars_claw"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Aspect of the Sword",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_sword/aspect_of_the_sword"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Blade Flurry",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/blade_flurry/blade_flurry"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Shadowdancer",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/shadowdancer/shadowdancer"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Legionary",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/dungeon/delve/modifiers/legionary"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Frost Giant\u0027s Greatsword",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_greatsword/frost_giant_greatsword"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:select",
+                                                                                                     "property":  "monumenta:custom_data",
+                                                                                                     "path":  "Gui.texture",
+                                                                                                     "cases":  [
+                                                                                                                   {
+                                                                                                                       "when":  "trigger_detail_empty",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_empty"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Divine Justice",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/skills/divine_justice"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Cloak and Dagger",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/skills/cloak_and_dagger"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Whirling Blade",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/whirling_blade"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Glorious Battle",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/glorious_battle"
+                                                                                                                                 }
+                                                                                                                   }
+                                                                                                               ],
+                                                                                                     "fallback":  {
+                                                                                                                      "type":  "minecraft:model",
+                                                                                                                      "model":  "minecraft:item/iron_sword"
+                                                                                                                  }
+                                                                                                 }
+                                                                                }
+                                                               }
+                                              }
+                                },
+                                {
+                                    "when":  "d530499f-69d9-4421-8357-dbfde7dd1714",
+                                    "model":  {
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Nalatia\u0027s Galeblade",
+                                                                      "value":  "Nalatia\u0027s Galeblade"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Nalatia\u0027s Galeblade",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/pandamonium_nalatias_galeblade/pandamonium_nalatias_galeblade"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Frost Giant\u0027s Greatsword",
+                                                                                       "value":  "Frost Giant\u0027s Greatsword"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Frost Giant\u0027s Greatsword",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_greatsword/frost_giant_greatsword"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Nalatia\u0027s Galeblade",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/nalatias_galeblade/nalatias_galeblade"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Regulated Cogblade",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/regulated_cogblade/regulated_cogblade"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Seafarer\u0027s Rapier",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/fishing/seafarers_rapier/seafarers_rapier"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Argentum Arbitrium",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/sanguine_halls/argentum_arbitrium/argentum_arbitrium"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Blade of Reclamation",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/blade_of_reclamation/blade_of_reclamation"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Adanartis",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/arx_spirensis/adanartis/adanartis"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Will of the Codex",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/will_of_the_codex/will_of_the_codex"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Aggripa\u0027s Gearshredder",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skr/aggripas_gearshredder/aggripas_gearshredder"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Moonscarred Clockblade",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/the_tolumaeus/moonscarred_clockblade/moonscarred_clockblade"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Overgrown Bodkin",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/bewitched_dominion/overgrown_bodkin/overgrown_bodkin"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Harrakfar\u0027s Claw",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/locum_vernantia/harrakfars_claw/harrakfars_claw"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Aspect of the Sword",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_sword/aspect_of_the_sword"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Blade Flurry",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/blade_flurry/blade_flurry"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Shadowdancer",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/shadowdancer/shadowdancer"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Legionary",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/dungeon/delve/modifiers/legionary"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Frost Giant\u0027s Greatsword",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_greatsword/frost_giant_greatsword"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:select",
+                                                                                                     "property":  "monumenta:custom_data",
+                                                                                                     "path":  "Gui.texture",
+                                                                                                     "cases":  [
+                                                                                                                   {
+                                                                                                                       "when":  "trigger_detail_empty",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_empty"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Divine Justice",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/skills/divine_justice"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Cloak and Dagger",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/skills/cloak_and_dagger"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Whirling Blade",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/whirling_blade"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Glorious Battle",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/glorious_battle"
+                                                                                                                                 }
+                                                                                                                   }
+                                                                                                               ],
+                                                                                                     "fallback":  {
+                                                                                                                      "type":  "minecraft:model",
+                                                                                                                      "model":  "minecraft:item/iron_sword"
+                                                                                                                  }
+                                                                                                 }
+                                                                                }
+                                                               }
+                                              }
+                                },
+                                {
+                                    "when":  "aa7d0845-bd6b-4e9c-9190-f2629e525db4",
+                                    "model":  {
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Moonscarred Clockblade",
+                                                                      "value":  "Moonscarred Clockblade"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Moonscarred Clockblade",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/poythresss_moonscarred_clockblade/poythresss_moonscarred_clockblade"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Frost Giant\u0027s Greatsword",
+                                                                                       "value":  "Frost Giant\u0027s Greatsword"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Frost Giant\u0027s Greatsword",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_greatsword/frost_giant_greatsword"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Nalatia\u0027s Galeblade",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/nalatias_galeblade/nalatias_galeblade"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Regulated Cogblade",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/regulated_cogblade/regulated_cogblade"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Seafarer\u0027s Rapier",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/fishing/seafarers_rapier/seafarers_rapier"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Argentum Arbitrium",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/sanguine_halls/argentum_arbitrium/argentum_arbitrium"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Blade of Reclamation",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/blade_of_reclamation/blade_of_reclamation"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Adanartis",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/arx_spirensis/adanartis/adanartis"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Will of the Codex",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/will_of_the_codex/will_of_the_codex"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Aggripa\u0027s Gearshredder",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skr/aggripas_gearshredder/aggripas_gearshredder"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Moonscarred Clockblade",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/the_tolumaeus/moonscarred_clockblade/moonscarred_clockblade"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Overgrown Bodkin",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/bewitched_dominion/overgrown_bodkin/overgrown_bodkin"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Harrakfar\u0027s Claw",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/locum_vernantia/harrakfars_claw/harrakfars_claw"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Aspect of the Sword",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_sword/aspect_of_the_sword"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Blade Flurry",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/blade_flurry/blade_flurry"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Shadowdancer",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/shadowdancer/shadowdancer"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Legionary",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/dungeon/delve/modifiers/legionary"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Frost Giant\u0027s Greatsword",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_greatsword/frost_giant_greatsword"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:select",
+                                                                                                     "property":  "monumenta:custom_data",
+                                                                                                     "path":  "Gui.texture",
+                                                                                                     "cases":  [
+                                                                                                                   {
+                                                                                                                       "when":  "trigger_detail_empty",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_empty"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Divine Justice",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/skills/divine_justice"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Cloak and Dagger",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/skills/cloak_and_dagger"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Whirling Blade",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/whirling_blade"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Glorious Battle",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/glorious_battle"
+                                                                                                                                 }
+                                                                                                                   }
+                                                                                                               ],
+                                                                                                     "fallback":  {
+                                                                                                                      "type":  "minecraft:model",
+                                                                                                                      "model":  "minecraft:item/iron_sword"
+                                                                                                                  }
+                                                                                                 }
+                                                                                }
+                                                               }
+                                              }
+                                },
+                                {
+                                    "when":  "692f5e36-8c25-43b3-85e5-225cd407373e",
+                                    "model":  {
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Argentum Arbitrium",
+                                                                      "value":  "Argentum Arbitrium"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Argentum Arbitrium",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/venkleftis_argentum_arbitrium/venkleftis_argentum_arbitrium"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Frost Giant\u0027s Greatsword",
+                                                                                       "value":  "Frost Giant\u0027s Greatsword"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Frost Giant\u0027s Greatsword",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_greatsword/frost_giant_greatsword"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Nalatia\u0027s Galeblade",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/nalatias_galeblade/nalatias_galeblade"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Regulated Cogblade",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/regulated_cogblade/regulated_cogblade"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Seafarer\u0027s Rapier",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/fishing/seafarers_rapier/seafarers_rapier"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Argentum Arbitrium",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/sanguine_halls/argentum_arbitrium/argentum_arbitrium"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Blade of Reclamation",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/blade_of_reclamation/blade_of_reclamation"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Adanartis",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/arx_spirensis/adanartis/adanartis"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Will of the Codex",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/will_of_the_codex/will_of_the_codex"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Aggripa\u0027s Gearshredder",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skr/aggripas_gearshredder/aggripas_gearshredder"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Moonscarred Clockblade",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/the_tolumaeus/moonscarred_clockblade/moonscarred_clockblade"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Overgrown Bodkin",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/bewitched_dominion/overgrown_bodkin/overgrown_bodkin"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Harrakfar\u0027s Claw",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/locum_vernantia/harrakfars_claw/harrakfars_claw"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Aspect of the Sword",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_sword/aspect_of_the_sword"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Blade Flurry",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/blade_flurry/blade_flurry"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Shadowdancer",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/shadowdancer/shadowdancer"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Legionary",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/dungeon/delve/modifiers/legionary"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Frost Giant\u0027s Greatsword",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_greatsword/frost_giant_greatsword"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:select",
+                                                                                                     "property":  "monumenta:custom_data",
+                                                                                                     "path":  "Gui.texture",
+                                                                                                     "cases":  [
+                                                                                                                   {
+                                                                                                                       "when":  "trigger_detail_empty",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_empty"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Divine Justice",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/skills/divine_justice"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Cloak and Dagger",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/skills/cloak_and_dagger"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Whirling Blade",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/whirling_blade"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Glorious Battle",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/glorious_battle"
+                                                                                                                                 }
+                                                                                                                   }
+                                                                                                               ],
+                                                                                                     "fallback":  {
+                                                                                                                      "type":  "minecraft:model",
+                                                                                                                      "model":  "minecraft:item/iron_sword"
+                                                                                                                  }
+                                                                                                 }
+                                                                                }
+                                                               }
                                               }
                                 }
                             ],
                   "fallback":  {
                                    "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
+                                   "property":  "monumenta:custom_data",
+                                   "path":  "plain.display.Name",
+                                   "fallback_paths":  [
+                                                          "display.Name"
+                                                      ],
+                                   "matches":  [
+                                                   {
+                                                       "contains":  "Frost Giant\u0027s Greatsword",
+                                                       "value":  "Frost Giant\u0027s Greatsword"
+                                                   }
+                                               ],
                                    "cases":  [
-                                                 {
-                                                     "when":  "Nalatia\u0027s Galeblade",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/nalatias_galeblade/nalatias_galeblade"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Regulated Cogblade",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/regulated_cogblade/regulated_cogblade"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Seafarer\u0027s Rapier",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/fishing/seafarers_rapier/seafarers_rapier"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Argentum Arbitrium",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/sanguine_halls/argentum_arbitrium/argentum_arbitrium"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Blade of Reclamation",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/blade_of_reclamation/blade_of_reclamation"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Adanartis",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/arx_spirensis/adanartis/adanartis"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Will of the Codex",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/will_of_the_codex/will_of_the_codex"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Aggripa\u0027s Gearshredder",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/skr/aggripas_gearshredder/aggripas_gearshredder"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Moonscarred Clockblade",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/the_tolumaeus/moonscarred_clockblade/moonscarred_clockblade"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Overgrown Bodkin",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/bewitched_dominion/overgrown_bodkin/overgrown_bodkin"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Harrakfar\u0027s Claw",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/locum_vernantia/harrakfars_claw/harrakfars_claw"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Aspect of the Sword",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_sword/aspect_of_the_sword"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Blade Flurry",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/blade_flurry/blade_flurry"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Shadowdancer",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/shadowdancer/shadowdancer"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Legionary",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/dungeon/delve/modifiers/legionary"
-                                                               }
-                                                 },
                                                  {
                                                      "when":  "Frost Giant\u0027s Greatsword",
                                                      "model":  {
@@ -141,48 +885,167 @@
                                              ],
                                    "fallback":  {
                                                     "type":  "minecraft:select",
-                                                    "property":  "monumenta:custom_data",
-                                                    "path":  "Gui.texture",
+                                                    "property":  "minecraft:component",
+                                                    "component":  "minecraft:custom_name",
                                                     "cases":  [
                                                                   {
-                                                                      "when":  "trigger_detail_empty",
+                                                                      "when":  "Nalatia\u0027s Galeblade",
                                                                       "model":  {
                                                                                     "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_empty"
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/nalatias_galeblade/nalatias_galeblade"
                                                                                 }
                                                                   },
                                                                   {
-                                                                      "when":  "Divine Justice",
+                                                                      "when":  "Regulated Cogblade",
                                                                       "model":  {
                                                                                     "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/skills/divine_justice"
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/regulated_cogblade/regulated_cogblade"
                                                                                 }
                                                                   },
                                                                   {
-                                                                      "when":  "Cloak and Dagger",
+                                                                      "when":  "Seafarer\u0027s Rapier",
                                                                       "model":  {
                                                                                     "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/skills/cloak_and_dagger"
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/fishing/seafarers_rapier/seafarers_rapier"
                                                                                 }
                                                                   },
                                                                   {
-                                                                      "when":  "Whirling Blade",
+                                                                      "when":  "Argentum Arbitrium",
                                                                       "model":  {
                                                                                     "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/whirling_blade"
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/sanguine_halls/argentum_arbitrium/argentum_arbitrium"
                                                                                 }
                                                                   },
                                                                   {
-                                                                      "when":  "Glorious Battle",
+                                                                      "when":  "Blade of Reclamation",
                                                                       "model":  {
                                                                                     "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/glorious_battle"
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/blade_of_reclamation/blade_of_reclamation"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Adanartis",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/arx_spirensis/adanartis/adanartis"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Will of the Codex",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/will_of_the_codex/will_of_the_codex"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Aggripa\u0027s Gearshredder",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skr/aggripas_gearshredder/aggripas_gearshredder"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Moonscarred Clockblade",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/the_tolumaeus/moonscarred_clockblade/moonscarred_clockblade"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Overgrown Bodkin",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/bewitched_dominion/overgrown_bodkin/overgrown_bodkin"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Harrakfar\u0027s Claw",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/locum_vernantia/harrakfars_claw/harrakfars_claw"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Aspect of the Sword",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_sword/aspect_of_the_sword"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Blade Flurry",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/blade_flurry/blade_flurry"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Shadowdancer",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/shadowdancer/shadowdancer"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Legionary",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/dungeon/delve/modifiers/legionary"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Frost Giant\u0027s Greatsword",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_greatsword/frost_giant_greatsword"
                                                                                 }
                                                                   }
                                                               ],
                                                     "fallback":  {
-                                                                     "type":  "minecraft:model",
-                                                                     "model":  "minecraft:item/iron_sword"
+                                                                     "type":  "minecraft:select",
+                                                                     "property":  "monumenta:custom_data",
+                                                                     "path":  "Gui.texture",
+                                                                     "cases":  [
+                                                                                   {
+                                                                                       "when":  "trigger_detail_empty",
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_empty"
+                                                                                                 }
+                                                                                   },
+                                                                                   {
+                                                                                       "when":  "Divine Justice",
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/skills/divine_justice"
+                                                                                                 }
+                                                                                   },
+                                                                                   {
+                                                                                       "when":  "Cloak and Dagger",
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/skills/cloak_and_dagger"
+                                                                                                 }
+                                                                                   },
+                                                                                   {
+                                                                                       "when":  "Whirling Blade",
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/whirling_blade"
+                                                                                                 }
+                                                                                   },
+                                                                                   {
+                                                                                       "when":  "Glorious Battle",
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/glorious_battle"
+                                                                                                 }
+                                                                                   }
+                                                                               ],
+                                                                     "fallback":  {
+                                                                                      "type":  "minecraft:model",
+                                                                                      "model":  "minecraft:item/iron_sword"
+                                                                                  }
                                                                  }
                                                 }
                                }

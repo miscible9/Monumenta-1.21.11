@@ -2,7 +2,6 @@
     "credit":  "Made with Blockbench",
     "parent":  "minecraft:item/generated",
     "textures":  {
-                     "1":  "claws2",
                      "layer0":  "monumenta_reborn:item/architects_ring/masterwork/bounty/serebrian_wristblade/serebrian_wristblade",
                      "particle":  "monumenta_reborn:item/architects_ring/masterwork/bounty/serebrian_wristblade/serebrian_wristblade"
                  },
