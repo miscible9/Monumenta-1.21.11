@@ -215,7 +215,17 @@
                                                                      "model":  "minecraft:item/snowball"
                                                                  }
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "6054c85b-c331-42d1-8900-93428702a26c",
+                                      "value":  "6054c85b-c331-42d1-8900-93428702a26c"
+                                  },
+                                  {
+                                      "contains":  "f309f1a6-9440-4b18-adea-cab20217eb52",
+                                      "value":  "f309f1a6-9440-4b18-adea-cab20217eb52"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

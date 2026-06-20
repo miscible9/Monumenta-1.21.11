@@ -38,7 +38,13 @@
                   "fallback":  {
                                    "type":  "minecraft:model",
                                    "model":  "minecraft:item/tipped_arrow"
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "c533926d-8c02-4dbf-91e8-268e66aaecca",
+                                      "value":  "c533926d-8c02-4dbf-91e8-268e66aaecca"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

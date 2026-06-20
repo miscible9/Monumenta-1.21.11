@@ -418,7 +418,21 @@
                                                                      "model":  "minecraft:item/honeycomb"
                                                                  }
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "64a3df19-f39d-433f-9a41-58130d77b2d0",
+                                      "value":  "64a3df19-f39d-433f-9a41-58130d77b2d0"
+                                  },
+                                  {
+                                      "contains":  "d3ec9f37-c765-48cb-b8b9-c43d0b801b9d",
+                                      "value":  "d3ec9f37-c765-48cb-b8b9-c43d0b801b9d"
+                                  },
+                                  {
+                                      "contains":  "ebe798c5-f94d-4b5a-af35-00af435226af",
+                                      "value":  "ebe798c5-f94d-4b5a-af35-00af435226af"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

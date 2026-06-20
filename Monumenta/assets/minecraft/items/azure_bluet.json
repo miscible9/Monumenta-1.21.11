@@ -38,7 +38,13 @@
                   "fallback":  {
                                    "type":  "minecraft:model",
                                    "model":  "minecraft:item/azure_bluet"
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "7fa51014-8fbb-4c23-8615-179892652238",
+                                      "value":  "7fa51014-8fbb-4c23-8615-179892652238"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

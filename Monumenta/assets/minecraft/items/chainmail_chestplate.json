@@ -358,7 +358,13 @@
                                                                      "property":  "minecraft:trim_material"
                                                                  }
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "7528d32b-60b1-4a33-94ac-1293d8f72848",
+                                      "value":  "7528d32b-60b1-4a33-94ac-1293d8f72848"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

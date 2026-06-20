@@ -179,7 +179,17 @@
                                                                      "model":  "minecraft:item/flower_pot"
                                                                  }
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3",
+                                      "value":  "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3"
+                                  },
+                                  {
+                                      "contains":  "a181289b-ce21-4c1a-87db-b2c786f3857f",
+                                      "value":  "a181289b-ce21-4c1a-87db-b2c786f3857f"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

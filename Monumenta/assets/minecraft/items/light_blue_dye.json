@@ -38,7 +38,13 @@
                   "fallback":  {
                                    "type":  "minecraft:model",
                                    "model":  "minecraft:item/light_blue_dye"
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "2644e698-634a-48f3-8aaf-e943888378bd",
+                                      "value":  "2644e698-634a-48f3-8aaf-e943888378bd"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

@@ -142,6 +142,7 @@ function Ensure-HopeSelect {
         type = "minecraft:select"
         property = "monumenta:custom_data"
         path = "Monumenta.PlayerModified.Infusions.Hope.Infuser"
+        matches = @()
         cases = @()
         fallback = $Definition["model"]
     }
@@ -339,6 +340,40 @@ function New-RuleMapping {
     return New-ModelMapping -ModelId $ModelId
 }
 
+function Normalize-HopeSelectMatches {
+    param([object] $Node)
+
+    if ($null -eq $Node) {
+        return
+    }
+
+    if ($Node -is [System.Collections.IDictionary]) {
+        if (Is-HopeSelect -Node $Node) {
+            if (-not $Node.Contains("matches")) {
+                $Node["matches"] = @()
+            }
+
+            foreach ($case in @($Node["cases"])) {
+                $when = [string]$case["when"]
+                if (-not [string]::IsNullOrWhiteSpace($when)) {
+                    Add-Match -Select $Node -Name $when
+                }
+            }
+        }
+
+        foreach ($key in @($Node.Keys)) {
+            Normalize-HopeSelectMatches -Node $Node[$key]
+        }
+        return
+    }
+
+    if ($Node -is [System.Collections.IEnumerable] -and -not ($Node -is [string])) {
+        foreach ($item in $Node) {
+            Normalize-HopeSelectMatches -Node $item
+        }
+    }
+}
+
 function Add-HopeCase {
     param(
         [System.Collections.IDictionary] $Definition,
@@ -349,6 +384,11 @@ function Add-HopeCase {
     )
 
     $hope = Ensure-HopeSelect -Definition $Definition
+    if (-not $hope.Contains("matches")) {
+        $hope["matches"] = @()
+    }
+    Add-Match -Select $hope -Name $Uuid
+
     $uuidCase = Find-Case -Select $hope -When $Uuid
 
     if ($null -eq $uuidCase) {
@@ -471,6 +511,7 @@ foreach ($propertyFile in Get-ChildItem -LiteralPath $sourceRoot -Recurse -Filte
 }
 
 foreach ($item in $cache.Keys) {
+    Normalize-HopeSelectMatches -Node $cache[$item]["model"]
     $cache[$item] | ConvertTo-Json -Depth 100 | Set-Content -LiteralPath (Join-Path $targetItemsRoot "$item.json") -Encoding UTF8
 }
 

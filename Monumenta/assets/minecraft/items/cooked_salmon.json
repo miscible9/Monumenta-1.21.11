@@ -38,7 +38,13 @@
                   "fallback":  {
                                    "type":  "minecraft:model",
                                    "model":  "minecraft:item/cooked_salmon"
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "3c655e0f-f652-4bdd-9d8d-5df8489472c9",
+                                      "value":  "3c655e0f-f652-4bdd-9d8d-5df8489472c9"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

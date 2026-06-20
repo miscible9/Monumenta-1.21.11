@@ -110,7 +110,17 @@
                                                     "type":  "minecraft:model",
                                                     "model":  "minecraft:item/wooden_axe"
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "b92bc43d-d7d8-4d7a-ba45-2cbf669f0809",
+                                      "value":  "b92bc43d-d7d8-4d7a-ba45-2cbf669f0809"
+                                  },
+                                  {
+                                      "contains":  "1cab3cbf-f557-44f2-b55c-e754adf59354",
+                                      "value":  "1cab3cbf-f557-44f2-b55c-e754adf59354"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

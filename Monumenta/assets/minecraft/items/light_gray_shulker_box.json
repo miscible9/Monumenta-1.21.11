@@ -785,7 +785,25 @@
                                                                   "texture":  "minecraft:shulker_light_gray"
                                                               }
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "8a350042-ed6a-474b-a4b1-86e6126e0be1",
+                                      "value":  "8a350042-ed6a-474b-a4b1-86e6126e0be1"
+                                  },
+                                  {
+                                      "contains":  "b8e3615f-9bc2-4f6d-b22c-9888c4ec2955",
+                                      "value":  "b8e3615f-9bc2-4f6d-b22c-9888c4ec2955"
+                                  },
+                                  {
+                                      "contains":  "78b8630f-7a8c-418e-b26d-79226fb755f4",
+                                      "value":  "78b8630f-7a8c-418e-b26d-79226fb755f4"
+                                  },
+                                  {
+                                      "contains":  "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3",
+                                      "value":  "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

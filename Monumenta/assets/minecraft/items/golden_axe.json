@@ -94,7 +94,13 @@
                                                     "type":  "minecraft:model",
                                                     "model":  "minecraft:item/golden_axe"
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "c6741ea8-5c0c-4a8e-8f7e-7c2c6eb88f4f",
+                                      "value":  "c6741ea8-5c0c-4a8e-8f7e-7c2c6eb88f4f"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

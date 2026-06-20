@@ -68,7 +68,17 @@
                   "fallback":  {
                                    "type":  "minecraft:model",
                                    "model":  "minecraft:item/stone_pickaxe"
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "82160fa4-e4f6-4746-ae1b-19d8d6c4a97e",
+                                      "value":  "82160fa4-e4f6-4746-ae1b-19d8d6c4a97e"
+                                  },
+                                  {
+                                      "contains":  "83ca35b3-9658-4e6d-8a5a-4a4e6b7ee921",
+                                      "value":  "83ca35b3-9658-4e6d-8a5a-4a4e6b7ee921"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

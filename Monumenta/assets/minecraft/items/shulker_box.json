@@ -144,7 +144,13 @@
                                                                   "texture":  "minecraft:shulker"
                                                               }
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "78b8630f-7a8c-418e-b26d-79226fb755f4",
+                                      "value":  "78b8630f-7a8c-418e-b26d-79226fb755f4"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

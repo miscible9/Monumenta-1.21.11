@@ -122,7 +122,13 @@
                                                                      "model":  "minecraft:item/wooden_sword"
                                                                  }
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "c30b33cf-8def-42d7-bc11-b32405f2898c",
+                                      "value":  "c30b33cf-8def-42d7-bc11-b32405f2898c"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

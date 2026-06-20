@@ -338,7 +338,25 @@
                                                                      "model":  "minecraft:item/amethyst_shard"
                                                                  }
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "88f27e97-3cf0-4180-83b7-e4ce88705a77",
+                                      "value":  "88f27e97-3cf0-4180-83b7-e4ce88705a77"
+                                  },
+                                  {
+                                      "contains":  "39f69695-61a6-4301-8e1c-2f31320b4a1a",
+                                      "value":  "39f69695-61a6-4301-8e1c-2f31320b4a1a"
+                                  },
+                                  {
+                                      "contains":  "3f0ad9d9-2e82-4e49-9ad3-fd95b762e6b5",
+                                      "value":  "3f0ad9d9-2e82-4e49-9ad3-fd95b762e6b5"
+                                  },
+                                  {
+                                      "contains":  "57b33f5d-9063-4e45-9544-fc7f3ddd48b9",
+                                      "value":  "57b33f5d-9063-4e45-9544-fc7f3ddd48b9"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

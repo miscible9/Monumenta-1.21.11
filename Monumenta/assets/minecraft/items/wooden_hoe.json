@@ -80,7 +80,13 @@
                                                     "type":  "minecraft:model",
                                                     "model":  "minecraft:item/wooden_hoe"
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "3dd2e66d-367e-40f7-9c0a-cf15198b92f1",
+                                      "value":  "3dd2e66d-367e-40f7-9c0a-cf15198b92f1"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

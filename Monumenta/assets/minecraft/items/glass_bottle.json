@@ -824,7 +824,37 @@
                                                                      "model":  "minecraft:item/glass_bottle"
                                                                  }
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "f055173c-1eea-40b0-b517-e2dd42ae5cdd",
+                                      "value":  "f055173c-1eea-40b0-b517-e2dd42ae5cdd"
+                                  },
+                                  {
+                                      "contains":  "75020851-9667-4af8-aa83-895e516e6c73",
+                                      "value":  "75020851-9667-4af8-aa83-895e516e6c73"
+                                  },
+                                  {
+                                      "contains":  "d3ec9f37-c765-48cb-b8b9-c43d0b801b9d",
+                                      "value":  "d3ec9f37-c765-48cb-b8b9-c43d0b801b9d"
+                                  },
+                                  {
+                                      "contains":  "ebe798c5-f94d-4b5a-af35-00af435226af",
+                                      "value":  "ebe798c5-f94d-4b5a-af35-00af435226af"
+                                  },
+                                  {
+                                      "contains":  "7dc9f5e5-3c34-45e0-a473-956f2ad1a5f4",
+                                      "value":  "7dc9f5e5-3c34-45e0-a473-956f2ad1a5f4"
+                                  },
+                                  {
+                                      "contains":  "13ac1c8f-bdf4-4d8b-ba62-66ade197d031",
+                                      "value":  "13ac1c8f-bdf4-4d8b-ba62-66ade197d031"
+                                  },
+                                  {
+                                      "contains":  "0d562c37-795c-41d4-90e5-7beb4fe7c8aa",
+                                      "value":  "0d562c37-795c-41d4-90e5-7beb4fe7c8aa"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

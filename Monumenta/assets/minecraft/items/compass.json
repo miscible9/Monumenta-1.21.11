@@ -3158,7 +3158,29 @@
                                                                 },
                                                     "property":  "minecraft:has_component"
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "762b3203-5c3c-4731-b192-79e87d7d566f",
+                                      "value":  "762b3203-5c3c-4731-b192-79e87d7d566f"
+                                  },
+                                  {
+                                      "contains":  "3f1692ff-62fa-4646-bcc1-60c58961ddb0",
+                                      "value":  "3f1692ff-62fa-4646-bcc1-60c58961ddb0"
+                                  },
+                                  {
+                                      "contains":  "5bec603a-1e09-4812-9598-3504116f635c",
+                                      "value":  "5bec603a-1e09-4812-9598-3504116f635c"
+                                  },
+                                  {
+                                      "contains":  "9922aae8-ec9c-4866-9cd6-6b7a22bd865a",
+                                      "value":  "9922aae8-ec9c-4866-9cd6-6b7a22bd865a"
+                                  },
+                                  {
+                                      "contains":  "0f4cd590-1356-4742-bdda-693e73bdfe41",
+                                      "value":  "0f4cd590-1356-4742-bdda-693e73bdfe41"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

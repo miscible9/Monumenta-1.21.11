@@ -112,7 +112,13 @@
                                                                      "model":  "minecraft:block/smithing_table"
                                                                  }
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "b481fb95-81cd-4cec-a05d-9bdfa16ff22d",
+                                      "value":  "b481fb95-81cd-4cec-a05d-9bdfa16ff22d"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

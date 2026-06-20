@@ -49,7 +49,13 @@
                   "fallback":  {
                                    "type":  "minecraft:model",
                                    "model":  "minecraft:item/pink_tulip"
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "48aaf20b-7fe2-4c6a-9bc5-9f602ff0a2cb",
+                                      "value":  "48aaf20b-7fe2-4c6a-9bc5-9f602ff0a2cb"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

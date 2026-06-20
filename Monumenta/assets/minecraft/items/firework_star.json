@@ -100,7 +100,13 @@
                                                                   }
                                                               ]
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "35f76a7d-60db-45f2-828c-6464d3800cc6",
+                                      "value":  "35f76a7d-60db-45f2-828c-6464d3800cc6"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

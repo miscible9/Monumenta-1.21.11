@@ -1106,7 +1106,13 @@
                                                                                   }
                                                                  }
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "b8e3615f-9bc2-4f6d-b22c-9888c4ec2955",
+                                      "value":  "b8e3615f-9bc2-4f6d-b22c-9888c4ec2955"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

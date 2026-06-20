@@ -94,7 +94,13 @@
                                                     "type":  "minecraft:model",
                                                     "model":  "minecraft:item/diamond_pickaxe"
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "cc6814db-a849-4749-aea0-a808e0d40e59",
+                                      "value":  "cc6814db-a849-4749-aea0-a808e0d40e59"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }

@@ -627,7 +627,17 @@
                                                                      "model":  "minecraft:block/loom"
                                                                  }
                                                 }
-                               }
+                               },
+                  "matches":  [
+                                  {
+                                      "contains":  "8a350042-ed6a-474b-a4b1-86e6126e0be1",
+                                      "value":  "8a350042-ed6a-474b-a4b1-86e6126e0be1"
+                                  },
+                                  {
+                                      "contains":  "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3",
+                                      "value":  "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3"
+                                  }
+                              ]
               },
     "oversized_in_gui":  true
 }
