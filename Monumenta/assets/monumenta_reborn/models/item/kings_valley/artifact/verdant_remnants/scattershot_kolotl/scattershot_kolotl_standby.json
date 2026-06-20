@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/artifact/verdant_remnants/scattershot_kolotl/scattershot_kolotl_standby"
+  }
+}

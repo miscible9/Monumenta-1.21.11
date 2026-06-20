@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/monumenta/legacy/kings_valley/the_ultimate_sin/the_ultimate_sin"
+  }
+}

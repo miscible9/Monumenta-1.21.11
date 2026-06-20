@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/architects_ring/tier2/bows/bow_of_stars/bow_of_stars_0"
+  }
+}

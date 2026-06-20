@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/rare/casino/callums_spellslinger/callums_spellslinger"
+  }
+}

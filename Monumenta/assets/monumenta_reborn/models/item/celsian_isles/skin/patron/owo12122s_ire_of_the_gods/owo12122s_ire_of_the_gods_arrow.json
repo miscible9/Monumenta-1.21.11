@@ -1,4 +1,5 @@
 {
+  "credit": "Made with Blockbench",
   "parent": "minecraft:item/generated",
   "textures": {
     "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/owo12122s_ire_of_the_gods/owo12122s_ire_of_the_gods_arrow"

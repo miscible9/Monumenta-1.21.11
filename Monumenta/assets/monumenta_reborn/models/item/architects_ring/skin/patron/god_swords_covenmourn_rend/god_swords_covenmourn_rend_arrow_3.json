@@ -1,140 +1,141 @@
-﻿{
-    "credit":  "Made with Blockbench",
-    "parent":  "minecraft:item/generated",
-    "textures":  {
-                     "layer0":  "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3"
-                 },
-    "display":  {
-                    "thirdperson_righthand":  {
-                                                  "rotation":  [
-                                                                   45,
-                                                                   -90,
-                                                                   90
-                                                               ],
-                                                  "translation":  [
-                                                                      -0.5,
-                                                                      -3,
-                                                                      0
-                                                                  ],
-                                                  "scale":  [
-                                                                3,
-                                                                3,
-                                                                0.75
-                                                            ]
-                                              },
-                    "thirdperson_lefthand":  {
-                                                 "rotation":  [
-                                                                  45,
-                                                                  90,
-                                                                  -90
-                                                              ],
-                                                 "translation":  [
-                                                                     -0.5,
-                                                                     -3,
-                                                                     0
-                                                                 ],
-                                                 "scale":  [
-                                                               3,
-                                                               3,
-                                                               0.75
-                                                           ]
-                                             },
-                    "firstperson_righthand":  {
-                                                  "rotation":  [
-                                                                   36,
-                                                                   -95,
-                                                                   77
-                                                               ],
-                                                  "translation":  [
-                                                                      8.5,
-                                                                      -1,
-                                                                      5
-                                                                  ],
-                                                  "scale":  [
-                                                                2.4,
-                                                                2.4,
-                                                                0.6
-                                                            ]
-                                              },
-                    "firstperson_lefthand":  {
-                                                 "rotation":  [
-                                                                  35,
-                                                                  80,
-                                                                  -77
-                                                              ],
-                                                 "translation":  [
-                                                                     7,
-                                                                     -1,
-                                                                     5
-                                                                 ],
-                                                 "scale":  [
-                                                               2.4,
-                                                               2.4,
-                                                               0.6
-                                                           ]
-                                             },
-                    "ground":  {
-                                   "rotation":  [
-                                                    0,
-                                                    0,
-                                                    45
-                                                ],
-                                   "translation":  [
-                                                       0,
-                                                       3,
-                                                       2
-                                                   ],
-                                   "scale":  [
-                                                 2,
-                                                 2,
-                                                 0.5
-                                             ]
-                               },
-                    "gui":  {
-                                "translation":  [
-                                                    3,
-                                                    -7,
-                                                    0
-                                                ],
-                                "scale":  [
-                                              4,
-                                              4,
-                                              1
-                                          ]
-                            },
-                    "head":  {
-                                 "rotation":  [
-                                                  0,
-                                                  0,
-                                                  99
-                                              ],
-                                 "translation":  [
-                                                     0,
-                                                     -14.5,
-                                                     6.75
-                                                 ],
-                                 "scale":  [
-                                               4,
-                                               4,
-                                               1
-                                           ]
-                             },
-                    "fixed":  {
-                                  "rotation":  [
-                                                   -180,
-                                                   0,
-                                                   -180
-                                               ],
-                                  "translation":  [
-                                                      0.5,
-                                                      0.25,
-                                                      -0.5
-                                                  ],
-                                  "scale":  [
-                                                4,
-                                                4,
-                                                1
-                                            ]
-                              }
-                }
+{
+  "format_version": "1.21.6",
+  "credit": "Made with Blockbench",
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/architects_ring/skin/patron/god_swords_covenmourn_rend/god_swords_covenmourn_rend_arrow_3"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        45,
+        -90,
+        90
+      ],
+      "translation": [
+        -0.5,
+        -3,
+        0
+      ],
+      "scale": [
+        3,
+        3,
+        0.75
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        45,
+        90,
+        -90
+      ],
+      "translation": [
+        -0.5,
+        -3,
+        0
+      ],
+      "scale": [
+        3,
+        3,
+        0.75
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        38,
+        -90,
+        77
+      ],
+      "translation": [
+        0,
+        -1,
+        5
+      ],
+      "scale": [
+        2.4,
+        2.4,
+        0.6
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        38,
+        90,
+        -77
+      ],
+      "translation": [
+        0,
+        -1,
+        5
+      ],
+      "scale": [
+        2.4,
+        2.4,
+        0.6
+      ]
+    },
+    "ground": {
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "translation": [
+        0,
+        3,
+        2
+      ],
+      "scale": [
+        2,
+        2,
+        0.5
+      ]
+    },
+    "gui": {
+      "translation": [
+        3,
+        -7,
+        0
+      ],
+      "scale": [
+        4,
+        4,
+        1
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        0,
+        99
+      ],
+      "translation": [
+        0,
+        -14.5,
+        6.75
+      ],
+      "scale": [
+        4,
+        4,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -180,
+        0,
+        -180
+      ],
+      "translation": [
+        0.5,
+        0.25,
+        -0.5
+      ],
+      "scale": [
+        4,
+        4,
+        1
+      ]
+    }
+  }
 }

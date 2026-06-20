@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/tier3/bows/quickload_crossbow/quickload_crossbow"
+  }
+}

@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "monumenta_reborn:item/celsian_isles/epic/boss/ire_of_the_gods/ire_of_the_gods_pulling_0"
+    "layer0": "monumenta_reborn:item/celsian_isles/epic/boss/ire_of_the_gods/ire_of_the_gods"
   },
   "display": {
     "thirdperson_righthand": {

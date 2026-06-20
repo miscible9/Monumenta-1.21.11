@@ -1,6 +1,76 @@
-﻿{
-    "parent":  "monumenta_reborn:item/source_models/crossbow_big_gun_loaded",
-    "textures":  {
-                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/oneiro_mavros/oneiro_mavros_arrow"
-                 }
+{
+  "parent": "monumenta_reborn:item/source_models/crossbow_big_gun_loaded",
+  "textures": {
+    "layer0": "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/oneiro_mavros/oneiro_mavros_arrow"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -90,
+        0,
+        -60
+      ],
+      "translation": [
+        2,
+        0.1,
+        -3
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -90,
+        0,
+        30
+      ],
+      "translation": [
+        2,
+        0.1,
+        -3
+      ],
+      "scale": [
+        0.9,
+        0.9,
+        0.9
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -90,
+        0,
+        -55
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -90,
+        0,
+        35
+      ],
+      "translation": [
+        1.13,
+        3.2,
+        1.13
+      ],
+      "scale": [
+        0.68,
+        0.68,
+        0.68
+      ]
+    }
+  }
 }
