@@ -5,7 +5,8 @@
     32
   ],
   "textures": {
-    "1": "monumenta_reborn:item/kings_valley/skin/patron/fishy3927_jungles_requiem/fishy3927_jungles_requiem"
+    "1": "monumenta_reborn:item/kings_valley/skin/patron/fishy3927_jungles_requiem/fishy3927_jungles_requiem",
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/fishy3927_jungles_requiem/fishy3927_jungles_requiem"
   },
   "elements": [
     {

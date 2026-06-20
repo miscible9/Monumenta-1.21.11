@@ -5,7 +5,8 @@
     64
   ],
   "textures": {
-    "0": "monumenta_reborn:item/celsian_isles/skin/patron/k1smet0807_firmament/k1smet0807_firmament"
+    "0": "monumenta_reborn:item/celsian_isles/skin/patron/k1smet0807_firmament/k1smet0807_firmament",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/k1smet0807_firmament/k1smet0807_firmament"
   },
   "elements": [
     {

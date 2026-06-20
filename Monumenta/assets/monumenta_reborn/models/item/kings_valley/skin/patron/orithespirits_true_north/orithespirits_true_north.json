@@ -5,7 +5,8 @@
     64
   ],
   "textures": {
-    "1": "monumenta_reborn:item/kings_valley/skin/patron/orithespirits_true_north/orithespirits_true_north"
+    "1": "monumenta_reborn:item/kings_valley/skin/patron/orithespirits_true_north/orithespirits_true_north",
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/orithespirits_true_north/orithespirits_true_north"
   },
   "elements": [
     {

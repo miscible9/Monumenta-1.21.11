@@ -1,6 +1,7 @@
 {
   "textures": {
-    "all": "monumenta_reborn:item/celsian_isles/skin/patron/resonates_firmament/resonates_firmament"
+    "all": "monumenta_reborn:item/celsian_isles/skin/patron/resonates_firmament/resonates_firmament",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/resonates_firmament/resonates_firmament"
   },
   "elements": [
     {

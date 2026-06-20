@@ -1,120 +1,348 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
-                  "cases":  [
-                                {
-                                    "when":  "c6741ea8-5c0c-4a8e-8f7e-7c2c6eb88f4f",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Memoria Ancestrale",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/homeostatic_punks_memoria_ancestrale/homeostatic_punks_memoria_ancestrale"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Memoria Ancestrale",
-                                                                                       "value":  "Memoria Ancestrale"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Memoria Ancestrale",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/homeostatic_punks_memoria_ancestrale/homeostatic_punks_memoria_ancestrale"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Extinction",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/hunts/extinction/extinction"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Memoria Ancestrale",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/memoria_ancestrale/memoria_ancestrale"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Courage of the Rampart",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/celestial_rampart/courage_of_the_rampart/courage_of_the_rampart"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/golden_axe"
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Extinction",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/hunts/extinction/extinction"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Memoria Ancestrale",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/memoria_ancestrale/memoria_ancestrale"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Courage of the Rampart",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/celestial_rampart/courage_of_the_rampart/courage_of_the_rampart"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "minecraft:item/golden_axe"
-                                                }
-                               },
-                  "matches":  [
-                                  {
-                                      "contains":  "c6741ea8-5c0c-4a8e-8f7e-7c2c6eb88f4f",
-                                      "value":  "c6741ea8-5c0c-4a8e-8f7e-7c2c6eb88f4f"
-                                  }
-                              ]
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "cases": [
+      {
+        "when": "c6741ea8-5c0c-4a8e-8f7e-7c2c6eb88f4f",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Memoria Ancestrale",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/homeostatic_punks_memoria_ancestrale/homeostatic_punks_memoria_ancestrale"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Memoria Ancestrale",
+                "value": "Memoria Ancestrale"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Memoria Ancestrale",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/homeostatic_punks_memoria_ancestrale/homeostatic_punks_memoria_ancestrale"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Extinction",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/hunts/extinction/extinction"
+                  }
+                },
+                {
+                  "when": "Memoria Ancestrale",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skt/memoria_ancestrale/memoria_ancestrale"
+                  }
+                },
+                {
+                  "when": "Courage of the Rampart",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/star_point/celestial_rampart/courage_of_the_rampart/courage_of_the_rampart"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/golden_axe"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "a9ee61fb-16f4-40a0-9d05-d9dd0e16b3b5",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Colossal Crusher",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/tuesdayshark_colossal_crusher/tuesdayshark_colossal_crusher"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Colossal Crusher",
+                "value": "Colossal Crusher"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Colossal Crusher",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/tuesdayshark_colossal_crusher/tuesdayshark_colossal_crusher"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Extinction",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/hunts/extinction/extinction"
+                  }
+                },
+                {
+                  "when": "Memoria Ancestrale",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skt/memoria_ancestrale/memoria_ancestrale"
+                  }
+                },
+                {
+                  "when": "Courage of the Rampart",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/star_point/celestial_rampart/courage_of_the_rampart/courage_of_the_rampart"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/golden_axe"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "5d4d33c8-df3f-4625-a3aa-2a5a3b4959f8",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Clearcut",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/avocados_clearcut/avocados_clearcut"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Clearcut",
+                "value": "Clearcut"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Clearcut",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/avocados_clearcut/avocados_clearcut"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Extinction",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/hunts/extinction/extinction"
+                  }
+                },
+                {
+                  "when": "Memoria Ancestrale",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skt/memoria_ancestrale/memoria_ancestrale"
+                  }
+                },
+                {
+                  "when": "Courage of the Rampart",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/star_point/celestial_rampart/courage_of_the_rampart/courage_of_the_rampart"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/golden_axe"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "489ec4cd-43b6-4b3d-880d-f1002a467c80",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Clearcut",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/ellie_creatures_clearcut/ellie_creatures_clearcut"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Clearcut",
+                "value": "Clearcut"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Clearcut",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/ellie_creatures_clearcut/ellie_creatures_clearcut"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Extinction",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/hunts/extinction/extinction"
+                  }
+                },
+                {
+                  "when": "Memoria Ancestrale",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skt/memoria_ancestrale/memoria_ancestrale"
+                  }
+                },
+                {
+                  "when": "Courage of the Rampart",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/star_point/celestial_rampart/courage_of_the_rampart/courage_of_the_rampart"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/golden_axe"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "Extinction",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/hunts/extinction/extinction"
+          }
+        },
+        {
+          "when": "Memoria Ancestrale",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/skt/memoria_ancestrale/memoria_ancestrale"
+          }
+        },
+        {
+          "when": "Courage of the Rampart",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/star_point/celestial_rampart/courage_of_the_rampart/courage_of_the_rampart"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/golden_axe"
+      }
+    },
+    "matches": [
+      {
+        "contains": "c6741ea8-5c0c-4a8e-8f7e-7c2c6eb88f4f",
+        "value": "c6741ea8-5c0c-4a8e-8f7e-7c2c6eb88f4f"
+      },
+      {
+        "contains": "a9ee61fb-16f4-40a0-9d05-d9dd0e16b3b5",
+        "value": "a9ee61fb-16f4-40a0-9d05-d9dd0e16b3b5"
+      },
+      {
+        "contains": "5d4d33c8-df3f-4625-a3aa-2a5a3b4959f8",
+        "value": "5d4d33c8-df3f-4625-a3aa-2a5a3b4959f8"
+      },
+      {
+        "contains": "489ec4cd-43b6-4b3d-880d-f1002a467c80",
+        "value": "489ec4cd-43b6-4b3d-880d-f1002a467c80"
+      }
+    ]
+  },
+  "oversized_in_gui": true
 }

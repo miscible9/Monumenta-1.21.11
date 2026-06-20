@@ -1,6 +1,6 @@
 {
   "textures": {
-    "particle": "#layer0",
+    "particle": "monumenta_reborn:item/kings_valley/skin/patron/bonnys_heart_of_the_jungle/bonnys_heart_of_the_jungle",
     "layer0": "monumenta_reborn:item/kings_valley/skin/patron/bonnys_heart_of_the_jungle/bonnys_heart_of_the_jungle"
   },
   "elements": [

@@ -1,154 +1,358 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
-                  "cases":  [
-                                {
-                                    "when":  "b92bc43d-d7d8-4d7a-ba45-2cbf669f0809",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "The Vedha\u0027s Soulcrusher",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/mscr_the_vedhas_soulcrusher/mscr_the_vedhas_soulcrusher"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "The Vedha\u0027s Soulcrusher",
-                                                                                       "value":  "The Vedha\u0027s Soulcrusher"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "The Vedha\u0027s Soulcrusher",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/mscr_the_vedhas_soulcrusher/mscr_the_vedhas_soulcrusher"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "The Vedha\u0027s Soulcrusher",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/the_vedhas_soulcrusher/the_vedhas_soulcrusher"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/wooden_axe"
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                },
-                                {
-                                    "when":  "1cab3cbf-f557-44f2-b55c-e754adf59354",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "The Vedha\u0027s Soulcrusher",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/nebz_vedhas_soulcrusher/nebz_vedhas_soulcrusher"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "The Vedha\u0027s Soulcrusher",
-                                                                                       "value":  "The Vedha\u0027s Soulcrusher"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "The Vedha\u0027s Soulcrusher",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/nebz_vedhas_soulcrusher/nebz_vedhas_soulcrusher"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "The Vedha\u0027s Soulcrusher",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/the_vedhas_soulcrusher/the_vedhas_soulcrusher"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/wooden_axe"
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "The Vedha\u0027s Soulcrusher",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/the_vedhas_soulcrusher/the_vedhas_soulcrusher"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "minecraft:item/wooden_axe"
-                                                }
-                               },
-                  "matches":  [
-                                  {
-                                      "contains":  "b92bc43d-d7d8-4d7a-ba45-2cbf669f0809",
-                                      "value":  "b92bc43d-d7d8-4d7a-ba45-2cbf669f0809"
-                                  },
-                                  {
-                                      "contains":  "1cab3cbf-f557-44f2-b55c-e754adf59354",
-                                      "value":  "1cab3cbf-f557-44f2-b55c-e754adf59354"
-                                  }
-                              ]
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "cases": [
+      {
+        "when": "b92bc43d-d7d8-4d7a-ba45-2cbf669f0809",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "The Vedha's Soulcrusher",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/mscr_the_vedhas_soulcrusher/mscr_the_vedhas_soulcrusher"
+              }
+            },
+            {
+              "when": "Entcrusher",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/mscrs_entcrusher/mscrs_entcrusher2"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "The Vedha's Soulcrusher",
+                "value": "The Vedha's Soulcrusher"
               },
-    "oversized_in_gui":  true
+              {
+                "contains": "Entcrusher",
+                "value": "Entcrusher"
+              }
+            ],
+            "cases": [
+              {
+                "when": "The Vedha's Soulcrusher",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/mscr_the_vedhas_soulcrusher/mscr_the_vedhas_soulcrusher"
+                }
+              },
+              {
+                "when": "Entcrusher",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/mscrs_entcrusher/mscrs_entcrusher2"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "The Vedha's Soulcrusher",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/blue/the_vedhas_soulcrusher/the_vedhas_soulcrusher"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/wooden_axe"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "1cab3cbf-f557-44f2-b55c-e754adf59354",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "The Vedha's Soulcrusher",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/nebz_vedhas_soulcrusher/nebz_vedhas_soulcrusher"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "The Vedha's Soulcrusher",
+                "value": "The Vedha's Soulcrusher"
+              }
+            ],
+            "cases": [
+              {
+                "when": "The Vedha's Soulcrusher",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/nebz_vedhas_soulcrusher/nebz_vedhas_soulcrusher"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "The Vedha's Soulcrusher",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/blue/the_vedhas_soulcrusher/the_vedhas_soulcrusher"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/wooden_axe"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "5271d135-3e29-4ed3-bd09-1c40c0195585",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Entcrusher",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/mscrs_entcrusher/mscrs_entcrusher"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Entcrusher",
+                "value": "Entcrusher"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Entcrusher",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/mscrs_entcrusher/mscrs_entcrusher"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "The Vedha's Soulcrusher",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/blue/the_vedhas_soulcrusher/the_vedhas_soulcrusher"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/wooden_axe"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "0d46334e-97eb-4ca4-a7c7-a3563947c0e9",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Entcrusher",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/whyprophecys_entcrusher/whyprophecys_entcrusher"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Entcrusher",
+                "value": "Entcrusher"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Entcrusher",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/whyprophecys_entcrusher/whyprophecys_entcrusher"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "The Vedha's Soulcrusher",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/blue/the_vedhas_soulcrusher/the_vedhas_soulcrusher"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/wooden_axe"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "49efe6a3-95c9-4fbf-a215-c66c40602cdb",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "C'Axtal's Crusher",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/darthspiders_caxtals_crusher/darthspider_caxtals_crusher"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "C'Axtal's Crusher",
+                "value": "C'Axtal's Crusher"
+              }
+            ],
+            "cases": [
+              {
+                "when": "C'Axtal's Crusher",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/darthspiders_caxtals_crusher/darthspider_caxtals_crusher"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "The Vedha's Soulcrusher",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/blue/the_vedhas_soulcrusher/the_vedhas_soulcrusher"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/wooden_axe"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "The Vedha's Soulcrusher",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/blue/the_vedhas_soulcrusher/the_vedhas_soulcrusher"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/wooden_axe"
+      }
+    },
+    "matches": [
+      {
+        "contains": "b92bc43d-d7d8-4d7a-ba45-2cbf669f0809",
+        "value": "b92bc43d-d7d8-4d7a-ba45-2cbf669f0809"
+      },
+      {
+        "contains": "1cab3cbf-f557-44f2-b55c-e754adf59354",
+        "value": "1cab3cbf-f557-44f2-b55c-e754adf59354"
+      },
+      {
+        "contains": "5271d135-3e29-4ed3-bd09-1c40c0195585",
+        "value": "5271d135-3e29-4ed3-bd09-1c40c0195585"
+      },
+      {
+        "contains": "0d46334e-97eb-4ca4-a7c7-a3563947c0e9",
+        "value": "0d46334e-97eb-4ca4-a7c7-a3563947c0e9"
+      },
+      {
+        "contains": "49efe6a3-95c9-4fbf-a215-c66c40602cdb",
+        "value": "49efe6a3-95c9-4fbf-a215-c66c40602cdb"
+      }
+    ]
+  },
+  "oversized_in_gui": true
 }

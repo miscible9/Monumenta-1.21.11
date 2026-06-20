@@ -7,7 +7,7 @@
   "textures": {
     "0": "monumenta_reborn:block/monumenta/gui/class_selection/spec_select/spec_select_bg",
     "particle": "monumenta_reborn:block/monumenta/gui/class_selection/spec_select/spec_select_bg",
-    "missing": "monumenta_reborn:block/source_models/gui/empty"
+    "missing": "monumenta_reborn:item/misc/empty"
   },
   "elements": [
     {

@@ -1,44 +1,1073 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "plain.display.Name",
-                  "fallback_paths":  [
-                                         "display.Name"
-                                     ],
-                  "matches":  [
-                                  {
-                                      "contains":  "Fruit of Life",
-                                      "value":  "Fruit of Life"
-                                  }
-                              ],
-                  "cases":  [
-                                {
-                                    "when":  "Fruit of Life",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Fruit of Life",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "minecraft:item/popped_chorus_fruit"
-                                                }
-                               }
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "d6702797-39c3-4ce2-9b91-f128e71bb705",
+        "value": "d6702797-39c3-4ce2-9b91-f128e71bb705"
+      },
+      {
+        "contains": "e39f84a0-3e87-40a8-9c7f-a9bde70f82df",
+        "value": "e39f84a0-3e87-40a8-9c7f-a9bde70f82df"
+      },
+      {
+        "contains": "52fbcde4-55dc-40ad-aca8-cfad946fccfa",
+        "value": "52fbcde4-55dc-40ad-aca8-cfad946fccfa"
+      },
+      {
+        "contains": "52b101ec-c945-433f-bd1a-0c20d631166c",
+        "value": "52b101ec-c945-433f-bd1a-0c20d631166c"
+      },
+      {
+        "contains": "6a98623c-c5bb-42c2-b50c-6687c7bc8c7c",
+        "value": "6a98623c-c5bb-42c2-b50c-6687c7bc8c7c"
+      },
+      {
+        "contains": "cdc0012c-ae6f-4930-992f-9fd9c19c3c68",
+        "value": "cdc0012c-ae6f-4930-992f-9fd9c19c3c68"
+      },
+      {
+        "contains": "d530499f-69d9-4421-8357-dbfde7dd1714",
+        "value": "d530499f-69d9-4421-8357-dbfde7dd1714"
+      },
+      {
+        "contains": "f374dfda-9760-4d74-aae8-7be7f61294b5",
+        "value": "f374dfda-9760-4d74-aae8-7be7f61294b5"
+      },
+      {
+        "contains": "9eb876b3-bd6c-4dcf-96c2-90405dc46a4b",
+        "value": "9eb876b3-bd6c-4dcf-96c2-90405dc46a4b"
+      },
+      {
+        "contains": "27b2315d-8040-4971-835a-0cb735728268",
+        "value": "27b2315d-8040-4971-835a-0cb735728268"
+      },
+      {
+        "contains": "0a8eb423-b9ab-47da-8a9a-b2deecb7659e",
+        "value": "0a8eb423-b9ab-47da-8a9a-b2deecb7659e"
+      },
+      {
+        "contains": "a850c852-9b45-4ad1-a9e6-94bf7ea50596",
+        "value": "a850c852-9b45-4ad1-a9e6-94bf7ea50596"
+      }
+    ],
+    "cases": [
+      {
+        "when": "d6702797-39c3-4ce2-9b91-f128e71bb705",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Fruit of Life",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/excellentbears_fruit_of_life/excellentbears_fruit_of_life_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Fruit of Life",
+                "value": "Fruit of Life"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Fruit of Life",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/excellentbears_fruit_of_life/excellentbears_fruit_of_life_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Fruit of Life",
+                  "value": "Fruit of Life"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Fruit of Life",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Fruit of Life",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/popped_chorus_fruit"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "e39f84a0-3e87-40a8-9c7f-a9bde70f82df",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Fruit of Life",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/gnarzys_fruit_of_life/gnarzys_fruit_of_life_cd"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Fruit of Life",
+                "value": "Fruit of Life"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Fruit of Life",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/gnarzys_fruit_of_life/gnarzys_fruit_of_life_cd"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Fruit of Life",
+                  "value": "Fruit of Life"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Fruit of Life",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Fruit of Life",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/popped_chorus_fruit"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "52fbcde4-55dc-40ad-aca8-cfad946fccfa",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Nihilo Pome",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/honoka_pitaya_nihilo_pome/honoka_pitaya_nihilo_pome_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Nihilo Pome",
+                "value": "Nihilo Pome"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Nihilo Pome",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/honoka_pitaya_nihilo_pome/honoka_pitaya_nihilo_pome_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Fruit of Life",
+                  "value": "Fruit of Life"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Fruit of Life",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Fruit of Life",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/popped_chorus_fruit"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "52b101ec-c945-433f-bd1a-0c20d631166c",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Nihilo Pome",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/kio_nihilo_pome/kio_nihilo_pome"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Nihilo Pome",
+                "value": "Nihilo Pome"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Nihilo Pome",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/kio_nihilo_pome/kio_nihilo_pome"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Fruit of Life",
+                  "value": "Fruit of Life"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Fruit of Life",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Fruit of Life",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/popped_chorus_fruit"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "6a98623c-c5bb-42c2-b50c-6687c7bc8c7c",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Nihilo Pome",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/mimis_nihilo_pome/mimis_nihilo_pome_cd"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Nihilo Pome",
+                "value": "Nihilo Pome"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Nihilo Pome",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/mimis_nihilo_pome/mimis_nihilo_pome_cd"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Fruit of Life",
+                  "value": "Fruit of Life"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Fruit of Life",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Fruit of Life",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/popped_chorus_fruit"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "cdc0012c-ae6f-4930-992f-9fd9c19c3c68",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Fruit of Life",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/mrbspetabytes_fruit_of_life/mrbspetabytes_fruit_of_life_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Fruit of Life",
+                "value": "Fruit of Life"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Fruit of Life",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/mrbspetabytes_fruit_of_life/mrbspetabytes_fruit_of_life_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Fruit of Life",
+                  "value": "Fruit of Life"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Fruit of Life",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Fruit of Life",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/popped_chorus_fruit"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "d530499f-69d9-4421-8357-dbfde7dd1714",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Fruit of Life",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/pandamoniums_fruit_of_life/pandamoniums_fruit_of_life_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Fruit of Life",
+                "value": "Fruit of Life"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Fruit of Life",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/pandamoniums_fruit_of_life/pandamoniums_fruit_of_life_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Fruit of Life",
+                  "value": "Fruit of Life"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Fruit of Life",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Fruit of Life",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/popped_chorus_fruit"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "f374dfda-9760-4d74-aae8-7be7f61294b5",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Nihilo Pome",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/signal_pome/signal_pome_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Nihilo Pome",
+                "value": "Nihilo Pome"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Nihilo Pome",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/signal_pome/signal_pome_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Fruit of Life",
+                  "value": "Fruit of Life"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Fruit of Life",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Fruit of Life",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/popped_chorus_fruit"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "9eb876b3-bd6c-4dcf-96c2-90405dc46a4b",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Fruit of Life",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/sunnytian_awas_fruit_of_life/sunnytian_awas_fruit_of_life_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Fruit of Life",
+                "value": "Fruit of Life"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Fruit of Life",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/sunnytian_awas_fruit_of_life/sunnytian_awas_fruit_of_life_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Fruit of Life",
+                  "value": "Fruit of Life"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Fruit of Life",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Fruit of Life",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/popped_chorus_fruit"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "27b2315d-8040-4971-835a-0cb735728268",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Fruit of Life",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/weekendtechs_fruit_of_life/weekendtechs_fruit_of_life_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Fruit of Life",
+                "value": "Fruit of Life"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Fruit of Life",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/weekendtechs_fruit_of_life/weekendtechs_fruit_of_life_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Fruit of Life",
+                  "value": "Fruit of Life"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Fruit of Life",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Fruit of Life",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/popped_chorus_fruit"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "0a8eb423-b9ab-47da-8a9a-b2deecb7659e",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Fruit of Life",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/weekendtechs_fruit_of_life/weekendtechs_fruit_of_life_cooldown2_electric_boogaloo"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Fruit of Life",
+                "value": "Fruit of Life"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Fruit of Life",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/weekendtechs_fruit_of_life/weekendtechs_fruit_of_life_cooldown2_electric_boogaloo"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Fruit of Life",
+                  "value": "Fruit of Life"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Fruit of Life",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Fruit of Life",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/popped_chorus_fruit"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "a850c852-9b45-4ad1-a9e6-94bf7ea50596",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Fruit of Life",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/xchocolatas_fruit_of_life/xchocolatas_fruit_of_life_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Fruit of Life",
+                "value": "Fruit of Life"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Fruit of Life",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/xchocolatas_fruit_of_life/xchocolatas_fruit_of_life_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Fruit of Life",
+                  "value": "Fruit of Life"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Fruit of Life",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Fruit of Life",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/popped_chorus_fruit"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "monumenta:custom_data",
+      "path": "plain.display.Name",
+      "fallback_paths": [
+        "display.Name"
+      ],
+      "matches": [
+        {
+          "contains": "Fruit of Life",
+          "value": "Fruit of Life"
+        }
+      ],
+      "cases": [
+        {
+          "when": "Fruit of Life",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+          {
+            "when": "Fruit of Life",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/celsian_isles/epic/delves/fruit_of_life/fruit_of_life_cooldown"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/popped_chorus_fruit"
+        }
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

@@ -7,7 +7,8 @@
   "textures": {
     "0": "monumenta_reborn:item/celsian_isles/skin/patron/xernials_fleshbreaker/xernials_fleshbreaker",
     "1": "monumenta_reborn:item/celsian_isles/skin/patron/xernials_fleshbreaker/xernials_fleshbreaker_text",
-    "missing": "monumenta_reborn:item/source_models/misc/empty"
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/xernials_fleshbreaker/xernials_fleshbreaker",
+    "missing": "monumenta_reborn:item/misc/empty"
   },
   "elements": [
     {

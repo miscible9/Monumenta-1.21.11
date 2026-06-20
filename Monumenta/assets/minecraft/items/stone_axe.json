@@ -1,137 +1,502 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "plain.display.Name",
-                  "fallback_paths":  [
-                                         "display.Name"
-                                     ],
-                  "matches":  [
-                                  {
-                                      "contains":  "Warrior (No Specialization)",
-                                      "value":  "Warrior (No Specialization)"
-                                  },
-                                  {
-                                      "contains":  "Warrior Class Skills",
-                                      "value":  "Warrior Class Skills"
-                                  },
-                                  {
-                                      "contains":  "Warrior (Berserker)",
-                                      "value":  "Warrior (Berserker)"
-                                  },
-                                  {
-                                      "contains":  "Warrior (Guardian)",
-                                      "value":  "Warrior (Guardian)"
-                                  },
-                                  {
-                                      "contains":  "Warrior",
-                                      "value":  "Warrior"
-                                  }
-                              ],
-                  "cases":  [
-                                {
-                                    "when":  "Warrior",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
-                                              }
-                                },
-                                {
-                                    "when":  "Warrior (Berserker)",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/berserker2"
-                                              }
-                                },
-                                {
-                                    "when":  "Warrior (Guardian)",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/guardian2"
-                                              }
-                                },
-                                {
-                                    "when":  "Warrior (No Specialization)",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/warrior2"
-                                              }
-                                },
-                                {
-                                    "when":  "Warrior Class Skills",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Hammer of Legacy",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/forsaken_manor/hammer_of_legacy/hammer_of_legacy"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Warrior (Berserker)",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/berserker2"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Warrior (Guardian)",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/guardian2"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Warrior",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Warrior Class Skills",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Warrior (No Specialization)",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/warrior2"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:select",
-                                                    "property":  "monumenta:custom_data",
-                                                    "path":  "Gui.texture",
-                                                    "cases":  [
-                                                                  {
-                                                                      "when":  "Brute Force",
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/brute_force"
-                                                                                }
-                                                                  }
-                                                              ],
-                                                    "fallback":  {
-                                                                     "type":  "minecraft:model",
-                                                                     "model":  "minecraft:item/stone_axe"
-                                                                 }
-                                                }
-                               }
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "8963df29-1fe4-447c-81c0-8ed27da38361",
+        "value": "8963df29-1fe4-447c-81c0-8ed27da38361"
+      },
+      {
+        "contains": "a9203303-dfb5-4eab-b94d-3f5552e91466",
+        "value": "a9203303-dfb5-4eab-b94d-3f5552e91466"
+      }
+    ],
+    "cases": [
+      {
+        "when": "8963df29-1fe4-447c-81c0-8ed27da38361",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Threadwarped Tkaa",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/crusaders_threadwarped_tkaa/crusaders_threadwarped_tkaa"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Threadwarped Tkaa",
+                "value": "Threadwarped Tkaa"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Threadwarped Tkaa",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/crusaders_threadwarped_tkaa/crusaders_threadwarped_tkaa"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Warrior (No Specialization)",
+                  "value": "Warrior (No Specialization)"
+                },
+                {
+                  "contains": "Warrior Class Skills",
+                  "value": "Warrior Class Skills"
+                },
+                {
+                  "contains": "Warrior (Berserker)",
+                  "value": "Warrior (Berserker)"
+                },
+                {
+                  "contains": "Warrior (Guardian)",
+                  "value": "Warrior (Guardian)"
+                },
+                {
+                  "contains": "Warrior",
+                  "value": "Warrior"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Warrior",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
+                  }
+                },
+                {
+                  "when": "Warrior (Berserker)",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/class/icons/warrior/berserker2"
+                  }
+                },
+                {
+                  "when": "Warrior (Guardian)",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/class/icons/warrior/guardian2"
+                  }
+                },
+                {
+                  "when": "Warrior (No Specialization)",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior2"
+                  }
+                },
+                {
+                  "when": "Warrior Class Skills",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Hammer of Legacy",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/forsaken_manor/hammer_of_legacy/hammer_of_legacy"
+                    }
+                  },
+                  {
+                    "when": "Warrior (Berserker)",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/warrior/berserker2"
+                    }
+                  },
+                  {
+                    "when": "Warrior (Guardian)",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/warrior/guardian2"
+                    }
+                  },
+                  {
+                    "when": "Warrior",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
+                    }
+                  },
+                  {
+                    "when": "Warrior Class Skills",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
+                    }
+                  },
+                  {
+                    "when": "Warrior (No Specialization)",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior2"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "Brute Force",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/class/icons/warrior/skills/brute_force"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/stone_axe"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "a9203303-dfb5-4eab-b94d-3f5552e91466",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Corrupted Scalawag's Hatchet",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/lightnests_corrupted_scalawags_hatchet/lightnests_corrupted_scalawags_hatchet"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Corrupted Scalawag's Hatchet",
+                "value": "Corrupted Scalawag's Hatchet"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Corrupted Scalawag's Hatchet",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/lightnests_corrupted_scalawags_hatchet/lightnests_corrupted_scalawags_hatchet"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Warrior (No Specialization)",
+                  "value": "Warrior (No Specialization)"
+                },
+                {
+                  "contains": "Warrior Class Skills",
+                  "value": "Warrior Class Skills"
+                },
+                {
+                  "contains": "Warrior (Berserker)",
+                  "value": "Warrior (Berserker)"
+                },
+                {
+                  "contains": "Warrior (Guardian)",
+                  "value": "Warrior (Guardian)"
+                },
+                {
+                  "contains": "Warrior",
+                  "value": "Warrior"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Warrior",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
+                  }
+                },
+                {
+                  "when": "Warrior (Berserker)",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/class/icons/warrior/berserker2"
+                  }
+                },
+                {
+                  "when": "Warrior (Guardian)",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/class/icons/warrior/guardian2"
+                  }
+                },
+                {
+                  "when": "Warrior (No Specialization)",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior2"
+                  }
+                },
+                {
+                  "when": "Warrior Class Skills",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Hammer of Legacy",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/forsaken_manor/hammer_of_legacy/hammer_of_legacy"
+                    }
+                  },
+                  {
+                    "when": "Warrior (Berserker)",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/warrior/berserker2"
+                    }
+                  },
+                  {
+                    "when": "Warrior (Guardian)",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/warrior/guardian2"
+                    }
+                  },
+                  {
+                    "when": "Warrior",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
+                    }
+                  },
+                  {
+                    "when": "Warrior Class Skills",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
+                    }
+                  },
+                  {
+                    "when": "Warrior (No Specialization)",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior2"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "Brute Force",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/class/icons/warrior/skills/brute_force"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/stone_axe"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "monumenta:custom_data",
+      "path": "plain.display.Name",
+      "fallback_paths": [
+        "display.Name"
+      ],
+      "matches": [
+        {
+          "contains": "Warrior (No Specialization)",
+          "value": "Warrior (No Specialization)"
+        },
+        {
+          "contains": "Warrior Class Skills",
+          "value": "Warrior Class Skills"
+        },
+        {
+          "contains": "Warrior (Berserker)",
+          "value": "Warrior (Berserker)"
+        },
+        {
+          "contains": "Warrior (Guardian)",
+          "value": "Warrior (Guardian)"
+        },
+        {
+          "contains": "Warrior",
+          "value": "Warrior"
+        }
+      ],
+      "cases": [
+        {
+          "when": "Warrior",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
+          }
+        },
+        {
+          "when": "Warrior (Berserker)",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/monumenta/class/icons/warrior/berserker2"
+          }
+        },
+        {
+          "when": "Warrior (Guardian)",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/monumenta/class/icons/warrior/guardian2"
+          }
+        },
+        {
+          "when": "Warrior (No Specialization)",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior2"
+          }
+        },
+        {
+          "when": "Warrior Class Skills",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+          {
+            "when": "Hammer of Legacy",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/forsaken_manor/hammer_of_legacy/hammer_of_legacy"
+            }
+          },
+          {
+            "when": "Warrior (Berserker)",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/monumenta/class/icons/warrior/berserker2"
+            }
+          },
+          {
+            "when": "Warrior (Guardian)",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/monumenta/class/icons/warrior/guardian2"
+            }
+          },
+          {
+            "when": "Warrior",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
+            }
+          },
+          {
+            "when": "Warrior Class Skills",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior"
+            }
+          },
+          {
+            "when": "Warrior (No Specialization)",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/monumenta/class/icons/warrior/warrior2"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:select",
+          "property": "monumenta:custom_data",
+          "path": "Gui.texture",
+          "cases": [
+            {
+              "when": "Brute Force",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/monumenta/class/icons/warrior/skills/brute_force"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/stone_axe"
+          }
+        }
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

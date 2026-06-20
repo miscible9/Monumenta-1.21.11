@@ -1,51 +1,244 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "plain.display.Name",
-                  "fallback_paths":  [
-                                         "display.Name"
-                                     ],
-                  "matches":  [
-                                  {
-                                      "contains":  "Soulsinger",
-                                      "value":  "Soulsinger"
-                                  }
-                              ],
-                  "cases":  [
-                                {
-                                    "when":  "Soulsinger",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/soulsinger/soulsinger"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Encore",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/prismatic/encore/encore"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Soulsinger",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/soulsinger/soulsinger"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "minecraft:block/jukebox"
-                                                }
-                               }
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "27b2315d-8040-4971-835a-0cb735728268",
+        "value": "27b2315d-8040-4971-835a-0cb735728268"
+      },
+      {
+        "contains": "0a8eb423-b9ab-47da-8a9a-b2deecb7659e",
+        "value": "0a8eb423-b9ab-47da-8a9a-b2deecb7659e"
+      }
+    ],
+    "cases": [
+      {
+        "when": "27b2315d-8040-4971-835a-0cb735728268",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Soulsinger",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/weekendtechs_soulsinger/weekendtechs_soulsinger"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Soulsinger",
+                "value": "Soulsinger"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Soulsinger",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/weekendtechs_soulsinger/weekendtechs_soulsinger"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Soulsinger",
+                  "value": "Soulsinger"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Soulsinger",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/soulsinger/soulsinger"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Encore",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/prismatic/encore/encore"
+                    }
+                  },
+                  {
+                    "when": "Soulsinger",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/soulsinger/soulsinger"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:block/jukebox"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "0a8eb423-b9ab-47da-8a9a-b2deecb7659e",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Soulsinger",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/weekendtechs_soulsinger/weekendtechs_soulsinger2_electric_boogaloo"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Soulsinger",
+                "value": "Soulsinger"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Soulsinger",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/weekendtechs_soulsinger/weekendtechs_soulsinger2_electric_boogaloo"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Soulsinger",
+                  "value": "Soulsinger"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Soulsinger",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/soulsinger/soulsinger"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Encore",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/prismatic/encore/encore"
+                    }
+                  },
+                  {
+                    "when": "Soulsinger",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/soulsinger/soulsinger"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:block/jukebox"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "monumenta:custom_data",
+      "path": "plain.display.Name",
+      "fallback_paths": [
+        "display.Name"
+      ],
+      "matches": [
+        {
+          "contains": "Soulsinger",
+          "value": "Soulsinger"
+        }
+      ],
+      "cases": [
+        {
+          "when": "Soulsinger",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/celsian_isles/epic/soulsinger/soulsinger"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+          {
+            "when": "Encore",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/prismatic/encore/encore"
+            }
+          },
+          {
+            "when": "Soulsinger",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/celsian_isles/epic/soulsinger/soulsinger"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/jukebox"
+        }
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

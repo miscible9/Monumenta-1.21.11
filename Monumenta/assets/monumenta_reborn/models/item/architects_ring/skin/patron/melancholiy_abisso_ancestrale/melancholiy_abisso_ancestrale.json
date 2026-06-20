@@ -1,6 +1,6 @@
-﻿{
-    "parent":  "minecraft:item/generated",
-    "textures":  {
-
-                 }
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/architects_ring/skin/patron/melancholiy_abisso_ancestrale/melancholiy_abisso_ancestrale"
+  }
 }

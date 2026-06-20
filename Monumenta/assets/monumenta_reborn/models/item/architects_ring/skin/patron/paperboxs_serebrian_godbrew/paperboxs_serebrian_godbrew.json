@@ -1,7 +1,6 @@
-﻿{
-    "parent":  "minecraft:item/generated",
-    "textures":  {
-                     "layer0":  "monumenta_reborn:item/architects_ring/skin/patron/paperboxs_serebrian_godbrew/potion_overlay",
-                     "layer1":  "monumenta_reborn:item/architects_ring/skin/patron/paperboxs_serebrian_godbrew/potion"
-                 }
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer1": "monumenta_reborn:item/architects_ring/skin/patron/paperboxs_serebrian_godbrew/potion"
+  }
 }

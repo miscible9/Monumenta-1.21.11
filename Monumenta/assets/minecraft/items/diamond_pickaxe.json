@@ -1,120 +1,120 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
-                  "cases":  [
-                                {
-                                    "when":  "cc6814db-a849-4749-aea0-a808e0d40e59",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Pureshard Adze",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/gasp97_pureshard_adze/gasp97_pureshard_adze"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Pureshard Adze",
-                                                                                       "value":  "Pureshard Adze"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Pureshard Adze",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/gasp97_pureshard_adze/gasp97_pureshard_adze"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Pureshard Adze",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/silvic_quarry/pureshard_adze/pureshard_adze"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Gem-Tipped Boilerdrill",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/gem_tipped_boilerdrill/gem_tipped_boilerdrill"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Skysplitter",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/celestial_zenith/skysplitter/skysplitter"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/diamond_pickaxe"
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Pureshard Adze",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/silvic_quarry/pureshard_adze/pureshard_adze"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Gem-Tipped Boilerdrill",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/gem_tipped_boilerdrill/gem_tipped_boilerdrill"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Skysplitter",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/celestial_zenith/skysplitter/skysplitter"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "minecraft:item/diamond_pickaxe"
-                                                }
-                               },
-                  "matches":  [
-                                  {
-                                      "contains":  "cc6814db-a849-4749-aea0-a808e0d40e59",
-                                      "value":  "cc6814db-a849-4749-aea0-a808e0d40e59"
-                                  }
-                              ]
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "cases": [
+      {
+        "when": "cc6814db-a849-4749-aea0-a808e0d40e59",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Pureshard Adze",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/gasp97_pureshard_adze/gasp97_pureshard_adze"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Pureshard Adze",
+                "value": "Pureshard Adze"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Pureshard Adze",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/gasp97_pureshard_adze/gasp97_pureshard_adze"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Pureshard Adze",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/silvic_quarry/pureshard_adze/pureshard_adze"
+                  }
+                },
+                {
+                  "when": "Gem-Tipped Boilerdrill",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/brown/gem_tipped_boilerdrill/gem_tipped_boilerdrill"
+                  }
+                },
+                {
+                  "when": "Skysplitter",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/celestial_zenith/skysplitter/skysplitter"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/diamond_pickaxe"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "Pureshard Adze",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/silvic_quarry/pureshard_adze/pureshard_adze"
+          }
+        },
+        {
+          "when": "Gem-Tipped Boilerdrill",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/brown/gem_tipped_boilerdrill/gem_tipped_boilerdrill"
+          }
+        },
+        {
+          "when": "Skysplitter",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/celestial_zenith/skysplitter/skysplitter"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/diamond_pickaxe"
+      }
+    },
+    "matches": [
+      {
+        "contains": "cc6814db-a849-4749-aea0-a808e0d40e59",
+        "value": "cc6814db-a849-4749-aea0-a808e0d40e59"
+      }
+    ]
+  },
+  "oversized_in_gui": true
 }

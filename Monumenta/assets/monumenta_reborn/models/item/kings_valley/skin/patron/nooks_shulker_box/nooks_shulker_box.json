@@ -3,8 +3,9 @@
   "textures": {
     "0": "monumenta_reborn:item/kings_valley/skin/patron/nooks_shulker_box/nooks_shulker_box",
     "2": "monumenta_reborn:item/kings_valley/skin/patron/nooks_shulker_box/nooks_shulker_box_top2",
-    "3": "misc/empty",
-    "10": "monumenta_reborn:item/kings_valley/skin/patron/nooks_shulker_box/nooks_shulker_box_top"
+    "3": "monumenta_reborn:item/misc/empty",
+    "10": "monumenta_reborn:item/kings_valley/skin/patron/nooks_shulker_box/nooks_shulker_box_top",
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/nooks_shulker_box/nooks_shulker_box"
   },
   "elements": [
     {

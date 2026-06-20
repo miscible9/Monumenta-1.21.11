@@ -6,7 +6,8 @@
   ],
   "textures": {
     "1": "monumenta_reborn:item/celsian_isles/skin/patron/blissedyuis_tesseract_of_mind_u/blissedyuis_tesseract_of_mind_u",
-    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/blissedyuis_tesseract_of_mind_u/blissedyuis_tesseract_of_mind_u"
+    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/blissedyuis_tesseract_of_mind_u/blissedyuis_tesseract_of_mind_u",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/blissedyuis_tesseract_of_mind_u/blissedyuis_tesseract_of_mind_u"
   },
   "elements": [
     {

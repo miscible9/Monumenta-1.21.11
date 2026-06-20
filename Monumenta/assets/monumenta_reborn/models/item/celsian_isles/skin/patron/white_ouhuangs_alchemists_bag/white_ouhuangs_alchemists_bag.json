@@ -3,6 +3,7 @@
   "textures": {
     "1": "monumenta_reborn:item/celsian_isles/skin/patron/white_ouhuangs_alchemists_bag/white_ouhuangs_alchemists_bag",
     "2": "monumenta_reborn:item/celsian_isles/skin/patron/white_ouhuangs_alchemists_bag/sparks_left_full",
-    "3": "monumenta_reborn:item/celsian_isles/skin/patron/white_ouhuangs_alchemists_bag/sparks_right_full"
+    "3": "monumenta_reborn:item/celsian_isles/skin/patron/white_ouhuangs_alchemists_bag/sparks_right_full",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/white_ouhuangs_alchemists_bag/white_ouhuangs_alchemists_bag"
   }
 }

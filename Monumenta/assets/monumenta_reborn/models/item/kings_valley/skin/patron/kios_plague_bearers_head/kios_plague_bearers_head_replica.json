@@ -5,8 +5,7 @@
     24
   ],
   "textures": {
-    "0": "monumenta_reborn:item/kings_valley/skin/patron/kios_plague_bearers_head/kios_plague_bearers_head",
-    "particle": "monumenta_reborn:item/kings_valley/skin/patron/kios_plague_bearers_head/kios_plague_bearers_head"
+    "0": "monumenta_reborn:item/kings_valley/skin/patron/kios_plague_bearers_head/kios_plague_bearers_head"
   },
   "elements": [
     {

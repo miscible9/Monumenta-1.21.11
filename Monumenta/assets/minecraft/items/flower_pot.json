@@ -1,223 +1,223 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
-                  "cases":  [
-                                {
-                                    "when":  "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Bag of Hoarding",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/dedemoris_bag_of_hoarding/dedemoris_bag_of_hoarding"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Bag of Hoarding",
-                                                                                       "value":  "Bag of Hoarding"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Bag of Hoarding",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/dedemoris_bag_of_hoarding/dedemoris_bag_of_hoarding"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "monumenta:custom_data",
-                                                                                    "path":  "plain.display.Name",
-                                                                                    "fallback_paths":  [
-                                                                                                           "display.Name"
-                                                                                                       ],
-                                                                                    "matches":  [
-                                                                                                    {
-                                                                                                        "contains":  "Bag of Hoarding",
-                                                                                                        "value":  "Bag of Hoarding"
-                                                                                                    }
-                                                                                                ],
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Bag of Hoarding",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/bag_of_hoarding/bag_of_hoarding"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:select",
-                                                                                                     "property":  "minecraft:component",
-                                                                                                     "component":  "minecraft:custom_name",
-                                                                                                     "cases":  [
-                                                                                                                   {
-                                                                                                                       "when":  "Bag of Hoarding",
-                                                                                                                       "model":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/bag_of_hoarding/bag_of_hoarding"
-                                                                                                                                 }
-                                                                                                                   }
-                                                                                                               ],
-                                                                                                     "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/flower_pot"
-                                                                                                                  }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                },
-                                {
-                                    "when":  "a181289b-ce21-4c1a-87db-b2c786f3857f",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Bag of Hoarding",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/ramissues_bag_of_hoarding/ramissues_bag_of_hoarding"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Bag of Hoarding",
-                                                                                       "value":  "Bag of Hoarding"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Bag of Hoarding",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/ramissues_bag_of_hoarding/ramissues_bag_of_hoarding"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "monumenta:custom_data",
-                                                                                    "path":  "plain.display.Name",
-                                                                                    "fallback_paths":  [
-                                                                                                           "display.Name"
-                                                                                                       ],
-                                                                                    "matches":  [
-                                                                                                    {
-                                                                                                        "contains":  "Bag of Hoarding",
-                                                                                                        "value":  "Bag of Hoarding"
-                                                                                                    }
-                                                                                                ],
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Bag of Hoarding",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/bag_of_hoarding/bag_of_hoarding"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:select",
-                                                                                                     "property":  "minecraft:component",
-                                                                                                     "component":  "minecraft:custom_name",
-                                                                                                     "cases":  [
-                                                                                                                   {
-                                                                                                                       "when":  "Bag of Hoarding",
-                                                                                                                       "model":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/bag_of_hoarding/bag_of_hoarding"
-                                                                                                                                 }
-                                                                                                                   }
-                                                                                                               ],
-                                                                                                     "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/flower_pot"
-                                                                                                                  }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "monumenta:custom_data",
-                                   "path":  "plain.display.Name",
-                                   "fallback_paths":  [
-                                                          "display.Name"
-                                                      ],
-                                   "matches":  [
-                                                   {
-                                                       "contains":  "Bag of Hoarding",
-                                                       "value":  "Bag of Hoarding"
-                                                   }
-                                               ],
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Bag of Hoarding",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/bag_of_hoarding/bag_of_hoarding"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:select",
-                                                    "property":  "minecraft:component",
-                                                    "component":  "minecraft:custom_name",
-                                                    "cases":  [
-                                                                  {
-                                                                      "when":  "Bag of Hoarding",
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/bag_of_hoarding/bag_of_hoarding"
-                                                                                }
-                                                                  }
-                                                              ],
-                                                    "fallback":  {
-                                                                     "type":  "minecraft:model",
-                                                                     "model":  "minecraft:item/flower_pot"
-                                                                 }
-                                                }
-                               },
-                  "matches":  [
-                                  {
-                                      "contains":  "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3",
-                                      "value":  "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3"
-                                  },
-                                  {
-                                      "contains":  "a181289b-ce21-4c1a-87db-b2c786f3857f",
-                                      "value":  "a181289b-ce21-4c1a-87db-b2c786f3857f"
-                                  }
-                              ]
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "cases": [
+      {
+        "when": "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Bag of Hoarding",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/dedemoris_bag_of_hoarding/dedemoris_bag_of_hoarding"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Bag of Hoarding",
+                "value": "Bag of Hoarding"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Bag of Hoarding",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/dedemoris_bag_of_hoarding/dedemoris_bag_of_hoarding"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Bag of Hoarding",
+                  "value": "Bag of Hoarding"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Bag of Hoarding",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/bag_of_hoarding/bag_of_hoarding"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Bag of Hoarding",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/bag_of_hoarding/bag_of_hoarding"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/flower_pot"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "a181289b-ce21-4c1a-87db-b2c786f3857f",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Bag of Hoarding",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/ramissues_bag_of_hoarding/ramissues_bag_of_hoarding"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Bag of Hoarding",
+                "value": "Bag of Hoarding"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Bag of Hoarding",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/ramissues_bag_of_hoarding/ramissues_bag_of_hoarding"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Bag of Hoarding",
+                  "value": "Bag of Hoarding"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Bag of Hoarding",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/bag_of_hoarding/bag_of_hoarding"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Bag of Hoarding",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/bag_of_hoarding/bag_of_hoarding"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/flower_pot"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "monumenta:custom_data",
+      "path": "plain.display.Name",
+      "fallback_paths": [
+        "display.Name"
+      ],
+      "matches": [
+        {
+          "contains": "Bag of Hoarding",
+          "value": "Bag of Hoarding"
+        }
+      ],
+      "cases": [
+        {
+          "when": "Bag of Hoarding",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/epic/bag_of_hoarding/bag_of_hoarding"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+          {
+            "when": "Bag of Hoarding",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/architects_ring/epic/bag_of_hoarding/bag_of_hoarding"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/flower_pot"
+        }
+      }
+    },
+    "matches": [
+      {
+        "contains": "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3",
+        "value": "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3"
+      },
+      {
+        "contains": "a181289b-ce21-4c1a-87db-b2c786f3857f",
+        "value": "a181289b-ce21-4c1a-87db-b2c786f3857f"
+      }
+    ]
+  },
+  "oversized_in_gui": true
 }

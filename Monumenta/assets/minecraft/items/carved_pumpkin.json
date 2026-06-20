@@ -1,21 +1,394 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "minecraft:component",
-                  "component":  "minecraft:custom_name",
-                  "cases":  [
-                                {
-                                    "when":  "Haunted",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/delve/modifiers/haunted"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:model",
-                                   "model":  "minecraft:block/carved_pumpkin"
-                               }
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "af65c9b5-b04d-4f2f-9cb7-39f2b549440d",
+        "value": "af65c9b5-b04d-4f2f-9cb7-39f2b549440d"
+      },
+      {
+        "contains": "9b956b87-9730-4b2f-b7ed-e568267bd1cf",
+        "value": "9b956b87-9730-4b2f-b7ed-e568267bd1cf"
+      },
+      {
+        "contains": "52b101ec-c945-433f-bd1a-0c20d631166c",
+        "value": "52b101ec-c945-433f-bd1a-0c20d631166c"
+      },
+      {
+        "contains": "dc5f8802-eeab-43fc-86ea-39b850ea4e84",
+        "value": "dc5f8802-eeab-43fc-86ea-39b850ea4e84"
+      },
+      {
+        "contains": "8f359eb9-7763-42aa-b635-e66593addeca",
+        "value": "8f359eb9-7763-42aa-b635-e66593addeca"
+      }
+    ],
+    "cases": [
+      {
+        "when": "af65c9b5-b04d-4f2f-9cb7-39f2b549440d",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Replica Plague Bearer's Head",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/haxorzists_plague_head/haxorzists_plague_head"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Replica Plague Bearer's Head",
+                "value": "Replica Plague Bearer's Head"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Replica Plague Bearer's Head",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/haxorzists_plague_head/haxorzists_plague_head"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Haunted",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/delve/modifiers/haunted"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:block/carved_pumpkin"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "9b956b87-9730-4b2f-b7ed-e568267bd1cf",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Plague Bearer's Head",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/hinatas_plague_head/hinatas_plague_head"
+              }
+            },
+            {
+              "when": "Replica Plague Bearer's Head",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/hinatas_plague_head/hinatas_plague_replica"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Plague Bearer's Head",
+                "value": "Plague Bearer's Head"
               },
-    "oversized_in_gui":  true
+              {
+                "contains": "Replica Plague Bearer's Head",
+                "value": "Replica Plague Bearer's Head"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Plague Bearer's Head",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/hinatas_plague_head/hinatas_plague_head"
+                }
+              },
+              {
+                "when": "Replica Plague Bearer's Head",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/hinatas_plague_head/hinatas_plague_replica"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Haunted",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/delve/modifiers/haunted"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:block/carved_pumpkin"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "52b101ec-c945-433f-bd1a-0c20d631166c",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Plague Bearer's Head",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/kios_plague_bearers_head/kios_plague_bearers_head"
+              }
+            },
+            {
+              "when": "Replica Plague Bearer's Head",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/kios_plague_bearers_head/kios_plague_bearers_head_replica"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Plague Bearer's Head",
+                "value": "Plague Bearer's Head"
+              },
+              {
+                "contains": "Replica Plague Bearer's Head",
+                "value": "Replica Plague Bearer's Head"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Plague Bearer's Head",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/kios_plague_bearers_head/kios_plague_bearers_head"
+                }
+              },
+              {
+                "when": "Replica Plague Bearer's Head",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/kios_plague_bearers_head/kios_plague_bearers_head_replica"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Haunted",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/delve/modifiers/haunted"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:block/carved_pumpkin"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "dc5f8802-eeab-43fc-86ea-39b850ea4e84",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Plague Bearer's Head",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/slyyams_plague_bearers_head/slyyams_plague_bearers_head"
+              }
+            },
+            {
+              "when": "Replica Plague Bearer's Head",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/slyyams_plague_bearers_head/slyyams_plague_bearers_head_replica"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Plague Bearer's Head",
+                "value": "Plague Bearer's Head"
+              },
+              {
+                "contains": "Replica Plague Bearer's Head",
+                "value": "Replica Plague Bearer's Head"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Plague Bearer's Head",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/slyyams_plague_bearers_head/slyyams_plague_bearers_head"
+                }
+              },
+              {
+                "when": "Replica Plague Bearer's Head",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/slyyams_plague_bearers_head/slyyams_plague_bearers_head_replica"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Haunted",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/delve/modifiers/haunted"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:block/carved_pumpkin"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "8f359eb9-7763-42aa-b635-e66593addeca",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Helm of the Pumpking",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/woojoees_helm_of_the_pumpking/woojoees_helm_of_the_pumpking"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Helm of the Pumpking",
+                "value": "Helm of the Pumpking"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Helm of the Pumpking",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/woojoees_helm_of_the_pumpking/woojoees_helm_of_the_pumpking"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Haunted",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/delve/modifiers/haunted"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:block/carved_pumpkin"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "Haunted",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/delve/modifiers/haunted"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:block/carved_pumpkin"
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

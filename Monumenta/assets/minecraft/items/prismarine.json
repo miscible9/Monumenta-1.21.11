@@ -1,44 +1,308 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "plain.display.Name",
-                  "fallback_paths":  [
-                                         "display.Name"
-                                     ],
-                  "matches":  [
-                                  {
-                                      "contains":  "Firmament",
-                                      "value":  "Firmament"
-                                  }
-                              ],
-                  "cases":  [
-                                {
-                                    "when":  "Firmament",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Firmament",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "minecraft:block/prismarine"
-                                                }
-                               }
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "925ac555-8156-45aa-be4b-fe1fc3b4d55f",
+        "value": "925ac555-8156-45aa-be4b-fe1fc3b4d55f"
+      },
+      {
+        "contains": "9b956b87-9730-4b2f-b7ed-e568267bd1cf",
+        "value": "9b956b87-9730-4b2f-b7ed-e568267bd1cf"
+      },
+      {
+        "contains": "2a433490-328b-4c9a-b3a9-51dc66272d25",
+        "value": "2a433490-328b-4c9a-b3a9-51dc66272d25"
+      }
+    ],
+    "cases": [
+      {
+        "when": "925ac555-8156-45aa-be4b-fe1fc3b4d55f",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Firmament",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/k1smet0807_firmament/k1smet0807_firmament"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Firmament",
+                "value": "Firmament"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Firmament",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/k1smet0807_firmament/k1smet0807_firmament"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Firmament",
+                  "value": "Firmament"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Firmament",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Firmament",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:block/prismarine"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "9b956b87-9730-4b2f-b7ed-e568267bd1cf",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Firmament",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/mine_hinatas_firmament/mine_hinatas_firmament"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Firmament",
+                "value": "Firmament"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Firmament",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/mine_hinatas_firmament/mine_hinatas_firmament"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Firmament",
+                  "value": "Firmament"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Firmament",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Firmament",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:block/prismarine"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "2a433490-328b-4c9a-b3a9-51dc66272d25",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Firmament",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/resonates_firmament/resonates_firmament"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Firmament",
+                "value": "Firmament"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Firmament",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/resonates_firmament/resonates_firmament"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Firmament",
+                  "value": "Firmament"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Firmament",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Firmament",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:block/prismarine"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "monumenta:custom_data",
+      "path": "plain.display.Name",
+      "fallback_paths": [
+        "display.Name"
+      ],
+      "matches": [
+        {
+          "contains": "Firmament",
+          "value": "Firmament"
+        }
+      ],
+      "cases": [
+        {
+          "when": "Firmament",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+          {
+            "when": "Firmament",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/prismarine"
+        }
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

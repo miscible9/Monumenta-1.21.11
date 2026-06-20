@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "particle": "#layer0",
+    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/xchocolatas_fruit_of_life/xchocolatas_fruit_of_life_cooldown",
     "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/xchocolatas_fruit_of_life/xchocolatas_fruit_of_life_cooldown"
   },
   "display": {

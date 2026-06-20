@@ -6,7 +6,8 @@
   ],
   "textures": {
     "0": "monumenta_reborn:item/celsian_isles/skin/patron/voltegeists_hrimnirs_frosted_eye/voltegeists_hrimnirs_frosted_eye_projectile",
-    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/voltegeists_hrimnirs_frosted_eye/voltegeists_hrimnirs_frosted_eye_projectile"
+    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/voltegeists_hrimnirs_frosted_eye/voltegeists_hrimnirs_frosted_eye_projectile",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/voltegeists_hrimnirs_frosted_eye/voltegeists_hrimnirs_frosted_eye_projectile"
   },
   "elements": [
     {

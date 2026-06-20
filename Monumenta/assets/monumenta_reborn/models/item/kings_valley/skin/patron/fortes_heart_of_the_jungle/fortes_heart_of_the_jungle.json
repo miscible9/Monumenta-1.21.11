@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "particle": "monumenta_reborn:item/kings_valley/skin/patron/fortes_heart_of_the_jungle/fortes_heart_of_the_jungle_particle",
+    "particle": "monumenta_reborn:item/kings_valley/skin/patron/fortes_heart_of_the_jungle/fortes_heart_of_the_jungle",
     "layer0": "monumenta_reborn:item/kings_valley/skin/patron/fortes_heart_of_the_jungle/fortes_heart_of_the_jungle"
   },
   "display": {

@@ -6,7 +6,8 @@
   ],
   "textures": {
     "0": "monumenta_reborn:item/celsian_isles/skin/patron/honoka_pitaya_nihilo_pome/honoka_pitaya_nihilo_pome",
-    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/honoka_pitaya_nihilo_pome/honoka_pitaya_nihilo_pome_particles"
+    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/honoka_pitaya_nihilo_pome/honoka_pitaya_nihilo_pome",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/honoka_pitaya_nihilo_pome/honoka_pitaya_nihilo_pome"
   },
   "elements": [
     {

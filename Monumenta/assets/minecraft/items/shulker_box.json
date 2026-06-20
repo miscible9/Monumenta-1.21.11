@@ -1,170 +1,888 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
-                  "cases":  [
-                                {
-                                    "when":  "78b8630f-7a8c-418e-b26d-79226fb755f4",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Iridium Injector",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Iridium Injector",
-                                                                                       "value":  "Iridium Injector"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Iridium Injector",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Firmament",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Iridium Injector",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_undyed"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Carrier of Emotion",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Remnant of the Rose",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/secret/remnant_of_the_rose"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Box of Endless Echoes",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/undyed/box_of_endless_echoes_undyed"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Potion Injector",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_undyed"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:special",
-                                                                                                     "base":  "minecraft:item/shulker_box",
-                                                                                                     "model":  {
-                                                                                                                   "type":  "minecraft:shulker_box",
-                                                                                                                   "texture":  "minecraft:shulker"
-                                                                                                               }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Firmament",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Iridium Injector",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_undyed"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Carrier of Emotion",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Remnant of the Rose",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/secret/remnant_of_the_rose"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Box of Endless Echoes",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/undyed/box_of_endless_echoes_undyed"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Potion Injector",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_undyed"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:special",
-                                                    "base":  "minecraft:item/shulker_box",
-                                                    "model":  {
-                                                                  "type":  "minecraft:shulker_box",
-                                                                  "texture":  "minecraft:shulker"
-                                                              }
-                                                }
-                               },
-                  "matches":  [
-                                  {
-                                      "contains":  "78b8630f-7a8c-418e-b26d-79226fb755f4",
-                                      "value":  "78b8630f-7a8c-418e-b26d-79226fb755f4"
-                                  }
-                              ]
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "cases": [
+      {
+        "when": "78b8630f-7a8c-418e-b26d-79226fb755f4",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Iridium Injector",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Iridium Injector",
+                "value": "Iridium Injector"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Iridium Injector",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Firmament",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                  }
+                },
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_undyed"
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/secret/remnant_of_the_rose"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/undyed/box_of_endless_echoes_undyed"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_undyed"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "86397a0a-7665-4c52-ac08-4e336147a8be",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Remnant of the Rose",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/aristotles_remnant_of_the_rose/aristotles_remnant_of_the_rose"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Remnant of the Rose",
+                "value": "Remnant of the Rose"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Remnant of the Rose",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/aristotles_remnant_of_the_rose/aristotles_remnant_of_the_rose"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Firmament",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                  }
+                },
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_undyed"
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/secret/remnant_of_the_rose"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/undyed/box_of_endless_echoes_undyed"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_undyed"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "925ac555-8156-45aa-be4b-fe1fc3b4d55f",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Firmament",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/k1smet0807_firmament/k1smet0807_firmament"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Firmament",
+                "value": "Firmament"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Firmament",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/k1smet0807_firmament/k1smet0807_firmament"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Firmament",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                  }
+                },
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_undyed"
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/secret/remnant_of_the_rose"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/undyed/box_of_endless_echoes_undyed"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_undyed"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "27e3143a-33fc-403c-a7ef-311535af077f",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Remnant of the Rose",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/marcywarcys_remnant_of_the_rose/marcys_remnant_of_the_rose"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Remnant of the Rose",
+                "value": "Remnant of the Rose"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Remnant of the Rose",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/marcywarcys_remnant_of_the_rose/marcys_remnant_of_the_rose"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Firmament",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                  }
+                },
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_undyed"
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/secret/remnant_of_the_rose"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/undyed/box_of_endless_echoes_undyed"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_undyed"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "9b956b87-9730-4b2f-b7ed-e568267bd1cf",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Firmament",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/mine_hinatas_firmament/mine_hinatas_firmament"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Firmament",
+                "value": "Firmament"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Firmament",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/mine_hinatas_firmament/mine_hinatas_firmament"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Firmament",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                  }
+                },
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_undyed"
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/secret/remnant_of_the_rose"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/undyed/box_of_endless_echoes_undyed"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_undyed"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "2a433490-328b-4c9a-b3a9-51dc66272d25",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Firmament",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/resonates_firmament/resonates_firmament"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Firmament",
+                "value": "Firmament"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Firmament",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/resonates_firmament/resonates_firmament"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Firmament",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                  }
+                },
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_undyed"
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/secret/remnant_of_the_rose"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/undyed/box_of_endless_echoes_undyed"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_undyed"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "9f86c8b4-61de-45b3-9c85-7bbb48979bb9",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Potion Injector",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/dayas_potion_injector/also_dayas_potion_injector"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Potion Injector",
+                "value": "Potion Injector"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Potion Injector",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/dayas_potion_injector/also_dayas_potion_injector"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Firmament",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                  }
+                },
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_undyed"
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/secret/remnant_of_the_rose"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/undyed/box_of_endless_echoes_undyed"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_undyed"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "62ff8b84-91ed-4e30-98ec-7ef1f184a245",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Potion Injector",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/dayas_potion_injector/dayas_potion_injector"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Potion Injector",
+                "value": "Potion Injector"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Potion Injector",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/dayas_potion_injector/dayas_potion_injector"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Firmament",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                  }
+                },
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_undyed"
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/secret/remnant_of_the_rose"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/undyed/box_of_endless_echoes_undyed"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_undyed"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "3dd2e66d-367e-40f7-9c0a-cf15198b92f1",
+        "model": {
+          "type": "minecraft:model",
+          "model": "monumenta_reborn:item/kings_valley/skin/patron/nooks_shulker_box/nooks_shulker_box"
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "Firmament",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+          }
+        },
+        {
+          "when": "Iridium Injector",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_undyed"
+          }
+        },
+        {
+          "when": "Carrier of Emotion",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+          }
+        },
+        {
+          "when": "Remnant of the Rose",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/secret/remnant_of_the_rose"
+          }
+        },
+        {
+          "when": "Box of Endless Echoes",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/undyed/box_of_endless_echoes_undyed"
+          }
+        },
+        {
+          "when": "Potion Injector",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_undyed"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:special",
+        "base": "minecraft:item/shulker_box",
+        "model": {
+          "type": "minecraft:shulker_box",
+          "texture": "minecraft:shulker"
+        }
+      }
+    },
+    "matches": [
+      {
+        "contains": "78b8630f-7a8c-418e-b26d-79226fb755f4",
+        "value": "78b8630f-7a8c-418e-b26d-79226fb755f4"
+      },
+      {
+        "contains": "86397a0a-7665-4c52-ac08-4e336147a8be",
+        "value": "86397a0a-7665-4c52-ac08-4e336147a8be"
+      },
+      {
+        "contains": "925ac555-8156-45aa-be4b-fe1fc3b4d55f",
+        "value": "925ac555-8156-45aa-be4b-fe1fc3b4d55f"
+      },
+      {
+        "contains": "27e3143a-33fc-403c-a7ef-311535af077f",
+        "value": "27e3143a-33fc-403c-a7ef-311535af077f"
+      },
+      {
+        "contains": "9b956b87-9730-4b2f-b7ed-e568267bd1cf",
+        "value": "9b956b87-9730-4b2f-b7ed-e568267bd1cf"
+      },
+      {
+        "contains": "2a433490-328b-4c9a-b3a9-51dc66272d25",
+        "value": "2a433490-328b-4c9a-b3a9-51dc66272d25"
+      },
+      {
+        "contains": "9f86c8b4-61de-45b3-9c85-7bbb48979bb9",
+        "value": "9f86c8b4-61de-45b3-9c85-7bbb48979bb9"
+      },
+      {
+        "contains": "62ff8b84-91ed-4e30-98ec-7ef1f184a245",
+        "value": "62ff8b84-91ed-4e30-98ec-7ef1f184a245"
+      },
+      {
+        "contains": "3dd2e66d-367e-40f7-9c0a-cf15198b92f1",
+        "value": "3dd2e66d-367e-40f7-9c0a-cf15198b92f1"
+      }
+    ]
+  },
+  "oversized_in_gui": true
 }

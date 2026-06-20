@@ -5,7 +5,8 @@
     64
   ],
   "textures": {
-    "1": "monumenta_reborn:item/celsian_isles/skin/patron/superdupers_aurora_mirror/superdupers_aurora_mirror"
+    "1": "monumenta_reborn:item/celsian_isles/skin/patron/superdupers_aurora_mirror/superdupers_aurora_mirror",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/superdupers_aurora_mirror/superdupers_aurora_mirror"
   },
   "elements": [
     {

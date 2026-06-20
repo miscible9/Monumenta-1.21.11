@@ -7,7 +7,8 @@
   ],
   "textures": {
     "0": "monumenta_reborn:item/kings_valley/skin/patron/woojoees_helm_of_the_pumpking/woojoees_helm_of_the_pumpking",
-    "particle": "monumenta_reborn:item/kings_valley/skin/patron/woojoees_helm_of_the_pumpking/woojoees_helm_of_the_pumpking"
+    "particle": "monumenta_reborn:item/kings_valley/skin/patron/woojoees_helm_of_the_pumpking/woojoees_helm_of_the_pumpking",
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/woojoees_helm_of_the_pumpking/woojoees_helm_of_the_pumpking"
   },
   "elements": [
     {

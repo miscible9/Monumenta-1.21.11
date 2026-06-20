@@ -1,8 +1,7 @@
 {
   "credit": "Made with Blockbench",
   "textures": {
-    "0": "monumenta_reborn:item/celsian_isles/skin/patron/kio_nihilo_pome/glue_bottle",
-    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/kio_nihilo_pome/glue_particles"
+    "0": "monumenta_reborn:item/celsian_isles/skin/patron/kio_nihilo_pome/glue_bottle"
   },
   "elements": [
     {

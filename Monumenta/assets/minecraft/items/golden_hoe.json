@@ -1,51 +1,244 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "plain.display.Name",
-                  "fallback_paths":  [
-                                         "display.Name"
-                                     ],
-                  "matches":  [
-                                  {
-                                      "contains":  "Soul of Ishnir",
-                                      "value":  "Soul of Ishnir"
-                                  }
-                              ],
-                  "cases":  [
-                                {
-                                    "when":  "Soul of Ishnir",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/delves/soul_of_ishnir/soul_of_ishnir"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Eschar Dreamcatcher",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/fortnite/eschar_dreamcatcher/eschar_dreamcatcher"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Soul of Ishnir",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/delves/soul_of_ishnir/soul_of_ishnir"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:model",
-                                                    "model":  "minecraft:item/golden_hoe"
-                                                }
-                               }
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "34e41172-df14-4a4a-a902-45a39d8455f7",
+        "value": "34e41172-df14-4a4a-a902-45a39d8455f7"
+      },
+      {
+        "contains": "8f359eb9-7763-42aa-b635-e66593addeca",
+        "value": "8f359eb9-7763-42aa-b635-e66593addeca"
+      }
+    ],
+    "cases": [
+      {
+        "when": "34e41172-df14-4a4a-a902-45a39d8455f7",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Soul of Ishnir",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/licorices_soul_of_ishnir/licorices_soul_of_ishnir"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Soul of Ishnir",
+                "value": "Soul of Ishnir"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Soul of Ishnir",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/licorices_soul_of_ishnir/licorices_soul_of_ishnir"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Soul of Ishnir",
+                  "value": "Soul of Ishnir"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Soul of Ishnir",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/soul_of_ishnir/soul_of_ishnir"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Eschar Dreamcatcher",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/fortnite/eschar_dreamcatcher/eschar_dreamcatcher"
+                    }
+                  },
+                  {
+                    "when": "Soul of Ishnir",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/soul_of_ishnir/soul_of_ishnir"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/golden_hoe"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "8f359eb9-7763-42aa-b635-e66593addeca",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Malakut's Scorn",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/woojus_malakuts_scorn/woojus_ms"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Malakut's Scorn",
+                "value": "Malakut's Scorn"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Malakut's Scorn",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/woojus_malakuts_scorn/woojus_ms"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Soul of Ishnir",
+                  "value": "Soul of Ishnir"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Soul of Ishnir",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/delves/soul_of_ishnir/soul_of_ishnir"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Eschar Dreamcatcher",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/fortnite/eschar_dreamcatcher/eschar_dreamcatcher"
+                    }
+                  },
+                  {
+                    "when": "Soul of Ishnir",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/delves/soul_of_ishnir/soul_of_ishnir"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/golden_hoe"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "monumenta:custom_data",
+      "path": "plain.display.Name",
+      "fallback_paths": [
+        "display.Name"
+      ],
+      "matches": [
+        {
+          "contains": "Soul of Ishnir",
+          "value": "Soul of Ishnir"
+        }
+      ],
+      "cases": [
+        {
+          "when": "Soul of Ishnir",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/celsian_isles/epic/delves/soul_of_ishnir/soul_of_ishnir"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+          {
+            "when": "Eschar Dreamcatcher",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/architects_ring/masterwork/fortnite/eschar_dreamcatcher/eschar_dreamcatcher"
+            }
+          },
+          {
+            "when": "Soul of Ishnir",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/celsian_isles/epic/delves/soul_of_ishnir/soul_of_ishnir"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/golden_hoe"
+        }
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

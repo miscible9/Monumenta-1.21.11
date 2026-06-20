@@ -6,7 +6,8 @@
   ],
   "textures": {
     "1": "monumenta_reborn:item/celsian_isles/skin/patron/alittars_homestead/alittars_homestead",
-    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/alittars_homestead/alittars_homestead"
+    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/alittars_homestead/alittars_homestead",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/alittars_homestead/alittars_homestead"
   },
   "elements": [
     {

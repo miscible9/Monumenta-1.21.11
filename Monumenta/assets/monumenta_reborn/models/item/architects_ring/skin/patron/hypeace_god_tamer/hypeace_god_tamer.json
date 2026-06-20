@@ -1,108 +1,108 @@
-﻿{
-    "credit":  "Made with Blockbench",
-    "parent":  "minecraft:item/generated",
-    "textures":  {
-                     "layer0":  "monumenta_reborn:item/architects_ring/skin/patron/hypeace_god_tamer/hypeace_god_tamer"
-                 },
-    "display":  {
-                    "thirdperson_righthand":  {
-                                                  "rotation":  [
-                                                                   0,
-                                                                   -90,
-                                                                   0
-                                                               ],
-                                                  "translation":  [
-                                                                      -0.5,
-                                                                      3,
-                                                                      -3
-                                                                  ],
-                                                  "scale":  [
-                                                                1.2,
-                                                                1.2,
-                                                                0.6
-                                                            ]
-                                              },
-                    "thirdperson_lefthand":  {
-                                                 "rotation":  [
-                                                                  0,
-                                                                  90,
-                                                                  0
-                                                              ],
-                                                 "translation":  [
-                                                                     -0.5,
-                                                                     3,
-                                                                     -3
-                                                                 ],
-                                                 "scale":  [
-                                                               1.2,
-                                                               1.2,
-                                                               0.6
-                                                           ]
-                                             },
-                    "firstperson_righthand":  {
-                                                  "rotation":  [
-                                                                   25,
-                                                                   -90,
-                                                                   -12
-                                                               ],
-                                                  "translation":  [
-                                                                      1.25,
-                                                                      4.25,
-                                                                      -3
-                                                                  ],
-                                                  "scale":  [
-                                                                1,
-                                                                1,
-                                                                0.5
-                                                            ]
-                                              },
-                    "firstperson_lefthand":  {
-                                                 "rotation":  [
-                                                                  25,
-                                                                  90,
-                                                                  12
-                                                              ],
-                                                 "translation":  [
-                                                                     1.25,
-                                                                     4.25,
-                                                                     -3
-                                                                 ],
-                                                 "scale":  [
-                                                               1,
-                                                               1,
-                                                               0.5
-                                                           ]
-                                             },
-                    "gui":  {
-                                "scale":  [
-                                              2,
-                                              2,
-                                              2
-                                          ]
-                            },
-                    "head":  {
-                                 "rotation":  [
-                                                  0,
-                                                  0,
-                                                  45
-                                              ],
-                                 "translation":  [
-                                                     0,
-                                                     7.25,
-                                                     3.75
-                                                 ]
-                             },
-                    "fixed":  {
-                                  "rotation":  [
-                                                   0,
-                                                   180,
-                                                   0
-                                               ],
-                                  "scale":  [
-                                                1.25,
-                                                1.25,
-                                                1.25
-                                            ]
-                              }
-                }
+{
+  "credit": "Made with Blockbench",
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/architects_ring/skin/patron/hypeace_god_tamer/hypeace_god_tamer"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -90,
+        0
+      ],
+      "translation": [
+        -0.5,
+        3,
+        -3
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        0.6
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        -0.5,
+        3,
+        -3
+      ],
+      "scale": [
+        1.2,
+        1.2,
+        0.6
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        25,
+        -90,
+        -12
+      ],
+      "translation": [
+        1.25,
+        4.25,
+        -3
+      ],
+      "scale": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        25,
+        90,
+        12
+      ],
+      "translation": [
+        1.25,
+        4.25,
+        -3
+      ],
+      "scale": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    "gui": {
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        0,
+        45
+      ],
+      "translation": [
+        0,
+        7.25,
+        3.75
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ]
+    }
+  }
 }

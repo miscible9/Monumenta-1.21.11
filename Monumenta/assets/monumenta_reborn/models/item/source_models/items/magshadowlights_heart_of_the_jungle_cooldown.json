@@ -8,7 +8,7 @@
     "0": "monumenta_reborn:item/kings_valley/skin/patron/magshadowlights_heart_of_the_jungle/magshadowlights_heart_of_the_jungle",
     "1": "monumenta_reborn:item/kings_valley/skin/patron/magshadowlights_heart_of_the_jungle/magshadowlights_heart_of_the_jungle_cooldown_anim",
     "particle": "monumenta_reborn:item/kings_valley/skin/patron/magshadowlights_heart_of_the_jungle/magshadowlights_heart_of_the_jungle_particle",
-    "missing": "monumenta_reborn:item/source_models/misc/empty"
+    "missing": "monumenta_reborn:item/misc/empty"
   },
   "elements": [
     {

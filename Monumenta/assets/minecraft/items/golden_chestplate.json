@@ -1,187 +1,652 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "plain.display.Name",
-                  "fallback_paths":  [
-                                         "display.Name"
-                                     ],
-                  "matches":  [
-                                  {
-                                      "contains":  "Kaul\u0027s Warden",
-                                      "value":  "Kaul\u0027s Warden"
-                                  },
-                                  {
-                                      "contains":  "King\u0027s Warden",
-                                      "value":  "King\u0027s Warden"
-                                  }
-                              ],
-                  "cases":  [
-                                {
-                                    "when":  "Kaul\u0027s Warden",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/kings_valley/epic/kauls_warden/kauls_warden_icon"
-                                              }
-                                },
-                                {
-                                    "when":  "King\u0027s Warden",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/kings_valley/epic/kings_armor/kings_warden/kings_warden_icon"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "The Nightmare\u0027s Warden",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/exalted_dungeons/the_nightmares_warden/the_nightmares_warden_icon"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Timepiece Plate",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/portal/timepiece_plate/timepiece_plate_icon"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Sacrosanct Necklace",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/starbound_sanctuary/sacrosanct_necklace/sacrosanct_necklace_icon"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Taunt",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/earthbound/taunt/taunt"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Kaul\u0027s Warden",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/kauls_warden/kauls_warden_icon"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "King\u0027s Warden",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/kings_armor/kings_warden/kings_warden_icon"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:select",
-                                                    "property":  "monumenta:custom_data",
-                                                    "path":  "Monumenta.Invisible",
-                                                    "cases":  [
-                                                                  {
-                                                                      "when":  "1",
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/chestplate_invisible_icon_overlay"
-                                                                                }
-                                                                  }
-                                                              ],
-                                                    "fallback":  {
-                                                                     "type":  "minecraft:select",
-                                                                     "cases":  [
-                                                                                   {
-                                                                                       "model":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/golden_chestplate_quartz_trim"
-                                                                                                 },
-                                                                                       "when":  "minecraft:quartz"
-                                                                                   },
-                                                                                   {
-                                                                                       "model":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/golden_chestplate_iron_trim"
-                                                                                                 },
-                                                                                       "when":  "minecraft:iron"
-                                                                                   },
-                                                                                   {
-                                                                                       "model":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/golden_chestplate_netherite_trim"
-                                                                                                 },
-                                                                                       "when":  "minecraft:netherite"
-                                                                                   },
-                                                                                   {
-                                                                                       "model":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/golden_chestplate_redstone_trim"
-                                                                                                 },
-                                                                                       "when":  "minecraft:redstone"
-                                                                                   },
-                                                                                   {
-                                                                                       "model":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/golden_chestplate_copper_trim"
-                                                                                                 },
-                                                                                       "when":  "minecraft:copper"
-                                                                                   },
-                                                                                   {
-                                                                                       "model":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/golden_chestplate_gold_trim"
-                                                                                                 },
-                                                                                       "when":  "minecraft:gold"
-                                                                                   },
-                                                                                   {
-                                                                                       "model":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/golden_chestplate_emerald_trim"
-                                                                                                 },
-                                                                                       "when":  "minecraft:emerald"
-                                                                                   },
-                                                                                   {
-                                                                                       "model":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/golden_chestplate_diamond_trim"
-                                                                                                 },
-                                                                                       "when":  "minecraft:diamond"
-                                                                                   },
-                                                                                   {
-                                                                                       "model":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/golden_chestplate_lapis_trim"
-                                                                                                 },
-                                                                                       "when":  "minecraft:lapis"
-                                                                                   },
-                                                                                   {
-                                                                                       "model":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/golden_chestplate_amethyst_trim"
-                                                                                                 },
-                                                                                       "when":  "minecraft:amethyst"
-                                                                                   },
-                                                                                   {
-                                                                                       "model":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/golden_chestplate_resin_trim"
-                                                                                                 },
-                                                                                       "when":  "minecraft:resin"
-                                                                                   }
-                                                                               ],
-                                                                     "fallback":  {
-                                                                                      "type":  "minecraft:model",
-                                                                                      "model":  "minecraft:item/golden_chestplate"
-                                                                                  },
-                                                                     "property":  "minecraft:trim_material"
-                                                                 }
-                                                }
-                               }
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "bb11ff41-c94d-4231-b6c2-7107cac5436f",
+        "value": "bb11ff41-c94d-4231-b6c2-7107cac5436f"
+      },
+      {
+        "contains": "bcacd8f4-dd7d-4228-bc86-7f6ca3d2bd05",
+        "value": "bcacd8f4-dd7d-4228-bc86-7f6ca3d2bd05"
+      }
+    ],
+    "cases": [
+      {
+        "when": "bb11ff41-c94d-4231-b6c2-7107cac5436f",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "King's Warden",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/monarchs_kings_warden/lol_he_hoped_a_warden_icon"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "King's Warden",
+                "value": "King's Warden"
+              }
+            ],
+            "cases": [
+              {
+                "when": "King's Warden",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/monarchs_kings_warden/lol_he_hoped_a_warden_icon"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Kaul's Warden",
+                  "value": "Kaul's Warden"
+                },
+                {
+                  "contains": "King's Warden",
+                  "value": "King's Warden"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Kaul's Warden",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/kauls_warden/kauls_warden_icon"
+                  }
+                },
+                {
+                  "when": "King's Warden",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/kings_armor/kings_warden/kings_warden_icon"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "The Nightmare's Warden",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/exalted_dungeons/the_nightmares_warden/the_nightmares_warden_icon"
+                    }
+                  },
+                  {
+                    "when": "Timepiece Plate",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/portal/timepiece_plate/timepiece_plate_icon"
+                    }
+                  },
+                  {
+                    "when": "Sacrosanct Necklace",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/star_point/starbound_sanctuary/sacrosanct_necklace/sacrosanct_necklace_icon"
+                    }
+                  },
+                  {
+                    "when": "Taunt",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/gui/depths/earthbound/taunt/taunt"
+                    }
+                  },
+                  {
+                    "when": "Kaul's Warden",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/kauls_warden/kauls_warden_icon"
+                    }
+                  },
+                  {
+                    "when": "King's Warden",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/kings_armor/kings_warden/kings_warden_icon"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Monumenta.Invisible",
+                  "cases": [
+                    {
+                      "when": "1",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/chestplate_invisible_icon_overlay"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:select",
+                    "cases": [
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_quartz_trim"
+                        },
+                        "when": "minecraft:quartz"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_iron_trim"
+                        },
+                        "when": "minecraft:iron"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_netherite_trim"
+                        },
+                        "when": "minecraft:netherite"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_redstone_trim"
+                        },
+                        "when": "minecraft:redstone"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_copper_trim"
+                        },
+                        "when": "minecraft:copper"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_gold_trim"
+                        },
+                        "when": "minecraft:gold"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_emerald_trim"
+                        },
+                        "when": "minecraft:emerald"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_diamond_trim"
+                        },
+                        "when": "minecraft:diamond"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_lapis_trim"
+                        },
+                        "when": "minecraft:lapis"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_amethyst_trim"
+                        },
+                        "when": "minecraft:amethyst"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_resin_trim"
+                        },
+                        "when": "minecraft:resin"
+                      }
+                    ],
+                    "fallback": {
+                      "type": "minecraft:model",
+                      "model": "minecraft:item/golden_chestplate"
+                    },
+                    "property": "minecraft:trim_material"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "bcacd8f4-dd7d-4228-bc86-7f6ca3d2bd05",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "King's Warden",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/owo12122s_kings_warden/owo12122s_kings_warden_icon"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "King's Warden",
+                "value": "King's Warden"
+              }
+            ],
+            "cases": [
+              {
+                "when": "King's Warden",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/owo12122s_kings_warden/owo12122s_kings_warden_icon"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Kaul's Warden",
+                  "value": "Kaul's Warden"
+                },
+                {
+                  "contains": "King's Warden",
+                  "value": "King's Warden"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Kaul's Warden",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/kauls_warden/kauls_warden_icon"
+                  }
+                },
+                {
+                  "when": "King's Warden",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/kings_armor/kings_warden/kings_warden_icon"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "The Nightmare's Warden",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/exalted_dungeons/the_nightmares_warden/the_nightmares_warden_icon"
+                    }
+                  },
+                  {
+                    "when": "Timepiece Plate",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/portal/timepiece_plate/timepiece_plate_icon"
+                    }
+                  },
+                  {
+                    "when": "Sacrosanct Necklace",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/star_point/starbound_sanctuary/sacrosanct_necklace/sacrosanct_necklace_icon"
+                    }
+                  },
+                  {
+                    "when": "Taunt",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/gui/depths/earthbound/taunt/taunt"
+                    }
+                  },
+                  {
+                    "when": "Kaul's Warden",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/kauls_warden/kauls_warden_icon"
+                    }
+                  },
+                  {
+                    "when": "King's Warden",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/kings_armor/kings_warden/kings_warden_icon"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Monumenta.Invisible",
+                  "cases": [
+                    {
+                      "when": "1",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/chestplate_invisible_icon_overlay"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:select",
+                    "cases": [
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_quartz_trim"
+                        },
+                        "when": "minecraft:quartz"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_iron_trim"
+                        },
+                        "when": "minecraft:iron"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_netherite_trim"
+                        },
+                        "when": "minecraft:netherite"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_redstone_trim"
+                        },
+                        "when": "minecraft:redstone"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_copper_trim"
+                        },
+                        "when": "minecraft:copper"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_gold_trim"
+                        },
+                        "when": "minecraft:gold"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_emerald_trim"
+                        },
+                        "when": "minecraft:emerald"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_diamond_trim"
+                        },
+                        "when": "minecraft:diamond"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_lapis_trim"
+                        },
+                        "when": "minecraft:lapis"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_amethyst_trim"
+                        },
+                        "when": "minecraft:amethyst"
+                      },
+                      {
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "minecraft:item/golden_chestplate_resin_trim"
+                        },
+                        "when": "minecraft:resin"
+                      }
+                    ],
+                    "fallback": {
+                      "type": "minecraft:model",
+                      "model": "minecraft:item/golden_chestplate"
+                    },
+                    "property": "minecraft:trim_material"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "monumenta:custom_data",
+      "path": "plain.display.Name",
+      "fallback_paths": [
+        "display.Name"
+      ],
+      "matches": [
+        {
+          "contains": "Kaul's Warden",
+          "value": "Kaul's Warden"
+        },
+        {
+          "contains": "King's Warden",
+          "value": "King's Warden"
+        }
+      ],
+      "cases": [
+        {
+          "when": "Kaul's Warden",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/kings_valley/epic/kauls_warden/kauls_warden_icon"
+          }
+        },
+        {
+          "when": "King's Warden",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/kings_valley/epic/kings_armor/kings_warden/kings_warden_icon"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+          {
+            "when": "The Nightmare's Warden",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/architects_ring/masterwork/exalted_dungeons/the_nightmares_warden/the_nightmares_warden_icon"
+            }
+          },
+          {
+            "when": "Timepiece Plate",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/architects_ring/masterwork/portal/timepiece_plate/timepiece_plate_icon"
+            }
+          },
+          {
+            "when": "Sacrosanct Necklace",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/architects_ring/masterwork/star_point/starbound_sanctuary/sacrosanct_necklace/sacrosanct_necklace_icon"
+            }
+          },
+          {
+            "when": "Taunt",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/monumenta/gui/depths/earthbound/taunt/taunt"
+            }
+          },
+          {
+            "when": "Kaul's Warden",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/kings_valley/epic/kauls_warden/kauls_warden_icon"
+            }
+          },
+          {
+            "when": "King's Warden",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/kings_valley/epic/kings_armor/kings_warden/kings_warden_icon"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:select",
+          "property": "monumenta:custom_data",
+          "path": "Monumenta.Invisible",
+          "cases": [
+            {
+              "when": "1",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/chestplate_invisible_icon_overlay"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "cases": [
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/golden_chestplate_quartz_trim"
+                },
+                "when": "minecraft:quartz"
               },
-    "oversized_in_gui":  true
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/golden_chestplate_iron_trim"
+                },
+                "when": "minecraft:iron"
+              },
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/golden_chestplate_netherite_trim"
+                },
+                "when": "minecraft:netherite"
+              },
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/golden_chestplate_redstone_trim"
+                },
+                "when": "minecraft:redstone"
+              },
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/golden_chestplate_copper_trim"
+                },
+                "when": "minecraft:copper"
+              },
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/golden_chestplate_gold_trim"
+                },
+                "when": "minecraft:gold"
+              },
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/golden_chestplate_emerald_trim"
+                },
+                "when": "minecraft:emerald"
+              },
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/golden_chestplate_diamond_trim"
+                },
+                "when": "minecraft:diamond"
+              },
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/golden_chestplate_lapis_trim"
+                },
+                "when": "minecraft:lapis"
+              },
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/golden_chestplate_amethyst_trim"
+                },
+                "when": "minecraft:amethyst"
+              },
+              {
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/golden_chestplate_resin_trim"
+                },
+                "when": "minecraft:resin"
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/golden_chestplate"
+            },
+            "property": "minecraft:trim_material"
+          }
+        }
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

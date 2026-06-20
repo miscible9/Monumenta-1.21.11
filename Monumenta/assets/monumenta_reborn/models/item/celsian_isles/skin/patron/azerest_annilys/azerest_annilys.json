@@ -6,7 +6,8 @@
   ],
   "textures": {
     "0": "monumenta_reborn:item/celsian_isles/skin/patron/azerest_annilys/azerest_annilys",
-    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/azerest_annilys/azerest_annilys"
+    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/azerest_annilys/azerest_annilys",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/azerest_annilys/azerest_annilys"
   },
   "elements": [
     {

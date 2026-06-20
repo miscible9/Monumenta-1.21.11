@@ -5,7 +5,8 @@
     64
   ],
   "textures": {
-    "1": "monumenta_reborn:item/kings_valley/skin/patron/probswinter_stoneborn_sculptor/probswinter_stoneborn_sculptor"
+    "1": "monumenta_reborn:item/kings_valley/skin/patron/probswinter_stoneborn_sculptor/probswinter_stoneborn_sculptor",
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/probswinter_stoneborn_sculptor/probswinter_stoneborn_sculptor"
   },
   "elements": [
     {

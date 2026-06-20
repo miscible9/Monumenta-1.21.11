@@ -1,28 +1,106 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "minecraft:component",
-                  "component":  "minecraft:custom_name",
-                  "cases":  [
-                                {
-                                    "when":  "Tesseract of the Mind",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/cyan_tesseract"
-                                              }
-                                },
-                                {
-                                    "when":  "Tesseract of the Mind (u)",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/upgraded/cyan_tesseract_u"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:model",
-                                   "model":  "minecraft:block/cyan_stained_glass"
-                               }
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "6e524584-0c2b-452a-b245-7c741520a09d",
+        "value": "6e524584-0c2b-452a-b245-7c741520a09d"
+      }
+    ],
+    "cases": [
+      {
+        "when": "6e524584-0c2b-452a-b245-7c741520a09d",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Tesseract of the Mind (u)",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/blissedyuis_tesseract_of_mind_u/blissedyuis_tesseract_of_mind_u"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Tesseract of the Mind (u)",
+                "value": "Tesseract of the Mind (u)"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Tesseract of the Mind (u)",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/blissedyuis_tesseract_of_mind_u/blissedyuis_tesseract_of_mind_u"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Tesseract of the Mind",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/tesseracts/cyan_tesseract"
+                  }
+                },
+                {
+                  "when": "Tesseract of the Mind (u)",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/tesseracts/upgraded/cyan_tesseract_u"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:block/cyan_stained_glass"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "Tesseract of the Mind",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/source_models/tesseracts/cyan_tesseract"
+          }
+        },
+        {
+          "when": "Tesseract of the Mind (u)",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/source_models/tesseracts/upgraded/cyan_tesseract_u"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:block/cyan_stained_glass"
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

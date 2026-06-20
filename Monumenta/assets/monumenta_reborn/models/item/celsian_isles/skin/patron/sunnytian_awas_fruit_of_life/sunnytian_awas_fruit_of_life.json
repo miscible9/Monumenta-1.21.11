@@ -1,13 +1,14 @@
 {
   "credit": "Made with Blockbench",
-  "parent": "minecraft:item/cyan_shulker_box",
+  "parent": "cyan_shulker_box",
   "texture_size": [
     64,
     64
   ],
   "textures": {
     "1": "monumenta_reborn:item/celsian_isles/skin/patron/sunnytian_awas_fruit_of_life/sunnytian_awas_fruit_of_life",
-    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/sunnytian_awas_fruit_of_life/sunnytian_awas_fruit_of_life"
+    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/sunnytian_awas_fruit_of_life/sunnytian_awas_fruit_of_life",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/sunnytian_awas_fruit_of_life/sunnytian_awas_fruit_of_life"
   },
   "elements": [
     {

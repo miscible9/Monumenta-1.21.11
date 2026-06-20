@@ -1,138 +1,138 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
-                  "cases":  [
-                                {
-                                    "when":  "b481fb95-81cd-4cec-a05d-9bdfa16ff22d",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Mechanical Armory",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/white_ouhuang_mechanical_armory/white_ouhuang_mechanical_armory"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Mechanical Armory",
-                                                                                       "value":  "Mechanical Armory"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Mechanical Armory",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/white_ouhuang_mechanical_armory/white_ouhuang_mechanical_armory"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "monumenta:custom_data",
-                                                                                    "path":  "plain.display.Name",
-                                                                                    "fallback_paths":  [
-                                                                                                           "display.Name"
-                                                                                                       ],
-                                                                                    "matches":  [
-                                                                                                    {
-                                                                                                        "contains":  "Mechanical Armory",
-                                                                                                        "value":  "Mechanical Armory"
-                                                                                                    }
-                                                                                                ],
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Mechanical Armory",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/block_atlas/architects_ring/epic/mechanical_armory/mechanical_armory"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:select",
-                                                                                                     "property":  "minecraft:component",
-                                                                                                     "component":  "minecraft:custom_name",
-                                                                                                     "cases":  [
-                                                                                                                   {
-                                                                                                                       "when":  "Mechanical Armory",
-                                                                                                                       "model":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/block_atlas/architects_ring/epic/mechanical_armory/mechanical_armory"
-                                                                                                                                 }
-                                                                                                                   }
-                                                                                                               ],
-                                                                                                     "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:block/smithing_table"
-                                                                                                                  }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "monumenta:custom_data",
-                                   "path":  "plain.display.Name",
-                                   "fallback_paths":  [
-                                                          "display.Name"
-                                                      ],
-                                   "matches":  [
-                                                   {
-                                                       "contains":  "Mechanical Armory",
-                                                       "value":  "Mechanical Armory"
-                                                   }
-                                               ],
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Mechanical Armory",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/block_atlas/architects_ring/epic/mechanical_armory/mechanical_armory"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:select",
-                                                    "property":  "minecraft:component",
-                                                    "component":  "minecraft:custom_name",
-                                                    "cases":  [
-                                                                  {
-                                                                      "when":  "Mechanical Armory",
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/block_atlas/architects_ring/epic/mechanical_armory/mechanical_armory"
-                                                                                }
-                                                                  }
-                                                              ],
-                                                    "fallback":  {
-                                                                     "type":  "minecraft:model",
-                                                                     "model":  "minecraft:block/smithing_table"
-                                                                 }
-                                                }
-                               },
-                  "matches":  [
-                                  {
-                                      "contains":  "b481fb95-81cd-4cec-a05d-9bdfa16ff22d",
-                                      "value":  "b481fb95-81cd-4cec-a05d-9bdfa16ff22d"
-                                  }
-                              ]
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "cases": [
+      {
+        "when": "b481fb95-81cd-4cec-a05d-9bdfa16ff22d",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Mechanical Armory",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/white_ouhuang_mechanical_armory/white_ouhuang_mechanical_armory"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Mechanical Armory",
+                "value": "Mechanical Armory"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Mechanical Armory",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/white_ouhuang_mechanical_armory/white_ouhuang_mechanical_armory"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Mechanical Armory",
+                  "value": "Mechanical Armory"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Mechanical Armory",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/block_atlas/architects_ring/epic/mechanical_armory/mechanical_armory"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Mechanical Armory",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/block_atlas/architects_ring/epic/mechanical_armory/mechanical_armory"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:block/smithing_table"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "monumenta:custom_data",
+      "path": "plain.display.Name",
+      "fallback_paths": [
+        "display.Name"
+      ],
+      "matches": [
+        {
+          "contains": "Mechanical Armory",
+          "value": "Mechanical Armory"
+        }
+      ],
+      "cases": [
+        {
+          "when": "Mechanical Armory",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/block_atlas/architects_ring/epic/mechanical_armory/mechanical_armory"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+          {
+            "when": "Mechanical Armory",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/block_atlas/architects_ring/epic/mechanical_armory/mechanical_armory"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:block/smithing_table"
+        }
+      }
+    },
+    "matches": [
+      {
+        "contains": "b481fb95-81cd-4cec-a05d-9bdfa16ff22d",
+        "value": "b481fb95-81cd-4cec-a05d-9bdfa16ff22d"
+      }
+    ]
+  },
+  "oversized_in_gui": true
 }

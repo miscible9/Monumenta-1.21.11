@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "particle": "#layer0",
+    "particle": "monumenta_reborn:item/kings_valley/skin/patron/moonberserkers_heart_of_the_jungle/moonberserkers_heart_of_the_jungle",
     "layer0": "monumenta_reborn:item/kings_valley/skin/patron/moonberserkers_heart_of_the_jungle/moonberserkers_heart_of_the_jungle"
   }
 }

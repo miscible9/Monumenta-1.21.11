@@ -1,72 +1,307 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "plain.display.Name",
-                  "fallback_paths":  [
-                                         "display.Name"
-                                     ],
-                  "matches":  [
-                                  {
-                                      "contains":  "King\u0027s Dolabra",
-                                      "value":  "King\u0027s Dolabra"
-                                  }
-                              ],
-                  "cases":  [
-                                {
-                                    "when":  "King\u0027s Dolabra",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/kings_valley/epic/kings_dolabra/kings_dolabra_pickaxe"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Whirlwind",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/windwalker/whirlwind/whirlwind"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "King\u0027s Dolabra",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/kings_dolabra/kings_dolabra_pickaxe"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:select",
-                                                    "property":  "monumenta:custom_data",
-                                                    "path":  "Gui.texture",
-                                                    "cases":  [
-                                                                  {
-                                                                      "when":  "trigger_detail_hold_pickaxe_false",
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_pickaxe_false"
-                                                                                }
-                                                                  },
-                                                                  {
-                                                                      "when":  "trigger_detail_hold_pickaxe_true",
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_pickaxe_true"
-                                                                                }
-                                                                  }
-                                                              ],
-                                                    "fallback":  {
-                                                                     "type":  "minecraft:model",
-                                                                     "model":  "minecraft:item/iron_pickaxe"
-                                                                 }
-                                                }
-                               }
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "156a6d87-375f-43cd-bf52-c9d3a95cc7bd",
+        "value": "156a6d87-375f-43cd-bf52-c9d3a95cc7bd"
+      },
+      {
+        "contains": "4fac1012-de94-4de5-baed-fa858de895dc",
+        "value": "4fac1012-de94-4de5-baed-fa858de895dc"
+      }
+    ],
+    "cases": [
+      {
+        "when": "156a6d87-375f-43cd-bf52-c9d3a95cc7bd",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "King's Dolabra",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/icylot_kings_dolabra/icylot_kings_dolabra_pickaxe"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "King's Dolabra",
+                "value": "King's Dolabra"
+              }
+            ],
+            "cases": [
+              {
+                "when": "King's Dolabra",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/icylot_kings_dolabra/icylot_kings_dolabra_pickaxe"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "King's Dolabra",
+                  "value": "King's Dolabra"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "King's Dolabra",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/kings_dolabra/kings_dolabra_pickaxe"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Whirlwind",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/gui/depths/windwalker/whirlwind/whirlwind"
+                    }
+                  },
+                  {
+                    "when": "King's Dolabra",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/kings_dolabra/kings_dolabra_pickaxe"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "trigger_detail_hold_pickaxe_false",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_pickaxe_false"
+                      }
+                    },
+                    {
+                      "when": "trigger_detail_hold_pickaxe_true",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_pickaxe_true"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/iron_pickaxe"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "4fac1012-de94-4de5-baed-fa858de895dc",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "King's Dolabra",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/sirkiddos_kings_dolabra/sirkiddos_kings_dolabra_pickaxe"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "King's Dolabra",
+                "value": "King's Dolabra"
+              }
+            ],
+            "cases": [
+              {
+                "when": "King's Dolabra",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/sirkiddos_kings_dolabra/sirkiddos_kings_dolabra_pickaxe"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "King's Dolabra",
+                  "value": "King's Dolabra"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "King's Dolabra",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/kings_dolabra/kings_dolabra_pickaxe"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Whirlwind",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/gui/depths/windwalker/whirlwind/whirlwind"
+                    }
+                  },
+                  {
+                    "when": "King's Dolabra",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/kings_dolabra/kings_dolabra_pickaxe"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "trigger_detail_hold_pickaxe_false",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_pickaxe_false"
+                      }
+                    },
+                    {
+                      "when": "trigger_detail_hold_pickaxe_true",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_pickaxe_true"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/iron_pickaxe"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "monumenta:custom_data",
+      "path": "plain.display.Name",
+      "fallback_paths": [
+        "display.Name"
+      ],
+      "matches": [
+        {
+          "contains": "King's Dolabra",
+          "value": "King's Dolabra"
+        }
+      ],
+      "cases": [
+        {
+          "when": "King's Dolabra",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/kings_valley/epic/kings_dolabra/kings_dolabra_pickaxe"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+          {
+            "when": "Whirlwind",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/monumenta/gui/depths/windwalker/whirlwind/whirlwind"
+            }
+          },
+          {
+            "when": "King's Dolabra",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/kings_valley/epic/kings_dolabra/kings_dolabra_pickaxe"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:select",
+          "property": "monumenta:custom_data",
+          "path": "Gui.texture",
+          "cases": [
+            {
+              "when": "trigger_detail_hold_pickaxe_false",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_pickaxe_false"
+              }
+            },
+            {
+              "when": "trigger_detail_hold_pickaxe_true",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_pickaxe_true"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/iron_pickaxe"
+          }
+        }
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

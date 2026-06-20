@@ -1,977 +1,1605 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
-                  "cases":  [
-                                {
-                                    "when":  "8a350042-ed6a-474b-a4b1-86e6126e0be1",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Worldshaper\u0027s Loom",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:select",
-                                                                                  "property":  "monumenta:custom_data",
-                                                                                  "path":  "display.Lore",
-                                                                                  "cases":  [
-                                                                                                {
-                                                                                                    "when":  "Selected Mode: Bridge",
-                                                                                                    "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_bridge"
-                                                                                                              }
-                                                                                                },
-                                                                                                {
-                                                                                                    "when":  "Selected Mode: Floor",
-                                                                                                    "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_floor"
-                                                                                                              }
-                                                                                                },
-                                                                                                {
-                                                                                                    "when":  "Selected Mode: Stairs",
-                                                                                                    "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_stairs"
-                                                                                                              }
-                                                                                                },
-                                                                                                {
-                                                                                                    "when":  "Selected Mode: Wall",
-                                                                                                    "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_wall"
-                                                                                                              }
-                                                                                                }
-                                                                                            ],
-                                                                                  "fallback":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom"
-                                                                                               },
-                                                                                  "fallback_paths":  [
-                                                                                                         "plain.display.Lore"
-                                                                                                     ],
-                                                                                  "matches":  [
-                                                                                                  {
-                                                                                                      "contains":  "Selected Mode: Bridge",
-                                                                                                      "value":  "Selected Mode: Bridge"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "contains":  "Selected Mode: Floor",
-                                                                                                      "value":  "Selected Mode: Floor"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "contains":  "Selected Mode: Stairs",
-                                                                                                      "value":  "Selected Mode: Stairs"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "contains":  "Selected Mode: Wall",
-                                                                                                      "value":  "Selected Mode: Wall"
-                                                                                                  }
-                                                                                              ]
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Worldshaper\u0027s Loom",
-                                                                                       "value":  "Worldshaper\u0027s Loom"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Worldshaper\u0027s Loom",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:select",
-                                                                                                   "property":  "monumenta:custom_data",
-                                                                                                   "path":  "display.Lore",
-                                                                                                   "cases":  [
-                                                                                                                 {
-                                                                                                                     "when":  "Selected Mode: Bridge",
-                                                                                                                     "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_bridge"
-                                                                                                                               }
-                                                                                                                 },
-                                                                                                                 {
-                                                                                                                     "when":  "Selected Mode: Floor",
-                                                                                                                     "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_floor"
-                                                                                                                               }
-                                                                                                                 },
-                                                                                                                 {
-                                                                                                                     "when":  "Selected Mode: Stairs",
-                                                                                                                     "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_stairs"
-                                                                                                                               }
-                                                                                                                 },
-                                                                                                                 {
-                                                                                                                     "when":  "Selected Mode: Wall",
-                                                                                                                     "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_wall"
-                                                                                                                               }
-                                                                                                                 }
-                                                                                                             ],
-                                                                                                   "fallback":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom"
-                                                                                                                },
-                                                                                                   "fallback_paths":  [
-                                                                                                                          "plain.display.Lore"
-                                                                                                                      ],
-                                                                                                   "matches":  [
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Bridge",
-                                                                                                                       "value":  "Selected Mode: Bridge"
-                                                                                                                   },
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Floor",
-                                                                                                                       "value":  "Selected Mode: Floor"
-                                                                                                                   },
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Stairs",
-                                                                                                                       "value":  "Selected Mode: Stairs"
-                                                                                                                   },
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Wall",
-                                                                                                                       "value":  "Selected Mode: Wall"
-                                                                                                                   }
-                                                                                                               ]
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Iridium Injector",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Worldshaper\u0027s Loom",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:select",
-                                                                                                                    "property":  "monumenta:custom_data",
-                                                                                                                    "path":  "display.Lore",
-                                                                                                                    "fallback_paths":  [
-                                                                                                                                           "plain.display.Lore"
-                                                                                                                                       ],
-                                                                                                                    "matches":  [
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Wall",
-                                                                                                                                        "value":  "Wall"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Stairs",
-                                                                                                                                        "value":  "Stairs"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Floor",
-                                                                                                                                        "value":  "Floor"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Bridge",
-                                                                                                                                        "value":  "Bridge"
-                                                                                                                                    }
-                                                                                                                                ],
-                                                                                                                    "cases":  [
-                                                                                                                                  {
-                                                                                                                                      "when":  "Wall",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
-                                                                                                                                                }
-                                                                                                                                  },
-                                                                                                                                  {
-                                                                                                                                      "when":  "Stairs",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
-                                                                                                                                                }
-                                                                                                                                  },
-                                                                                                                                  {
-                                                                                                                                      "when":  "Floor",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
-                                                                                                                                                }
-                                                                                                                                  },
-                                                                                                                                  {
-                                                                                                                                      "when":  "Bridge",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
-                                                                                                                                                }
-                                                                                                                                  }
-                                                                                                                              ],
-                                                                                                                    "fallback":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
-                                                                                                                                 }
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Carrier of Emotion",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Remnant of the Rose",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Box of Endless Echoes",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Potion Injector",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:special",
-                                                                                                     "base":  "minecraft:item/light_gray_shulker_box",
-                                                                                                     "model":  {
-                                                                                                                   "type":  "minecraft:shulker_box",
-                                                                                                                   "texture":  "minecraft:shulker_light_gray"
-                                                                                                               }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                },
-                                {
-                                    "when":  "b8e3615f-9bc2-4f6d-b22c-9888c4ec2955",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Iridium Injector",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/klaetius_iridium_injector/klaetius_iridium_injector_yellow"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Iridium Injector",
-                                                                                       "value":  "Iridium Injector"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Iridium Injector",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/klaetius_iridium_injector/klaetius_iridium_injector_yellow"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Iridium Injector",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Worldshaper\u0027s Loom",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:select",
-                                                                                                                    "property":  "monumenta:custom_data",
-                                                                                                                    "path":  "display.Lore",
-                                                                                                                    "fallback_paths":  [
-                                                                                                                                           "plain.display.Lore"
-                                                                                                                                       ],
-                                                                                                                    "matches":  [
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Wall",
-                                                                                                                                        "value":  "Wall"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Stairs",
-                                                                                                                                        "value":  "Stairs"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Floor",
-                                                                                                                                        "value":  "Floor"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Bridge",
-                                                                                                                                        "value":  "Bridge"
-                                                                                                                                    }
-                                                                                                                                ],
-                                                                                                                    "cases":  [
-                                                                                                                                  {
-                                                                                                                                      "when":  "Wall",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
-                                                                                                                                                }
-                                                                                                                                  },
-                                                                                                                                  {
-                                                                                                                                      "when":  "Stairs",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
-                                                                                                                                                }
-                                                                                                                                  },
-                                                                                                                                  {
-                                                                                                                                      "when":  "Floor",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
-                                                                                                                                                }
-                                                                                                                                  },
-                                                                                                                                  {
-                                                                                                                                      "when":  "Bridge",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
-                                                                                                                                                }
-                                                                                                                                  }
-                                                                                                                              ],
-                                                                                                                    "fallback":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
-                                                                                                                                 }
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Carrier of Emotion",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Remnant of the Rose",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Box of Endless Echoes",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Potion Injector",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:special",
-                                                                                                     "base":  "minecraft:item/light_gray_shulker_box",
-                                                                                                     "model":  {
-                                                                                                                   "type":  "minecraft:shulker_box",
-                                                                                                                   "texture":  "minecraft:shulker_light_gray"
-                                                                                                               }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                },
-                                {
-                                    "when":  "78b8630f-7a8c-418e-b26d-79226fb755f4",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Iridium Injector",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Iridium Injector",
-                                                                                       "value":  "Iridium Injector"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Iridium Injector",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Iridium Injector",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Worldshaper\u0027s Loom",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:select",
-                                                                                                                    "property":  "monumenta:custom_data",
-                                                                                                                    "path":  "display.Lore",
-                                                                                                                    "fallback_paths":  [
-                                                                                                                                           "plain.display.Lore"
-                                                                                                                                       ],
-                                                                                                                    "matches":  [
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Wall",
-                                                                                                                                        "value":  "Wall"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Stairs",
-                                                                                                                                        "value":  "Stairs"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Floor",
-                                                                                                                                        "value":  "Floor"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Bridge",
-                                                                                                                                        "value":  "Bridge"
-                                                                                                                                    }
-                                                                                                                                ],
-                                                                                                                    "cases":  [
-                                                                                                                                  {
-                                                                                                                                      "when":  "Wall",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
-                                                                                                                                                }
-                                                                                                                                  },
-                                                                                                                                  {
-                                                                                                                                      "when":  "Stairs",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
-                                                                                                                                                }
-                                                                                                                                  },
-                                                                                                                                  {
-                                                                                                                                      "when":  "Floor",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
-                                                                                                                                                }
-                                                                                                                                  },
-                                                                                                                                  {
-                                                                                                                                      "when":  "Bridge",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
-                                                                                                                                                }
-                                                                                                                                  }
-                                                                                                                              ],
-                                                                                                                    "fallback":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
-                                                                                                                                 }
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Carrier of Emotion",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Remnant of the Rose",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Box of Endless Echoes",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Potion Injector",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:special",
-                                                                                                     "base":  "minecraft:item/light_gray_shulker_box",
-                                                                                                     "model":  {
-                                                                                                                   "type":  "minecraft:shulker_box",
-                                                                                                                   "texture":  "minecraft:shulker_light_gray"
-                                                                                                               }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                },
-                                {
-                                    "when":  "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Worldshaper\u0027s Loom",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:select",
-                                                                                  "property":  "monumenta:custom_data",
-                                                                                  "path":  "display.Lore",
-                                                                                  "cases":  [
-                                                                                                {
-                                                                                                    "when":  "Selected Mode: Bridge",
-                                                                                                    "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_bridge"
-                                                                                                              }
-                                                                                                },
-                                                                                                {
-                                                                                                    "when":  "Selected Mode: Floor",
-                                                                                                    "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_floor"
-                                                                                                              }
-                                                                                                },
-                                                                                                {
-                                                                                                    "when":  "Selected Mode: Stairs",
-                                                                                                    "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_stairs"
-                                                                                                              }
-                                                                                                },
-                                                                                                {
-                                                                                                    "when":  "Selected Mode: Wall",
-                                                                                                    "model":  {
-                                                                                                                  "type":  "minecraft:model",
-                                                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_wall"
-                                                                                                              }
-                                                                                                }
-                                                                                            ],
-                                                                                  "fallback":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom"
-                                                                                               },
-                                                                                  "fallback_paths":  [
-                                                                                                         "plain.display.Lore"
-                                                                                                     ],
-                                                                                  "matches":  [
-                                                                                                  {
-                                                                                                      "contains":  "Selected Mode: Bridge",
-                                                                                                      "value":  "Selected Mode: Bridge"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "contains":  "Selected Mode: Floor",
-                                                                                                      "value":  "Selected Mode: Floor"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "contains":  "Selected Mode: Stairs",
-                                                                                                      "value":  "Selected Mode: Stairs"
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "contains":  "Selected Mode: Wall",
-                                                                                                      "value":  "Selected Mode: Wall"
-                                                                                                  }
-                                                                                              ]
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Worldshaper\u0027s Loom",
-                                                                                       "value":  "Worldshaper\u0027s Loom"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Worldshaper\u0027s Loom",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:select",
-                                                                                                   "property":  "monumenta:custom_data",
-                                                                                                   "path":  "display.Lore",
-                                                                                                   "cases":  [
-                                                                                                                 {
-                                                                                                                     "when":  "Selected Mode: Bridge",
-                                                                                                                     "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_bridge"
-                                                                                                                               }
-                                                                                                                 },
-                                                                                                                 {
-                                                                                                                     "when":  "Selected Mode: Floor",
-                                                                                                                     "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_floor"
-                                                                                                                               }
-                                                                                                                 },
-                                                                                                                 {
-                                                                                                                     "when":  "Selected Mode: Stairs",
-                                                                                                                     "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_stairs"
-                                                                                                                               }
-                                                                                                                 },
-                                                                                                                 {
-                                                                                                                     "when":  "Selected Mode: Wall",
-                                                                                                                     "model":  {
-                                                                                                                                   "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_wall"
-                                                                                                                               }
-                                                                                                                 }
-                                                                                                             ],
-                                                                                                   "fallback":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom"
-                                                                                                                },
-                                                                                                   "fallback_paths":  [
-                                                                                                                          "plain.display.Lore"
-                                                                                                                      ],
-                                                                                                   "matches":  [
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Bridge",
-                                                                                                                       "value":  "Selected Mode: Bridge"
-                                                                                                                   },
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Floor",
-                                                                                                                       "value":  "Selected Mode: Floor"
-                                                                                                                   },
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Stairs",
-                                                                                                                       "value":  "Selected Mode: Stairs"
-                                                                                                                   },
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Wall",
-                                                                                                                       "value":  "Selected Mode: Wall"
-                                                                                                                   }
-                                                                                                               ]
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Iridium Injector",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Worldshaper\u0027s Loom",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:select",
-                                                                                                                    "property":  "monumenta:custom_data",
-                                                                                                                    "path":  "display.Lore",
-                                                                                                                    "fallback_paths":  [
-                                                                                                                                           "plain.display.Lore"
-                                                                                                                                       ],
-                                                                                                                    "matches":  [
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Wall",
-                                                                                                                                        "value":  "Wall"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Stairs",
-                                                                                                                                        "value":  "Stairs"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Floor",
-                                                                                                                                        "value":  "Floor"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "contains":  "Selected Mode: Bridge",
-                                                                                                                                        "value":  "Bridge"
-                                                                                                                                    }
-                                                                                                                                ],
-                                                                                                                    "cases":  [
-                                                                                                                                  {
-                                                                                                                                      "when":  "Wall",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
-                                                                                                                                                }
-                                                                                                                                  },
-                                                                                                                                  {
-                                                                                                                                      "when":  "Stairs",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
-                                                                                                                                                }
-                                                                                                                                  },
-                                                                                                                                  {
-                                                                                                                                      "when":  "Floor",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
-                                                                                                                                                }
-                                                                                                                                  },
-                                                                                                                                  {
-                                                                                                                                      "when":  "Bridge",
-                                                                                                                                      "model":  {
-                                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
-                                                                                                                                                }
-                                                                                                                                  }
-                                                                                                                              ],
-                                                                                                                    "fallback":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
-                                                                                                                                 }
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Carrier of Emotion",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Remnant of the Rose",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Box of Endless Echoes",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Potion Injector",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:special",
-                                                                                                     "base":  "minecraft:item/light_gray_shulker_box",
-                                                                                                     "model":  {
-                                                                                                                   "type":  "minecraft:shulker_box",
-                                                                                                                   "texture":  "minecraft:shulker_light_gray"
-                                                                                                               }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Iridium Injector",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Worldshaper\u0027s Loom",
-                                                     "model":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "display.Lore",
-                                                                   "fallback_paths":  [
-                                                                                          "plain.display.Lore"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Selected Mode: Wall",
-                                                                                       "value":  "Wall"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Selected Mode: Stairs",
-                                                                                       "value":  "Stairs"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Selected Mode: Floor",
-                                                                                       "value":  "Floor"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Selected Mode: Bridge",
-                                                                                       "value":  "Bridge"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Wall",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Stairs",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Floor",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Bridge",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
-                                                                                }
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Carrier of Emotion",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Remnant of the Rose",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Box of Endless Echoes",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Potion Injector",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:special",
-                                                    "base":  "minecraft:item/light_gray_shulker_box",
-                                                    "model":  {
-                                                                  "type":  "minecraft:shulker_box",
-                                                                  "texture":  "minecraft:shulker_light_gray"
-                                                              }
-                                                }
-                               },
-                  "matches":  [
-                                  {
-                                      "contains":  "8a350042-ed6a-474b-a4b1-86e6126e0be1",
-                                      "value":  "8a350042-ed6a-474b-a4b1-86e6126e0be1"
-                                  },
-                                  {
-                                      "contains":  "b8e3615f-9bc2-4f6d-b22c-9888c4ec2955",
-                                      "value":  "b8e3615f-9bc2-4f6d-b22c-9888c4ec2955"
-                                  },
-                                  {
-                                      "contains":  "78b8630f-7a8c-418e-b26d-79226fb755f4",
-                                      "value":  "78b8630f-7a8c-418e-b26d-79226fb755f4"
-                                  },
-                                  {
-                                      "contains":  "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3",
-                                      "value":  "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3"
-                                  }
-                              ]
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "cases": [
+      {
+        "when": "8a350042-ed6a-474b-a4b1-86e6126e0be1",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Worldshaper's Loom",
+              "model": {
+                "type": "minecraft:select",
+                "property": "monumenta:custom_data",
+                "path": "display.Lore",
+                "cases": [
+                  {
+                    "when": "Selected Mode: Bridge",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_bridge"
+                    }
+                  },
+                  {
+                    "when": "Selected Mode: Floor",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_floor"
+                    }
+                  },
+                  {
+                    "when": "Selected Mode: Stairs",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_stairs"
+                    }
+                  },
+                  {
+                    "when": "Selected Mode: Wall",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_wall"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom"
+                },
+                "fallback_paths": [
+                  "plain.display.Lore"
+                ],
+                "matches": [
+                  {
+                    "contains": "Selected Mode: Bridge",
+                    "value": "Selected Mode: Bridge"
+                  },
+                  {
+                    "contains": "Selected Mode: Floor",
+                    "value": "Selected Mode: Floor"
+                  },
+                  {
+                    "contains": "Selected Mode: Stairs",
+                    "value": "Selected Mode: Stairs"
+                  },
+                  {
+                    "contains": "Selected Mode: Wall",
+                    "value": "Selected Mode: Wall"
+                  }
+                ]
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Worldshaper's Loom",
+                "value": "Worldshaper's Loom"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Worldshaper's Loom",
+                "model": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "display.Lore",
+                  "cases": [
+                    {
+                      "when": "Selected Mode: Bridge",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_bridge"
+                      }
+                    },
+                    {
+                      "when": "Selected Mode: Floor",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_floor"
+                      }
+                    },
+                    {
+                      "when": "Selected Mode: Stairs",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_stairs"
+                      }
+                    },
+                    {
+                      "when": "Selected Mode: Wall",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_wall"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom"
+                  },
+                  "fallback_paths": [
+                    "plain.display.Lore"
+                  ],
+                  "matches": [
+                    {
+                      "contains": "Selected Mode: Bridge",
+                      "value": "Selected Mode: Bridge"
+                    },
+                    {
+                      "contains": "Selected Mode: Floor",
+                      "value": "Selected Mode: Floor"
+                    },
+                    {
+                      "contains": "Selected Mode: Stairs",
+                      "value": "Selected Mode: Stairs"
+                    },
+                    {
+                      "contains": "Selected Mode: Wall",
+                      "value": "Selected Mode: Wall"
+                    }
+                  ]
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
+                  }
+                },
+                {
+                  "when": "Worldshaper's Loom",
+                  "model": {
+                    "type": "minecraft:select",
+                    "property": "monumenta:custom_data",
+                    "path": "display.Lore",
+                    "fallback_paths": [
+                      "plain.display.Lore"
+                    ],
+                    "matches": [
+                      {
+                        "contains": "Selected Mode: Wall",
+                        "value": "Wall"
+                      },
+                      {
+                        "contains": "Selected Mode: Stairs",
+                        "value": "Stairs"
+                      },
+                      {
+                        "contains": "Selected Mode: Floor",
+                        "value": "Floor"
+                      },
+                      {
+                        "contains": "Selected Mode: Bridge",
+                        "value": "Bridge"
+                      }
+                    ],
+                    "cases": [
+                      {
+                        "when": "Wall",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
+                        }
+                      },
+                      {
+                        "when": "Stairs",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
+                        }
+                      },
+                      {
+                        "when": "Floor",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
+                        }
+                      },
+                      {
+                        "when": "Bridge",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
+                        }
+                      }
+                    ],
+                    "fallback": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
+                    }
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/light_gray_shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker_light_gray"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "b8e3615f-9bc2-4f6d-b22c-9888c4ec2955",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Iridium Injector",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/klaetius_iridium_injector/klaetius_iridium_injector_yellow"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Iridium Injector",
+                "value": "Iridium Injector"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Iridium Injector",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/klaetius_iridium_injector/klaetius_iridium_injector_yellow"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
+                  }
+                },
+                {
+                  "when": "Worldshaper's Loom",
+                  "model": {
+                    "type": "minecraft:select",
+                    "property": "monumenta:custom_data",
+                    "path": "display.Lore",
+                    "fallback_paths": [
+                      "plain.display.Lore"
+                    ],
+                    "matches": [
+                      {
+                        "contains": "Selected Mode: Wall",
+                        "value": "Wall"
+                      },
+                      {
+                        "contains": "Selected Mode: Stairs",
+                        "value": "Stairs"
+                      },
+                      {
+                        "contains": "Selected Mode: Floor",
+                        "value": "Floor"
+                      },
+                      {
+                        "contains": "Selected Mode: Bridge",
+                        "value": "Bridge"
+                      }
+                    ],
+                    "cases": [
+                      {
+                        "when": "Wall",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
+                        }
+                      },
+                      {
+                        "when": "Stairs",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
+                        }
+                      },
+                      {
+                        "when": "Floor",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
+                        }
+                      },
+                      {
+                        "when": "Bridge",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
+                        }
+                      }
+                    ],
+                    "fallback": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
+                    }
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/light_gray_shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker_light_gray"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "78b8630f-7a8c-418e-b26d-79226fb755f4",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Iridium Injector",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Iridium Injector",
+                "value": "Iridium Injector"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Iridium Injector",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
+                  }
+                },
+                {
+                  "when": "Worldshaper's Loom",
+                  "model": {
+                    "type": "minecraft:select",
+                    "property": "monumenta:custom_data",
+                    "path": "display.Lore",
+                    "fallback_paths": [
+                      "plain.display.Lore"
+                    ],
+                    "matches": [
+                      {
+                        "contains": "Selected Mode: Wall",
+                        "value": "Wall"
+                      },
+                      {
+                        "contains": "Selected Mode: Stairs",
+                        "value": "Stairs"
+                      },
+                      {
+                        "contains": "Selected Mode: Floor",
+                        "value": "Floor"
+                      },
+                      {
+                        "contains": "Selected Mode: Bridge",
+                        "value": "Bridge"
+                      }
+                    ],
+                    "cases": [
+                      {
+                        "when": "Wall",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
+                        }
+                      },
+                      {
+                        "when": "Stairs",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
+                        }
+                      },
+                      {
+                        "when": "Floor",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
+                        }
+                      },
+                      {
+                        "when": "Bridge",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
+                        }
+                      }
+                    ],
+                    "fallback": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
+                    }
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/light_gray_shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker_light_gray"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Worldshaper's Loom",
+              "model": {
+                "type": "minecraft:select",
+                "property": "monumenta:custom_data",
+                "path": "display.Lore",
+                "cases": [
+                  {
+                    "when": "Selected Mode: Bridge",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_bridge"
+                    }
+                  },
+                  {
+                    "when": "Selected Mode: Floor",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_floor"
+                    }
+                  },
+                  {
+                    "when": "Selected Mode: Stairs",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_stairs"
+                    }
+                  },
+                  {
+                    "when": "Selected Mode: Wall",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_wall"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom"
+                },
+                "fallback_paths": [
+                  "plain.display.Lore"
+                ],
+                "matches": [
+                  {
+                    "contains": "Selected Mode: Bridge",
+                    "value": "Selected Mode: Bridge"
+                  },
+                  {
+                    "contains": "Selected Mode: Floor",
+                    "value": "Selected Mode: Floor"
+                  },
+                  {
+                    "contains": "Selected Mode: Stairs",
+                    "value": "Selected Mode: Stairs"
+                  },
+                  {
+                    "contains": "Selected Mode: Wall",
+                    "value": "Selected Mode: Wall"
+                  }
+                ]
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Worldshaper's Loom",
+                "value": "Worldshaper's Loom"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Worldshaper's Loom",
+                "model": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "display.Lore",
+                  "cases": [
+                    {
+                      "when": "Selected Mode: Bridge",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_bridge"
+                      }
+                    },
+                    {
+                      "when": "Selected Mode: Floor",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_floor"
+                      }
+                    },
+                    {
+                      "when": "Selected Mode: Stairs",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_stairs"
+                      }
+                    },
+                    {
+                      "when": "Selected Mode: Wall",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_wall"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom"
+                  },
+                  "fallback_paths": [
+                    "plain.display.Lore"
+                  ],
+                  "matches": [
+                    {
+                      "contains": "Selected Mode: Bridge",
+                      "value": "Selected Mode: Bridge"
+                    },
+                    {
+                      "contains": "Selected Mode: Floor",
+                      "value": "Selected Mode: Floor"
+                    },
+                    {
+                      "contains": "Selected Mode: Stairs",
+                      "value": "Selected Mode: Stairs"
+                    },
+                    {
+                      "contains": "Selected Mode: Wall",
+                      "value": "Selected Mode: Wall"
+                    }
+                  ]
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
+                  }
+                },
+                {
+                  "when": "Worldshaper's Loom",
+                  "model": {
+                    "type": "minecraft:select",
+                    "property": "monumenta:custom_data",
+                    "path": "display.Lore",
+                    "fallback_paths": [
+                      "plain.display.Lore"
+                    ],
+                    "matches": [
+                      {
+                        "contains": "Selected Mode: Wall",
+                        "value": "Wall"
+                      },
+                      {
+                        "contains": "Selected Mode: Stairs",
+                        "value": "Stairs"
+                      },
+                      {
+                        "contains": "Selected Mode: Floor",
+                        "value": "Floor"
+                      },
+                      {
+                        "contains": "Selected Mode: Bridge",
+                        "value": "Bridge"
+                      }
+                    ],
+                    "cases": [
+                      {
+                        "when": "Wall",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
+                        }
+                      },
+                      {
+                        "when": "Stairs",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
+                        }
+                      },
+                      {
+                        "when": "Floor",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
+                        }
+                      },
+                      {
+                        "when": "Bridge",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
+                        }
+                      }
+                    ],
+                    "fallback": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
+                    }
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/light_gray_shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker_light_gray"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "86397a0a-7665-4c52-ac08-4e336147a8be",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Remnant of the Rose",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/aristotles_remnant_of_the_rose/aristotles_remnant_of_the_rose"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Remnant of the Rose",
+                "value": "Remnant of the Rose"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Remnant of the Rose",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/aristotles_remnant_of_the_rose/aristotles_remnant_of_the_rose"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
+                  }
+                },
+                {
+                  "when": "Worldshaper's Loom",
+                  "model": {
+                    "type": "minecraft:select",
+                    "property": "monumenta:custom_data",
+                    "path": "display.Lore",
+                    "fallback_paths": [
+                      "plain.display.Lore"
+                    ],
+                    "matches": [
+                      {
+                        "contains": "Selected Mode: Wall",
+                        "value": "Wall"
+                      },
+                      {
+                        "contains": "Selected Mode: Stairs",
+                        "value": "Stairs"
+                      },
+                      {
+                        "contains": "Selected Mode: Floor",
+                        "value": "Floor"
+                      },
+                      {
+                        "contains": "Selected Mode: Bridge",
+                        "value": "Bridge"
+                      }
+                    ],
+                    "cases": [
+                      {
+                        "when": "Wall",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
+                        }
+                      },
+                      {
+                        "when": "Stairs",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
+                        }
+                      },
+                      {
+                        "when": "Floor",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
+                        }
+                      },
+                      {
+                        "when": "Bridge",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
+                        }
+                      }
+                    ],
+                    "fallback": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
+                    }
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/light_gray_shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker_light_gray"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "27e3143a-33fc-403c-a7ef-311535af077f",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Remnant of the Rose",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/marcywarcys_remnant_of_the_rose/marcys_remnant_of_the_rose"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Remnant of the Rose",
+                "value": "Remnant of the Rose"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Remnant of the Rose",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/marcywarcys_remnant_of_the_rose/marcys_remnant_of_the_rose"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
+                  }
+                },
+                {
+                  "when": "Worldshaper's Loom",
+                  "model": {
+                    "type": "minecraft:select",
+                    "property": "monumenta:custom_data",
+                    "path": "display.Lore",
+                    "fallback_paths": [
+                      "plain.display.Lore"
+                    ],
+                    "matches": [
+                      {
+                        "contains": "Selected Mode: Wall",
+                        "value": "Wall"
+                      },
+                      {
+                        "contains": "Selected Mode: Stairs",
+                        "value": "Stairs"
+                      },
+                      {
+                        "contains": "Selected Mode: Floor",
+                        "value": "Floor"
+                      },
+                      {
+                        "contains": "Selected Mode: Bridge",
+                        "value": "Bridge"
+                      }
+                    ],
+                    "cases": [
+                      {
+                        "when": "Wall",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
+                        }
+                      },
+                      {
+                        "when": "Stairs",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
+                        }
+                      },
+                      {
+                        "when": "Floor",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
+                        }
+                      },
+                      {
+                        "when": "Bridge",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
+                        }
+                      }
+                    ],
+                    "fallback": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
+                    }
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/light_gray_shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker_light_gray"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "9f86c8b4-61de-45b3-9c85-7bbb48979bb9",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Potion Injector",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/dayas_potion_injector/also_dayas_potion_injector"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Potion Injector",
+                "value": "Potion Injector"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Potion Injector",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/dayas_potion_injector/also_dayas_potion_injector"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
+                  }
+                },
+                {
+                  "when": "Worldshaper's Loom",
+                  "model": {
+                    "type": "minecraft:select",
+                    "property": "monumenta:custom_data",
+                    "path": "display.Lore",
+                    "fallback_paths": [
+                      "plain.display.Lore"
+                    ],
+                    "matches": [
+                      {
+                        "contains": "Selected Mode: Wall",
+                        "value": "Wall"
+                      },
+                      {
+                        "contains": "Selected Mode: Stairs",
+                        "value": "Stairs"
+                      },
+                      {
+                        "contains": "Selected Mode: Floor",
+                        "value": "Floor"
+                      },
+                      {
+                        "contains": "Selected Mode: Bridge",
+                        "value": "Bridge"
+                      }
+                    ],
+                    "cases": [
+                      {
+                        "when": "Wall",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
+                        }
+                      },
+                      {
+                        "when": "Stairs",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
+                        }
+                      },
+                      {
+                        "when": "Floor",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
+                        }
+                      },
+                      {
+                        "when": "Bridge",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
+                        }
+                      }
+                    ],
+                    "fallback": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
+                    }
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/light_gray_shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker_light_gray"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "62ff8b84-91ed-4e30-98ec-7ef1f184a245",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Potion Injector",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/dayas_potion_injector/dayas_potion_injector"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Potion Injector",
+                "value": "Potion Injector"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Potion Injector",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/dayas_potion_injector/dayas_potion_injector"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Iridium Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
+                  }
+                },
+                {
+                  "when": "Worldshaper's Loom",
+                  "model": {
+                    "type": "minecraft:select",
+                    "property": "monumenta:custom_data",
+                    "path": "display.Lore",
+                    "fallback_paths": [
+                      "plain.display.Lore"
+                    ],
+                    "matches": [
+                      {
+                        "contains": "Selected Mode: Wall",
+                        "value": "Wall"
+                      },
+                      {
+                        "contains": "Selected Mode: Stairs",
+                        "value": "Stairs"
+                      },
+                      {
+                        "contains": "Selected Mode: Floor",
+                        "value": "Floor"
+                      },
+                      {
+                        "contains": "Selected Mode: Bridge",
+                        "value": "Bridge"
+                      }
+                    ],
+                    "cases": [
+                      {
+                        "when": "Wall",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
+                        }
+                      },
+                      {
+                        "when": "Stairs",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
+                        }
+                      },
+                      {
+                        "when": "Floor",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
+                        }
+                      },
+                      {
+                        "when": "Bridge",
+                        "model": {
+                          "type": "minecraft:model",
+                          "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
+                        }
+                      }
+                    ],
+                    "fallback": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
+                    }
+                  }
+                },
+                {
+                  "when": "Carrier of Emotion",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                  }
+                },
+                {
+                  "when": "Remnant of the Rose",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
+                  }
+                },
+                {
+                  "when": "Box of Endless Echoes",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
+                  }
+                },
+                {
+                  "when": "Potion Injector",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:special",
+                "base": "minecraft:item/light_gray_shulker_box",
+                "model": {
+                  "type": "minecraft:shulker_box",
+                  "texture": "minecraft:shulker_light_gray"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "Iridium Injector",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightgray"
+          }
+        },
+        {
+          "when": "Worldshaper's Loom",
+          "model": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "display.Lore",
+            "fallback_paths": [
+              "plain.display.Lore"
+            ],
+            "matches": [
+              {
+                "contains": "Selected Mode: Wall",
+                "value": "Wall"
               },
-    "oversized_in_gui":  true
+              {
+                "contains": "Selected Mode: Stairs",
+                "value": "Stairs"
+              },
+              {
+                "contains": "Selected Mode: Floor",
+                "value": "Floor"
+              },
+              {
+                "contains": "Selected Mode: Bridge",
+                "value": "Bridge"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Wall",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
+                }
+              },
+              {
+                "when": "Stairs",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
+                }
+              },
+              {
+                "when": "Floor",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
+                }
+              },
+              {
+                "when": "Bridge",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
+            }
+          }
+        },
+        {
+          "when": "Carrier of Emotion",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+          }
+        },
+        {
+          "when": "Remnant of the Rose",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_gray/remnant_of_the_rose_light_gray"
+          }
+        },
+        {
+          "when": "Box of Endless Echoes",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_gray/box_of_endless_echoes_light_gray"
+          }
+        },
+        {
+          "when": "Potion Injector",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_gray"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:special",
+        "base": "minecraft:item/light_gray_shulker_box",
+        "model": {
+          "type": "minecraft:shulker_box",
+          "texture": "minecraft:shulker_light_gray"
+        }
+      }
+    },
+    "matches": [
+      {
+        "contains": "8a350042-ed6a-474b-a4b1-86e6126e0be1",
+        "value": "8a350042-ed6a-474b-a4b1-86e6126e0be1"
+      },
+      {
+        "contains": "b8e3615f-9bc2-4f6d-b22c-9888c4ec2955",
+        "value": "b8e3615f-9bc2-4f6d-b22c-9888c4ec2955"
+      },
+      {
+        "contains": "78b8630f-7a8c-418e-b26d-79226fb755f4",
+        "value": "78b8630f-7a8c-418e-b26d-79226fb755f4"
+      },
+      {
+        "contains": "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3",
+        "value": "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3"
+      },
+      {
+        "contains": "86397a0a-7665-4c52-ac08-4e336147a8be",
+        "value": "86397a0a-7665-4c52-ac08-4e336147a8be"
+      },
+      {
+        "contains": "27e3143a-33fc-403c-a7ef-311535af077f",
+        "value": "27e3143a-33fc-403c-a7ef-311535af077f"
+      },
+      {
+        "contains": "9f86c8b4-61de-45b3-9c85-7bbb48979bb9",
+        "value": "9f86c8b4-61de-45b3-9c85-7bbb48979bb9"
+      },
+      {
+        "contains": "62ff8b84-91ed-4e30-98ec-7ef1f184a245",
+        "value": "62ff8b84-91ed-4e30-98ec-7ef1f184a245"
+      }
+    ]
+  },
+  "oversized_in_gui": true
 }

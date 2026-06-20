@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "particle": "monumenta_reborn:item/kings_valley/skin/patron/esciura_sliver_of_perfection/esciura_sliver_of_perfection_particle",
+    "particle": "monumenta_reborn:item/kings_valley/skin/patron/esciura_sliver_of_perfection/esciura_sliver_of_perfection",
     "layer0": "monumenta_reborn:item/kings_valley/skin/patron/esciura_sliver_of_perfection/esciura_sliver_of_perfection"
   },
   "display": {

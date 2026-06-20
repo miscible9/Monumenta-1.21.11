@@ -6,7 +6,8 @@
   ],
   "textures": {
     "0": "monumenta_reborn:item/kings_valley/skin/patron/hinatas_plague_head/hinatas_plague_head",
-    "particle": "monumenta_reborn:item/kings_valley/skin/patron/hinatas_plague_head/hinatas_plague_head"
+    "particle": "monumenta_reborn:item/kings_valley/skin/patron/hinatas_plague_head/hinatas_plague_head",
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/hinatas_plague_head/hinatas_plague_head"
   },
   "elements": [
     {

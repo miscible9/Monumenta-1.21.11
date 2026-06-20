@@ -1,65 +1,922 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "plain.display.Name",
-                  "fallback_paths":  [
-                                         "display.Name"
-                                     ],
-                  "matches":  [
-                                  {
-                                      "contains":  "The Earthshaker",
-                                      "value":  "The Earthshaker"
-                                  }
-                              ],
-                  "cases":  [
-                                {
-                                    "when":  "The Earthshaker",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "The Overclocker",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/portal/the_overclocker/the_overclocker"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "The Earthshaker",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:select",
-                                                    "property":  "monumenta:custom_data",
-                                                    "path":  "Gui.texture",
-                                                    "cases":  [
-                                                                  {
-                                                                      "when":  "Agility",
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/agility"
-                                                                                }
-                                                                  }
-                                                              ],
-                                                    "fallback":  {
-                                                                     "type":  "minecraft:model",
-                                                                     "model":  "minecraft:item/golden_pickaxe"
-                                                                 }
-                                                }
-                               }
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "287091b8-404a-4a0a-9e52-90b157028073",
+        "value": "287091b8-404a-4a0a-9e52-90b157028073"
+      },
+      {
+        "contains": "84be59ee-b0f8-4601-97db-52dab2c2fbf7",
+        "value": "84be59ee-b0f8-4601-97db-52dab2c2fbf7"
+      },
+      {
+        "contains": "55308348-096d-4798-bed6-99f831b75f97",
+        "value": "55308348-096d-4798-bed6-99f831b75f97"
+      },
+      {
+        "contains": "5271d135-3e29-4ed3-bd09-1c40c0195585",
+        "value": "5271d135-3e29-4ed3-bd09-1c40c0195585"
+      },
+      {
+        "contains": "b92bc43d-d7d8-4d7a-ba45-2cbf669f0809",
+        "value": "b92bc43d-d7d8-4d7a-ba45-2cbf669f0809"
+      },
+      {
+        "contains": "65222623-7560-4fe7-b03e-e2efa9abfdc9",
+        "value": "65222623-7560-4fe7-b03e-e2efa9abfdc9"
+      },
+      {
+        "contains": "463925a6-bf21-4a47-bf64-7b42f399168b",
+        "value": "463925a6-bf21-4a47-bf64-7b42f399168b"
+      },
+      {
+        "contains": "b18b72fb-43cf-4062-9a5e-324c7014cea1",
+        "value": "b18b72fb-43cf-4062-9a5e-324c7014cea1"
+      }
+    ],
+    "cases": [
+      {
+        "when": "287091b8-404a-4a0a-9e52-90b157028073",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "The Earthshaker",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/blonzos_the_earthshaker/blonzos_the_earthshaker"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "The Earthshaker",
+                "value": "The Earthshaker"
+              }
+            ],
+            "cases": [
+              {
+                "when": "The Earthshaker",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/blonzos_the_earthshaker/blonzos_the_earthshaker"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "The Earthshaker",
+                  "value": "The Earthshaker"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "The Earthshaker",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "The Overclocker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/portal/the_overclocker/the_overclocker"
+                    }
+                  },
+                  {
+                    "when": "The Earthshaker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "Agility",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/class/icons/scout/skills/agility"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/golden_pickaxe"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "84be59ee-b0f8-4601-97db-52dab2c2fbf7",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "The Earthshaker",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/coconas_earthshaker/coconas_earthshaker"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "The Earthshaker",
+                "value": "The Earthshaker"
+              }
+            ],
+            "cases": [
+              {
+                "when": "The Earthshaker",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/coconas_earthshaker/coconas_earthshaker"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "The Earthshaker",
+                  "value": "The Earthshaker"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "The Earthshaker",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "The Overclocker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/portal/the_overclocker/the_overclocker"
+                    }
+                  },
+                  {
+                    "when": "The Earthshaker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "Agility",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/class/icons/scout/skills/agility"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/golden_pickaxe"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "55308348-096d-4798-bed6-99f831b75f97",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Skyfeller",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/cringeauras_skyfeller/cringeauras_skyfeller"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Skyfeller",
+                "value": "Skyfeller"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Skyfeller",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/cringeauras_skyfeller/cringeauras_skyfeller"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "The Earthshaker",
+                  "value": "The Earthshaker"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "The Earthshaker",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "The Overclocker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/portal/the_overclocker/the_overclocker"
+                    }
+                  },
+                  {
+                    "when": "The Earthshaker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "Agility",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/class/icons/scout/skills/agility"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/golden_pickaxe"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "5271d135-3e29-4ed3-bd09-1c40c0195585",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "The Earthshaker",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/mscrs_earthshaker/mscrs_the_earthshaker"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "The Earthshaker",
+                "value": "The Earthshaker"
+              }
+            ],
+            "cases": [
+              {
+                "when": "The Earthshaker",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/mscrs_earthshaker/mscrs_the_earthshaker"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "The Earthshaker",
+                  "value": "The Earthshaker"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "The Earthshaker",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "The Overclocker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/portal/the_overclocker/the_overclocker"
+                    }
+                  },
+                  {
+                    "when": "The Earthshaker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "Agility",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/class/icons/scout/skills/agility"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/golden_pickaxe"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "b92bc43d-d7d8-4d7a-ba45-2cbf669f0809",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "The Earthshaker",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/mscrs_earthshaker/mscrs_the_earthshaker2"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "The Earthshaker",
+                "value": "The Earthshaker"
+              }
+            ],
+            "cases": [
+              {
+                "when": "The Earthshaker",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/mscrs_earthshaker/mscrs_the_earthshaker2"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "The Earthshaker",
+                  "value": "The Earthshaker"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "The Earthshaker",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "The Overclocker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/portal/the_overclocker/the_overclocker"
+                    }
+                  },
+                  {
+                    "when": "The Earthshaker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "Agility",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/class/icons/scout/skills/agility"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/golden_pickaxe"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "65222623-7560-4fe7-b03e-e2efa9abfdc9",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "The Earthshaker",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/reds_earthshaker/reds_earthshaker"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "The Earthshaker",
+                "value": "The Earthshaker"
+              }
+            ],
+            "cases": [
+              {
+                "when": "The Earthshaker",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/reds_earthshaker/reds_earthshaker"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "The Earthshaker",
+                  "value": "The Earthshaker"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "The Earthshaker",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "The Overclocker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/portal/the_overclocker/the_overclocker"
+                    }
+                  },
+                  {
+                    "when": "The Earthshaker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "Agility",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/class/icons/scout/skills/agility"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/golden_pickaxe"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "463925a6-bf21-4a47-bf64-7b42f399168b",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Downfall",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/yets_downfall/yets_downfall"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Downfall",
+                "value": "Downfall"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Downfall",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/yets_downfall/yets_downfall"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "The Earthshaker",
+                  "value": "The Earthshaker"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "The Earthshaker",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "The Overclocker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/portal/the_overclocker/the_overclocker"
+                    }
+                  },
+                  {
+                    "when": "The Earthshaker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "Agility",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/class/icons/scout/skills/agility"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/golden_pickaxe"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "b18b72fb-43cf-4062-9a5e-324c7014cea1",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Shimmering Wave",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/yeigars_shimmering_wave/yeigar_shimmering_wave"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Shimmering Wave",
+                "value": "Shimmering Wave"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Shimmering Wave",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/yeigars_shimmering_wave/yeigar_shimmering_wave"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "The Earthshaker",
+                  "value": "The Earthshaker"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "The Earthshaker",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "The Overclocker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/portal/the_overclocker/the_overclocker"
+                    }
+                  },
+                  {
+                    "when": "The Earthshaker",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "Agility",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/class/icons/scout/skills/agility"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/golden_pickaxe"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "monumenta:custom_data",
+      "path": "plain.display.Name",
+      "fallback_paths": [
+        "display.Name"
+      ],
+      "matches": [
+        {
+          "contains": "The Earthshaker",
+          "value": "The Earthshaker"
+        }
+      ],
+      "cases": [
+        {
+          "when": "The Earthshaker",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+          {
+            "when": "The Overclocker",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/architects_ring/masterwork/portal/the_overclocker/the_overclocker"
+            }
+          },
+          {
+            "when": "The Earthshaker",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/celsian_isles/epic/the_earthshaker/the_earthshaker"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:select",
+          "property": "monumenta:custom_data",
+          "path": "Gui.texture",
+          "cases": [
+            {
+              "when": "Agility",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/monumenta/class/icons/scout/skills/agility"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/golden_pickaxe"
+          }
+        }
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

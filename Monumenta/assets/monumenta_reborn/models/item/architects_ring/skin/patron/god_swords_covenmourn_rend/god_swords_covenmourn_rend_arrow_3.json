@@ -1,5 +1,4 @@
 {
-  "format_version": "1.21.6",
   "credit": "Made with Blockbench",
   "parent": "minecraft:item/generated",
   "textures": {
@@ -42,12 +41,12 @@
     },
     "firstperson_righthand": {
       "rotation": [
-        38,
-        -90,
+        36,
+        -95,
         77
       ],
       "translation": [
-        0,
+        8.5,
         -1,
         5
       ],
@@ -59,12 +58,12 @@
     },
     "firstperson_lefthand": {
       "rotation": [
-        38,
-        90,
+        35,
+        80,
         -77
       ],
       "translation": [
-        0,
+        7,
         -1,
         5
       ],

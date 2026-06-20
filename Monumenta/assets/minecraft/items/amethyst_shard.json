@@ -1,418 +1,418 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
-                  "cases":  [
-                                {
-                                    "when":  "88f27e97-3cf0-4180-83b7-e4ce88705a77",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "God Tamer",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/fastyzooms_god_tamer/fastyzooms_god_tamer"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "God Tamer",
-                                                                                       "value":  "God Tamer"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "God Tamer",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/fastyzooms_god_tamer/fastyzooms_god_tamer"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "God Tamer",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/god_tamer/god_tamer"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Hexborn Shard",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/coven_fortress/hexborn_shard/hexborn_shard"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Rainbow Geode",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/rainbow_geode/rainbow_geode"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:select",
-                                                                                                     "property":  "monumenta:custom_data",
-                                                                                                     "path":  "Gui.texture",
-                                                                                                     "cases":  [
-                                                                                                                   {
-                                                                                                                       "when":  "Sanctuary",
-                                                                                                                       "model":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/skills/sanctuary"
-                                                                                                                                 }
-                                                                                                                   }
-                                                                                                               ],
-                                                                                                     "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/amethyst_shard"
-                                                                                                                  }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                },
-                                {
-                                    "when":  "39f69695-61a6-4301-8e1c-2f31320b4a1a",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "God Tamer",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/galacticacs_god_tamer/galacticacs_godtamer"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "God Tamer",
-                                                                                       "value":  "God Tamer"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "God Tamer",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/galacticacs_god_tamer/galacticacs_godtamer"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "God Tamer",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/god_tamer/god_tamer"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Hexborn Shard",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/coven_fortress/hexborn_shard/hexborn_shard"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Rainbow Geode",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/rainbow_geode/rainbow_geode"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:select",
-                                                                                                     "property":  "monumenta:custom_data",
-                                                                                                     "path":  "Gui.texture",
-                                                                                                     "cases":  [
-                                                                                                                   {
-                                                                                                                       "when":  "Sanctuary",
-                                                                                                                       "model":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/skills/sanctuary"
-                                                                                                                                 }
-                                                                                                                   }
-                                                                                                               ],
-                                                                                                     "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/amethyst_shard"
-                                                                                                                  }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                },
-                                {
-                                    "when":  "3f0ad9d9-2e82-4e49-9ad3-fd95b762e6b5",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "God Tamer",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/hypeace_god_tamer/hypeace_god_tamer"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "God Tamer",
-                                                                                       "value":  "God Tamer"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "God Tamer",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/hypeace_god_tamer/hypeace_god_tamer"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "God Tamer",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/god_tamer/god_tamer"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Hexborn Shard",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/coven_fortress/hexborn_shard/hexborn_shard"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Rainbow Geode",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/rainbow_geode/rainbow_geode"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:select",
-                                                                                                     "property":  "monumenta:custom_data",
-                                                                                                     "path":  "Gui.texture",
-                                                                                                     "cases":  [
-                                                                                                                   {
-                                                                                                                       "when":  "Sanctuary",
-                                                                                                                       "model":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/skills/sanctuary"
-                                                                                                                                 }
-                                                                                                                   }
-                                                                                                               ],
-                                                                                                     "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/amethyst_shard"
-                                                                                                                  }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                },
-                                {
-                                    "when":  "57b33f5d-9063-4e45-9544-fc7f3ddd48b9",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "God Tamer",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/magicalsharks_god_tamer/magicalsharks_god_tamer"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "God Tamer",
-                                                                                       "value":  "God Tamer"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "God Tamer",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/magicalsharks_god_tamer/magicalsharks_god_tamer"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "God Tamer",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/god_tamer/god_tamer"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Hexborn Shard",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/coven_fortress/hexborn_shard/hexborn_shard"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Rainbow Geode",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/rainbow_geode/rainbow_geode"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:select",
-                                                                                                     "property":  "monumenta:custom_data",
-                                                                                                     "path":  "Gui.texture",
-                                                                                                     "cases":  [
-                                                                                                                   {
-                                                                                                                       "when":  "Sanctuary",
-                                                                                                                       "model":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/skills/sanctuary"
-                                                                                                                                 }
-                                                                                                                   }
-                                                                                                               ],
-                                                                                                     "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/amethyst_shard"
-                                                                                                                  }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "God Tamer",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/god_tamer/god_tamer"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Hexborn Shard",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/coven_fortress/hexborn_shard/hexborn_shard"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Rainbow Geode",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/rainbow_geode/rainbow_geode"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:select",
-                                                    "property":  "monumenta:custom_data",
-                                                    "path":  "Gui.texture",
-                                                    "cases":  [
-                                                                  {
-                                                                      "when":  "Sanctuary",
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/skills/sanctuary"
-                                                                                }
-                                                                  }
-                                                              ],
-                                                    "fallback":  {
-                                                                     "type":  "minecraft:model",
-                                                                     "model":  "minecraft:item/amethyst_shard"
-                                                                 }
-                                                }
-                               },
-                  "matches":  [
-                                  {
-                                      "contains":  "88f27e97-3cf0-4180-83b7-e4ce88705a77",
-                                      "value":  "88f27e97-3cf0-4180-83b7-e4ce88705a77"
-                                  },
-                                  {
-                                      "contains":  "39f69695-61a6-4301-8e1c-2f31320b4a1a",
-                                      "value":  "39f69695-61a6-4301-8e1c-2f31320b4a1a"
-                                  },
-                                  {
-                                      "contains":  "3f0ad9d9-2e82-4e49-9ad3-fd95b762e6b5",
-                                      "value":  "3f0ad9d9-2e82-4e49-9ad3-fd95b762e6b5"
-                                  },
-                                  {
-                                      "contains":  "57b33f5d-9063-4e45-9544-fc7f3ddd48b9",
-                                      "value":  "57b33f5d-9063-4e45-9544-fc7f3ddd48b9"
-                                  }
-                              ]
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "cases": [
+      {
+        "when": "88f27e97-3cf0-4180-83b7-e4ce88705a77",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "God Tamer",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/fastyzooms_god_tamer/fastyzooms_god_tamer"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "God Tamer",
+                "value": "God Tamer"
+              }
+            ],
+            "cases": [
+              {
+                "when": "God Tamer",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/fastyzooms_god_tamer/fastyzooms_god_tamer"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "God Tamer",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skt/god_tamer/god_tamer"
+                  }
+                },
+                {
+                  "when": "Hexborn Shard",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/wolfswood/coven_fortress/hexborn_shard/hexborn_shard"
+                  }
+                },
+                {
+                  "when": "Rainbow Geode",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/rainbow_geode/rainbow_geode"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "monumenta:custom_data",
+                "path": "Gui.texture",
+                "cases": [
+                  {
+                    "when": "Sanctuary",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/shaman/skills/sanctuary"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/amethyst_shard"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "39f69695-61a6-4301-8e1c-2f31320b4a1a",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "God Tamer",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/galacticacs_god_tamer/galacticacs_godtamer"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "God Tamer",
+                "value": "God Tamer"
+              }
+            ],
+            "cases": [
+              {
+                "when": "God Tamer",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/galacticacs_god_tamer/galacticacs_godtamer"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "God Tamer",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skt/god_tamer/god_tamer"
+                  }
+                },
+                {
+                  "when": "Hexborn Shard",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/wolfswood/coven_fortress/hexborn_shard/hexborn_shard"
+                  }
+                },
+                {
+                  "when": "Rainbow Geode",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/rainbow_geode/rainbow_geode"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "monumenta:custom_data",
+                "path": "Gui.texture",
+                "cases": [
+                  {
+                    "when": "Sanctuary",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/shaman/skills/sanctuary"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/amethyst_shard"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "3f0ad9d9-2e82-4e49-9ad3-fd95b762e6b5",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "God Tamer",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/hypeace_god_tamer/hypeace_god_tamer"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "God Tamer",
+                "value": "God Tamer"
+              }
+            ],
+            "cases": [
+              {
+                "when": "God Tamer",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/hypeace_god_tamer/hypeace_god_tamer"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "God Tamer",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skt/god_tamer/god_tamer"
+                  }
+                },
+                {
+                  "when": "Hexborn Shard",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/wolfswood/coven_fortress/hexborn_shard/hexborn_shard"
+                  }
+                },
+                {
+                  "when": "Rainbow Geode",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/rainbow_geode/rainbow_geode"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "monumenta:custom_data",
+                "path": "Gui.texture",
+                "cases": [
+                  {
+                    "when": "Sanctuary",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/shaman/skills/sanctuary"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/amethyst_shard"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "57b33f5d-9063-4e45-9544-fc7f3ddd48b9",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "God Tamer",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/magicalsharks_god_tamer/magicalsharks_god_tamer"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "God Tamer",
+                "value": "God Tamer"
+              }
+            ],
+            "cases": [
+              {
+                "when": "God Tamer",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/magicalsharks_god_tamer/magicalsharks_god_tamer"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "God Tamer",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skt/god_tamer/god_tamer"
+                  }
+                },
+                {
+                  "when": "Hexborn Shard",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/wolfswood/coven_fortress/hexborn_shard/hexborn_shard"
+                  }
+                },
+                {
+                  "when": "Rainbow Geode",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/rainbow_geode/rainbow_geode"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "monumenta:custom_data",
+                "path": "Gui.texture",
+                "cases": [
+                  {
+                    "when": "Sanctuary",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/shaman/skills/sanctuary"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/amethyst_shard"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "God Tamer",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/skt/god_tamer/god_tamer"
+          }
+        },
+        {
+          "when": "Hexborn Shard",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/wolfswood/coven_fortress/hexborn_shard/hexborn_shard"
+          }
+        },
+        {
+          "when": "Rainbow Geode",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/rainbow_geode/rainbow_geode"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "monumenta:custom_data",
+        "path": "Gui.texture",
+        "cases": [
+          {
+            "when": "Sanctuary",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/monumenta/class/icons/shaman/skills/sanctuary"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/amethyst_shard"
+        }
+      }
+    },
+    "matches": [
+      {
+        "contains": "88f27e97-3cf0-4180-83b7-e4ce88705a77",
+        "value": "88f27e97-3cf0-4180-83b7-e4ce88705a77"
+      },
+      {
+        "contains": "39f69695-61a6-4301-8e1c-2f31320b4a1a",
+        "value": "39f69695-61a6-4301-8e1c-2f31320b4a1a"
+      },
+      {
+        "contains": "3f0ad9d9-2e82-4e49-9ad3-fd95b762e6b5",
+        "value": "3f0ad9d9-2e82-4e49-9ad3-fd95b762e6b5"
+      },
+      {
+        "contains": "57b33f5d-9063-4e45-9544-fc7f3ddd48b9",
+        "value": "57b33f5d-9063-4e45-9544-fc7f3ddd48b9"
+      }
+    ]
+  },
+  "oversized_in_gui": true
 }

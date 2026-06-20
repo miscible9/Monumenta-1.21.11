@@ -1,478 +1,478 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
-                  "cases":  [
-                                {
-                                    "when":  "f055173c-1eea-40b0-b517-e2dd42ae5cdd",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Mountain\u0027s Dew",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/emmyyxoxo_mountains_dew/emmyyxoxo_mountains_dew_cooldown"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Mountain\u0027s Dew",
-                                                                                       "value":  "Mountain\u0027s Dew"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Mountain\u0027s Dew",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/emmyyxoxo_mountains_dew/emmyyxoxo_mountains_dew_cooldown"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "monumenta:custom_data",
-                                                                                    "path":  "plain.display.Name",
-                                                                                    "fallback_paths":  [
-                                                                                                           "display.Name"
-                                                                                                       ],
-                                                                                    "matches":  [
-                                                                                                    {
-                                                                                                        "contains":  "Forgeflame Liquor",
-                                                                                                        "value":  "Forgeflame Liquor"
-                                                                                                    }
-                                                                                                ],
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Forgeflame Liquor",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:select",
-                                                                                                     "property":  "minecraft:component",
-                                                                                                     "component":  "minecraft:custom_name",
-                                                                                                     "cases":  [
-                                                                                                                   {
-                                                                                                                       "when":  "Forgeflame Liquor",
-                                                                                                                       "model":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
-                                                                                                                                 }
-                                                                                                                   }
-                                                                                                               ],
-                                                                                                     "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/clay_ball"
-                                                                                                                  }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                },
-                                {
-                                    "when":  "d3ec9f37-c765-48cb-b8b9-c43d0b801b9d",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Forgeflame Liquor",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/memelord1625s_forgeflame_liquor/memelord1625s_forgeflame_liquor_cooldown"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Forgeflame Liquor",
-                                                                                       "value":  "Forgeflame Liquor"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Forgeflame Liquor",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/memelord1625s_forgeflame_liquor/memelord1625s_forgeflame_liquor_cooldown"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "monumenta:custom_data",
-                                                                                    "path":  "plain.display.Name",
-                                                                                    "fallback_paths":  [
-                                                                                                           "display.Name"
-                                                                                                       ],
-                                                                                    "matches":  [
-                                                                                                    {
-                                                                                                        "contains":  "Forgeflame Liquor",
-                                                                                                        "value":  "Forgeflame Liquor"
-                                                                                                    }
-                                                                                                ],
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Forgeflame Liquor",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:select",
-                                                                                                     "property":  "minecraft:component",
-                                                                                                     "component":  "minecraft:custom_name",
-                                                                                                     "cases":  [
-                                                                                                                   {
-                                                                                                                       "when":  "Forgeflame Liquor",
-                                                                                                                       "model":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
-                                                                                                                                 }
-                                                                                                                   }
-                                                                                                               ],
-                                                                                                     "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/clay_ball"
-                                                                                                                  }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                },
-                                {
-                                    "when":  "7dc9f5e5-3c34-45e0-a473-956f2ad1a5f4",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Forgeflame Liquor",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/qwq_yingbing_forgeflame_liquor/qwq_yingbing_forgeflame_liquor_cooldown"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Forgeflame Liquor",
-                                                                                       "value":  "Forgeflame Liquor"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Forgeflame Liquor",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/qwq_yingbing_forgeflame_liquor/qwq_yingbing_forgeflame_liquor_cooldown"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "monumenta:custom_data",
-                                                                                    "path":  "plain.display.Name",
-                                                                                    "fallback_paths":  [
-                                                                                                           "display.Name"
-                                                                                                       ],
-                                                                                    "matches":  [
-                                                                                                    {
-                                                                                                        "contains":  "Forgeflame Liquor",
-                                                                                                        "value":  "Forgeflame Liquor"
-                                                                                                    }
-                                                                                                ],
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Forgeflame Liquor",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:select",
-                                                                                                     "property":  "minecraft:component",
-                                                                                                     "component":  "minecraft:custom_name",
-                                                                                                     "cases":  [
-                                                                                                                   {
-                                                                                                                       "when":  "Forgeflame Liquor",
-                                                                                                                       "model":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
-                                                                                                                                 }
-                                                                                                                   }
-                                                                                                               ],
-                                                                                                     "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/clay_ball"
-                                                                                                                  }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                },
-                                {
-                                    "when":  "13ac1c8f-bdf4-4d8b-ba62-66ade197d031",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Forgeflame Liquor",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/spy21dds_forgeflame_liquor/spy21dds_forgeflame_liquor_cooldown"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Forgeflame Liquor",
-                                                                                       "value":  "Forgeflame Liquor"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Forgeflame Liquor",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/spy21dds_forgeflame_liquor/spy21dds_forgeflame_liquor_cooldown"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "monumenta:custom_data",
-                                                                                    "path":  "plain.display.Name",
-                                                                                    "fallback_paths":  [
-                                                                                                           "display.Name"
-                                                                                                       ],
-                                                                                    "matches":  [
-                                                                                                    {
-                                                                                                        "contains":  "Forgeflame Liquor",
-                                                                                                        "value":  "Forgeflame Liquor"
-                                                                                                    }
-                                                                                                ],
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Forgeflame Liquor",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:select",
-                                                                                                     "property":  "minecraft:component",
-                                                                                                     "component":  "minecraft:custom_name",
-                                                                                                     "cases":  [
-                                                                                                                   {
-                                                                                                                       "when":  "Forgeflame Liquor",
-                                                                                                                       "model":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
-                                                                                                                                 }
-                                                                                                                   }
-                                                                                                               ],
-                                                                                                     "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/clay_ball"
-                                                                                                                  }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                },
-                                {
-                                    "when":  "0d562c37-795c-41d4-90e5-7beb4fe7c8aa",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Forgeflame Liquor",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/suscatha_forgeflame_liquor/suscatha_forgeflame_liquor"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Forgeflame Liquor",
-                                                                                       "value":  "Forgeflame Liquor"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Forgeflame Liquor",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/suscatha_forgeflame_liquor/suscatha_forgeflame_liquor"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "monumenta:custom_data",
-                                                                                    "path":  "plain.display.Name",
-                                                                                    "fallback_paths":  [
-                                                                                                           "display.Name"
-                                                                                                       ],
-                                                                                    "matches":  [
-                                                                                                    {
-                                                                                                        "contains":  "Forgeflame Liquor",
-                                                                                                        "value":  "Forgeflame Liquor"
-                                                                                                    }
-                                                                                                ],
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Forgeflame Liquor",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:select",
-                                                                                                     "property":  "minecraft:component",
-                                                                                                     "component":  "minecraft:custom_name",
-                                                                                                     "cases":  [
-                                                                                                                   {
-                                                                                                                       "when":  "Forgeflame Liquor",
-                                                                                                                       "model":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
-                                                                                                                                 }
-                                                                                                                   }
-                                                                                                               ],
-                                                                                                     "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/clay_ball"
-                                                                                                                  }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "monumenta:custom_data",
-                                   "path":  "plain.display.Name",
-                                   "fallback_paths":  [
-                                                          "display.Name"
-                                                      ],
-                                   "matches":  [
-                                                   {
-                                                       "contains":  "Forgeflame Liquor",
-                                                       "value":  "Forgeflame Liquor"
-                                                   }
-                                               ],
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Forgeflame Liquor",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:select",
-                                                    "property":  "minecraft:component",
-                                                    "component":  "minecraft:custom_name",
-                                                    "cases":  [
-                                                                  {
-                                                                      "when":  "Forgeflame Liquor",
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
-                                                                                }
-                                                                  }
-                                                              ],
-                                                    "fallback":  {
-                                                                     "type":  "minecraft:model",
-                                                                     "model":  "minecraft:item/clay_ball"
-                                                                 }
-                                                }
-                               },
-                  "matches":  [
-                                  {
-                                      "contains":  "f055173c-1eea-40b0-b517-e2dd42ae5cdd",
-                                      "value":  "f055173c-1eea-40b0-b517-e2dd42ae5cdd"
-                                  },
-                                  {
-                                      "contains":  "d3ec9f37-c765-48cb-b8b9-c43d0b801b9d",
-                                      "value":  "d3ec9f37-c765-48cb-b8b9-c43d0b801b9d"
-                                  },
-                                  {
-                                      "contains":  "7dc9f5e5-3c34-45e0-a473-956f2ad1a5f4",
-                                      "value":  "7dc9f5e5-3c34-45e0-a473-956f2ad1a5f4"
-                                  },
-                                  {
-                                      "contains":  "13ac1c8f-bdf4-4d8b-ba62-66ade197d031",
-                                      "value":  "13ac1c8f-bdf4-4d8b-ba62-66ade197d031"
-                                  },
-                                  {
-                                      "contains":  "0d562c37-795c-41d4-90e5-7beb4fe7c8aa",
-                                      "value":  "0d562c37-795c-41d4-90e5-7beb4fe7c8aa"
-                                  }
-                              ]
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "cases": [
+      {
+        "when": "f055173c-1eea-40b0-b517-e2dd42ae5cdd",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Mountain's Dew",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/emmyyxoxo_mountains_dew/emmyyxoxo_mountains_dew_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Mountain's Dew",
+                "value": "Mountain's Dew"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Mountain's Dew",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/emmyyxoxo_mountains_dew/emmyyxoxo_mountains_dew_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Forgeflame Liquor",
+                  "value": "Forgeflame Liquor"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Forgeflame Liquor",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Forgeflame Liquor",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/clay_ball"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "d3ec9f37-c765-48cb-b8b9-c43d0b801b9d",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Forgeflame Liquor",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/memelord1625s_forgeflame_liquor/memelord1625s_forgeflame_liquor_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Forgeflame Liquor",
+                "value": "Forgeflame Liquor"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Forgeflame Liquor",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/memelord1625s_forgeflame_liquor/memelord1625s_forgeflame_liquor_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Forgeflame Liquor",
+                  "value": "Forgeflame Liquor"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Forgeflame Liquor",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Forgeflame Liquor",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/clay_ball"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "7dc9f5e5-3c34-45e0-a473-956f2ad1a5f4",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Forgeflame Liquor",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/qwq_yingbing_forgeflame_liquor/qwq_yingbing_forgeflame_liquor_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Forgeflame Liquor",
+                "value": "Forgeflame Liquor"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Forgeflame Liquor",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/qwq_yingbing_forgeflame_liquor/qwq_yingbing_forgeflame_liquor_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Forgeflame Liquor",
+                  "value": "Forgeflame Liquor"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Forgeflame Liquor",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Forgeflame Liquor",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/clay_ball"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "13ac1c8f-bdf4-4d8b-ba62-66ade197d031",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Forgeflame Liquor",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/spy21dds_forgeflame_liquor/spy21dds_forgeflame_liquor_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Forgeflame Liquor",
+                "value": "Forgeflame Liquor"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Forgeflame Liquor",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/spy21dds_forgeflame_liquor/spy21dds_forgeflame_liquor_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Forgeflame Liquor",
+                  "value": "Forgeflame Liquor"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Forgeflame Liquor",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Forgeflame Liquor",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/clay_ball"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "0d562c37-795c-41d4-90e5-7beb4fe7c8aa",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Forgeflame Liquor",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/suscatha_forgeflame_liquor/suscatha_forgeflame_liquor"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Forgeflame Liquor",
+                "value": "Forgeflame Liquor"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Forgeflame Liquor",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/suscatha_forgeflame_liquor/suscatha_forgeflame_liquor"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Forgeflame Liquor",
+                  "value": "Forgeflame Liquor"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Forgeflame Liquor",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Forgeflame Liquor",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/clay_ball"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "monumenta:custom_data",
+      "path": "plain.display.Name",
+      "fallback_paths": [
+        "display.Name"
+      ],
+      "matches": [
+        {
+          "contains": "Forgeflame Liquor",
+          "value": "Forgeflame Liquor"
+        }
+      ],
+      "cases": [
+        {
+          "when": "Forgeflame Liquor",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+          {
+            "when": "Forgeflame Liquor",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor_cooldown"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/clay_ball"
+        }
+      }
+    },
+    "matches": [
+      {
+        "contains": "f055173c-1eea-40b0-b517-e2dd42ae5cdd",
+        "value": "f055173c-1eea-40b0-b517-e2dd42ae5cdd"
+      },
+      {
+        "contains": "d3ec9f37-c765-48cb-b8b9-c43d0b801b9d",
+        "value": "d3ec9f37-c765-48cb-b8b9-c43d0b801b9d"
+      },
+      {
+        "contains": "7dc9f5e5-3c34-45e0-a473-956f2ad1a5f4",
+        "value": "7dc9f5e5-3c34-45e0-a473-956f2ad1a5f4"
+      },
+      {
+        "contains": "13ac1c8f-bdf4-4d8b-ba62-66ade197d031",
+        "value": "13ac1c8f-bdf4-4d8b-ba62-66ade197d031"
+      },
+      {
+        "contains": "0d562c37-795c-41d4-90e5-7beb4fe7c8aa",
+        "value": "0d562c37-795c-41d4-90e5-7beb4fe7c8aa"
+      }
+    ]
+  },
+  "oversized_in_gui": true
 }

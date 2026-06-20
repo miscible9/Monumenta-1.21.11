@@ -6,7 +6,8 @@
   ],
   "textures": {
     "0": "monumenta_reborn:item/kings_valley/skin/patron/abyssgazer_yens_bouquet_of_gold/abyssgazer_yens_bouquet_of_gold",
-    "particle": "monumenta_reborn:item/kings_valley/skin/patron/abyssgazer_yens_bouquet_of_gold/abyssgazer_yens_bouquet_of_gold"
+    "particle": "monumenta_reborn:item/kings_valley/skin/patron/abyssgazer_yens_bouquet_of_gold/abyssgazer_yens_bouquet_of_gold",
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/abyssgazer_yens_bouquet_of_gold/abyssgazer_yens_bouquet_of_gold"
   },
   "elements": [
     {

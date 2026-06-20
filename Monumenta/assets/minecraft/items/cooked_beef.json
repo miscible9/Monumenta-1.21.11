@@ -1,65 +1,1134 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "plain.display.Name",
-                  "fallback_paths":  [
-                                         "display.Name"
-                                     ],
-                  "matches":  [
-                                  {
-                                      "contains":  "Sliver of Perfection",
-                                      "value":  "Sliver of Perfection"
-                                  }
-                              ],
-                  "cases":  [
-                                {
-                                    "when":  "Sliver of Perfection",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Sliver of Perfection",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:select",
-                                                    "property":  "monumenta:custom_data",
-                                                    "path":  "Gui.texture",
-                                                    "cases":  [
-                                                                  {
-                                                                      "when":  "trigger_detail_hold_food_false",
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_false"
-                                                                                }
-                                                                  },
-                                                                  {
-                                                                      "when":  "trigger_detail_hold_food_true",
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_true"
-                                                                                }
-                                                                  }
-                                                              ],
-                                                    "fallback":  {
-                                                                     "type":  "minecraft:model",
-                                                                     "model":  "minecraft:item/cooked_beef"
-                                                                 }
-                                                }
-                               }
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "edafbcd0-b21f-431e-82ec-a02648cf29db",
+        "value": "edafbcd0-b21f-431e-82ec-a02648cf29db"
+      },
+      {
+        "contains": "74f1dc53-15cd-4fd7-a77f-d0375a557cf5",
+        "value": "74f1dc53-15cd-4fd7-a77f-d0375a557cf5"
+      },
+      {
+        "contains": "94d0d7ba-bf74-488d-839b-773452deac36",
+        "value": "94d0d7ba-bf74-488d-839b-773452deac36"
+      },
+      {
+        "contains": "213e316a-86ca-4f90-a3e6-26b4a8b6f5cb",
+        "value": "213e316a-86ca-4f90-a3e6-26b4a8b6f5cb"
+      },
+      {
+        "contains": "ed250515-cbf7-4234-9eb6-8169f5a939e8",
+        "value": "ed250515-cbf7-4234-9eb6-8169f5a939e8"
+      },
+      {
+        "contains": "925ac555-8156-45aa-be4b-fe1fc3b4d55f",
+        "value": "925ac555-8156-45aa-be4b-fe1fc3b4d55f"
+      },
+      {
+        "contains": "48aaf20b-7fe2-4c6a-9bc5-9f602ff0a2cb",
+        "value": "48aaf20b-7fe2-4c6a-9bc5-9f602ff0a2cb"
+      },
+      {
+        "contains": "25c8b7fa-dd4a-4bbb-8cf9-d534cf66d6f9",
+        "value": "25c8b7fa-dd4a-4bbb-8cf9-d534cf66d6f9"
+      },
+      {
+        "contains": "3dd2e66d-367e-40f7-9c0a-cf15198b92f1",
+        "value": "3dd2e66d-367e-40f7-9c0a-cf15198b92f1"
+      },
+      {
+        "contains": "49751937-5aec-4167-a8e3-99211d74c230",
+        "value": "49751937-5aec-4167-a8e3-99211d74c230"
+      }
+    ],
+    "cases": [
+      {
+        "when": "edafbcd0-b21f-431e-82ec-a02648cf29db",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Sliver of Perfection",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/cqmeras_sliver_of_perfection/cqmeras_sliver_of_perfection"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Sliver of Perfection",
+                "value": "Sliver of Perfection"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Sliver of Perfection",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/cqmeras_sliver_of_perfection/cqmeras_sliver_of_perfection"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Sliver of Perfection",
+                  "value": "Sliver of Perfection"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Sliver of Perfection",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Sliver of Perfection",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "trigger_detail_hold_food_false",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_false"
+                      }
+                    },
+                    {
+                      "when": "trigger_detail_hold_food_true",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_true"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/cooked_beef"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "74f1dc53-15cd-4fd7-a77f-d0375a557cf5",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Sliver of Perfection",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/derailious_sliver_of_perfection/derailious_sliver_of_perfection"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Sliver of Perfection",
+                "value": "Sliver of Perfection"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Sliver of Perfection",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/derailious_sliver_of_perfection/derailious_sliver_of_perfection"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Sliver of Perfection",
+                  "value": "Sliver of Perfection"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Sliver of Perfection",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Sliver of Perfection",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "trigger_detail_hold_food_false",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_false"
+                      }
+                    },
+                    {
+                      "when": "trigger_detail_hold_food_true",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_true"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/cooked_beef"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "94d0d7ba-bf74-488d-839b-773452deac36",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Sliver of Perfection",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/esciura_sliver_of_perfection/esciura_sliver_of_perfection"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Sliver of Perfection",
+                "value": "Sliver of Perfection"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Sliver of Perfection",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/esciura_sliver_of_perfection/esciura_sliver_of_perfection"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Sliver of Perfection",
+                  "value": "Sliver of Perfection"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Sliver of Perfection",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Sliver of Perfection",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "trigger_detail_hold_food_false",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_false"
+                      }
+                    },
+                    {
+                      "when": "trigger_detail_hold_food_true",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_true"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/cooked_beef"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "213e316a-86ca-4f90-a3e6-26b4a8b6f5cb",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Sliver of Perfection",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/grapes_sliver_of_perfection/grapes_sliver_of_perfection"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Sliver of Perfection",
+                "value": "Sliver of Perfection"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Sliver of Perfection",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/grapes_sliver_of_perfection/grapes_sliver_of_perfection"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Sliver of Perfection",
+                  "value": "Sliver of Perfection"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Sliver of Perfection",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Sliver of Perfection",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "trigger_detail_hold_food_false",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_false"
+                      }
+                    },
+                    {
+                      "when": "trigger_detail_hold_food_true",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_true"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/cooked_beef"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "ed250515-cbf7-4234-9eb6-8169f5a939e8",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Sliver of Perfection",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/inafricas_sliver_of_perfection/inafricas_sliver_of_perfection"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Sliver of Perfection",
+                "value": "Sliver of Perfection"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Sliver of Perfection",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/inafricas_sliver_of_perfection/inafricas_sliver_of_perfection"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Sliver of Perfection",
+                  "value": "Sliver of Perfection"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Sliver of Perfection",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Sliver of Perfection",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "trigger_detail_hold_food_false",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_false"
+                      }
+                    },
+                    {
+                      "when": "trigger_detail_hold_food_true",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_true"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/cooked_beef"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "925ac555-8156-45aa-be4b-fe1fc3b4d55f",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Sliver of Perfection",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/k1smets_sliver_of_perfection/k1smets_sliver_of_perfection"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Sliver of Perfection",
+                "value": "Sliver of Perfection"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Sliver of Perfection",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/k1smets_sliver_of_perfection/k1smets_sliver_of_perfection"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Sliver of Perfection",
+                  "value": "Sliver of Perfection"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Sliver of Perfection",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Sliver of Perfection",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "trigger_detail_hold_food_false",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_false"
+                      }
+                    },
+                    {
+                      "when": "trigger_detail_hold_food_true",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_true"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/cooked_beef"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "48aaf20b-7fe2-4c6a-9bc5-9f602ff0a2cb",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Sliver of Perfection",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/lordgeeks_sliver_of_perfection/lordgeeks_sliver_of_perfection"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Sliver of Perfection",
+                "value": "Sliver of Perfection"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Sliver of Perfection",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/lordgeeks_sliver_of_perfection/lordgeeks_sliver_of_perfection"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Sliver of Perfection",
+                  "value": "Sliver of Perfection"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Sliver of Perfection",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Sliver of Perfection",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "trigger_detail_hold_food_false",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_false"
+                      }
+                    },
+                    {
+                      "when": "trigger_detail_hold_food_true",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_true"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/cooked_beef"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "25c8b7fa-dd4a-4bbb-8cf9-d534cf66d6f9",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Sliver of Perfection",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/nicknackgus_sliver_of_perfection/nicknackgus_sliver_of_perfection"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Sliver of Perfection",
+                "value": "Sliver of Perfection"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Sliver of Perfection",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/nicknackgus_sliver_of_perfection/nicknackgus_sliver_of_perfection"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Sliver of Perfection",
+                  "value": "Sliver of Perfection"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Sliver of Perfection",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Sliver of Perfection",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "trigger_detail_hold_food_false",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_false"
+                      }
+                    },
+                    {
+                      "when": "trigger_detail_hold_food_true",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_true"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/cooked_beef"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "3dd2e66d-367e-40f7-9c0a-cf15198b92f1",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Sliver of Perfection",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/nook_sliver_of_perfection/nook_sliver_of_perfection"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Sliver of Perfection",
+                "value": "Sliver of Perfection"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Sliver of Perfection",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/nook_sliver_of_perfection/nook_sliver_of_perfection"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Sliver of Perfection",
+                  "value": "Sliver of Perfection"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Sliver of Perfection",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Sliver of Perfection",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "trigger_detail_hold_food_false",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_false"
+                      }
+                    },
+                    {
+                      "when": "trigger_detail_hold_food_true",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_true"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/cooked_beef"
+                  }
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "49751937-5aec-4167-a8e3-99211d74c230",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Sliver of Perfection",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/theprogurus_sliver_of_perfection/theprogurus_sliver_of_perfection"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Sliver of Perfection",
+                "value": "Sliver of Perfection"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Sliver of Perfection",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/theprogurus_sliver_of_perfection/theprogurus_sliver_of_perfection"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Sliver of Perfection",
+                  "value": "Sliver of Perfection"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Sliver of Perfection",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Sliver of Perfection",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "trigger_detail_hold_food_false",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_false"
+                      }
+                    },
+                    {
+                      "when": "trigger_detail_hold_food_true",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_true"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/cooked_beef"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "monumenta:custom_data",
+      "path": "plain.display.Name",
+      "fallback_paths": [
+        "display.Name"
+      ],
+      "matches": [
+        {
+          "contains": "Sliver of Perfection",
+          "value": "Sliver of Perfection"
+        }
+      ],
+      "cases": [
+        {
+          "when": "Sliver of Perfection",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+          {
+            "when": "Sliver of Perfection",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:select",
+          "property": "monumenta:custom_data",
+          "path": "Gui.texture",
+          "cases": [
+            {
+              "when": "trigger_detail_hold_food_false",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_false"
+              }
+            },
+            {
+              "when": "trigger_detail_hold_food_true",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_true"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/cooked_beef"
+          }
+        }
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

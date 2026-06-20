@@ -1,148 +1,238 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
-                  "cases":  [
-                                {
-                                    "when":  "c30b33cf-8def-42d7-bc11-b32405f2898c",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Shivering Siphon",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/architects_ring/skin/patron/owoflys_shivering_siphon/owoflys_shivering_siphon"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Shivering Siphon",
-                                                                                       "value":  "Shivering Siphon"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Shivering Siphon",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/owoflys_shivering_siphon/owoflys_shivering_siphon"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
-                                                                                    "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Symbiosis",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/symbiosis/symbiosis"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Last Respects",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/hexfall/last_respects/last_respects"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Earthen Combos",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/earthbound/earthen_combos/earthen_combos"
-                                                                                                                }
-                                                                                                  }
-                                                                                              ],
-                                                                                    "fallback":  {
-                                                                                                     "type":  "minecraft:select",
-                                                                                                     "property":  "monumenta:custom_data",
-                                                                                                     "path":  "Gui.texture",
-                                                                                                     "cases":  [
-                                                                                                                   {
-                                                                                                                       "when":  "Dagger Throw",
-                                                                                                                       "model":  {
-                                                                                                                                     "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/skills/dagger_throw"
-                                                                                                                                 }
-                                                                                                                   }
-                                                                                                               ],
-                                                                                                     "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/wooden_sword"
-                                                                                                                  }
-                                                                                                 }
-                                                                                }
-                                                               }
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Symbiosis",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/symbiosis/symbiosis"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Last Respects",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/hexfall/last_respects/last_respects"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Earthen Combos",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/earthbound/earthen_combos/earthen_combos"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:select",
-                                                    "property":  "monumenta:custom_data",
-                                                    "path":  "Gui.texture",
-                                                    "cases":  [
-                                                                  {
-                                                                      "when":  "Dagger Throw",
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/skills/dagger_throw"
-                                                                                }
-                                                                  }
-                                                              ],
-                                                    "fallback":  {
-                                                                     "type":  "minecraft:model",
-                                                                     "model":  "minecraft:item/wooden_sword"
-                                                                 }
-                                                }
-                               },
-                  "matches":  [
-                                  {
-                                      "contains":  "c30b33cf-8def-42d7-bc11-b32405f2898c",
-                                      "value":  "c30b33cf-8def-42d7-bc11-b32405f2898c"
-                                  }
-                              ]
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "cases": [
+      {
+        "when": "c30b33cf-8def-42d7-bc11-b32405f2898c",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Shivering Siphon",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/architects_ring/skin/patron/owoflys_shivering_siphon/owoflys_shivering_siphon"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Shivering Siphon",
+                "value": "Shivering Siphon"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Shivering Siphon",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/architects_ring/skin/patron/owoflys_shivering_siphon/owoflys_shivering_siphon"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Symbiosis",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/bounty/symbiosis/symbiosis"
+                  }
+                },
+                {
+                  "when": "Last Respects",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/hexfall/last_respects/last_respects"
+                  }
+                },
+                {
+                  "when": "Earthen Combos",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/gui/depths/earthbound/earthen_combos/earthen_combos"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "monumenta:custom_data",
+                "path": "Gui.texture",
+                "cases": [
+                  {
+                    "when": "Dagger Throw",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/rogue/skills/dagger_throw"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/wooden_sword"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "b974976c-76c9-4df7-bee8-7718373d0d41",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Jungle's Requiem",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/fishy3927_jungles_requiem/fishy3927_jungles_requiem"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Jungle's Requiem",
+                "value": "Jungle's Requiem"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Jungle's Requiem",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/fishy3927_jungles_requiem/fishy3927_jungles_requiem"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Symbiosis",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/bounty/symbiosis/symbiosis"
+                  }
+                },
+                {
+                  "when": "Last Respects",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/hexfall/last_respects/last_respects"
+                  }
+                },
+                {
+                  "when": "Earthen Combos",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/gui/depths/earthbound/earthen_combos/earthen_combos"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "monumenta:custom_data",
+                "path": "Gui.texture",
+                "cases": [
+                  {
+                    "when": "Dagger Throw",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/class/icons/rogue/skills/dagger_throw"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:model",
+                  "model": "minecraft:item/wooden_sword"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "Symbiosis",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/bounty/symbiosis/symbiosis"
+          }
+        },
+        {
+          "when": "Last Respects",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/hexfall/last_respects/last_respects"
+          }
+        },
+        {
+          "when": "Earthen Combos",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/monumenta/gui/depths/earthbound/earthen_combos/earthen_combos"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "monumenta:custom_data",
+        "path": "Gui.texture",
+        "cases": [
+          {
+            "when": "Dagger Throw",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/monumenta/class/icons/rogue/skills/dagger_throw"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:model",
+          "model": "minecraft:item/wooden_sword"
+        }
+      }
+    },
+    "matches": [
+      {
+        "contains": "c30b33cf-8def-42d7-bc11-b32405f2898c",
+        "value": "c30b33cf-8def-42d7-bc11-b32405f2898c"
+      },
+      {
+        "contains": "b974976c-76c9-4df7-bee8-7718373d0d41",
+        "value": "b974976c-76c9-4df7-bee8-7718373d0d41"
+      }
+    ]
+  },
+  "oversized_in_gui": true
 }

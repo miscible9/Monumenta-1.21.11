@@ -1,79 +1,208 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "plain.display.Name",
-                  "fallback_paths":  [
-                                         "display.Name"
-                                     ],
-                  "matches":  [
-                                  {
-                                      "contains":  "Chaos Codex",
-                                      "value":  "Chaos Codex"
-                                  }
-                              ],
-                  "cases":  [
-                                {
-                                    "when":  "Chaos Codex",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/charm/warlock/epic/chaos_codex/chaos_codex"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "minecraft:component",
-                                   "component":  "minecraft:custom_name",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "Wolfsblood Tome",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/blue/wolfsblood_tome/wolfsblood_tome"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Forsaken Grimoire",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/forsaken_grimoire/forsaken_grimoire"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Normal Room with Ability Reward",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/rooms/normal_room_with_ability_reward/normal_room_with_ability_reward"
-                                                               }
-                                                 },
-                                                 {
-                                                     "when":  "Chaos Codex",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/architects_ring/charm/warlock/epic/chaos_codex/chaos_codex"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:select",
-                                                    "property":  "monumenta:custom_data",
-                                                    "path":  "Gui.texture",
-                                                    "cases":  [
-                                                                  {
-                                                                      "when":  "summary_charms_1",
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/charms/icons/summary_charms_1"
-                                                                                }
-                                                                  }
-                                                              ],
-                                                    "fallback":  {
-                                                                     "type":  "minecraft:model",
-                                                                     "model":  "minecraft:item/book"
-                                                                 }
-                                                }
-                               }
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "2ff7cbc4-f428-4bab-8853-0dff1315f83a",
+        "value": "2ff7cbc4-f428-4bab-8853-0dff1315f83a"
+      }
+    ],
+    "cases": [
+      {
+        "when": "2ff7cbc4-f428-4bab-8853-0dff1315f83a",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Tome of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/clouds_tome_of_the_jungle/clouds_tome_of_the_jungle"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Tome of the Jungle",
+                "value": "Tome of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Tome of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/clouds_tome_of_the_jungle/clouds_tome_of_the_jungle"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "monumenta:custom_data",
+              "path": "plain.display.Name",
+              "fallback_paths": [
+                "display.Name"
+              ],
+              "matches": [
+                {
+                  "contains": "Chaos Codex",
+                  "value": "Chaos Codex"
+                }
+              ],
+              "cases": [
+                {
+                  "when": "Chaos Codex",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/charm/warlock/epic/chaos_codex/chaos_codex"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "minecraft:component",
+                "component": "minecraft:custom_name",
+                "cases": [
+                  {
+                    "when": "Wolfsblood Tome",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/masterwork/blue/wolfsblood_tome/wolfsblood_tome"
+                    }
+                  },
+                  {
+                    "when": "Forsaken Grimoire",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/forsaken_grimoire/forsaken_grimoire"
+                    }
+                  },
+                  {
+                    "when": "Normal Room with Ability Reward",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/gui/depths/rooms/normal_room_with_ability_reward/normal_room_with_ability_reward"
+                    }
+                  },
+                  {
+                    "when": "Chaos Codex",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/architects_ring/charm/warlock/epic/chaos_codex/chaos_codex"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "property": "monumenta:custom_data",
+                  "path": "Gui.texture",
+                  "cases": [
+                    {
+                      "when": "summary_charms_1",
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "monumenta_reborn:item/monumenta/gui/charms/icons/summary_charms_1"
+                      }
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/book"
+                  }
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "monumenta:custom_data",
+      "path": "plain.display.Name",
+      "fallback_paths": [
+        "display.Name"
+      ],
+      "matches": [
+        {
+          "contains": "Chaos Codex",
+          "value": "Chaos Codex"
+        }
+      ],
+      "cases": [
+        {
+          "when": "Chaos Codex",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/charm/warlock/epic/chaos_codex/chaos_codex"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "minecraft:component",
+        "component": "minecraft:custom_name",
+        "cases": [
+          {
+            "when": "Wolfsblood Tome",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/architects_ring/masterwork/blue/wolfsblood_tome/wolfsblood_tome"
+            }
+          },
+          {
+            "when": "Forsaken Grimoire",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/forsaken_grimoire/forsaken_grimoire"
+            }
+          },
+          {
+            "when": "Normal Room with Ability Reward",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/monumenta/gui/depths/rooms/normal_room_with_ability_reward/normal_room_with_ability_reward"
+            }
+          },
+          {
+            "when": "Chaos Codex",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/architects_ring/charm/warlock/epic/chaos_codex/chaos_codex"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:select",
+          "property": "monumenta:custom_data",
+          "path": "Gui.texture",
+          "cases": [
+            {
+              "when": "summary_charms_1",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/monumenta/gui/charms/icons/summary_charms_1"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/book"
+          }
+        }
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

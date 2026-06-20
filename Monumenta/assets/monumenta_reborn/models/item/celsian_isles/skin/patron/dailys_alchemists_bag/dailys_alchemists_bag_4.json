@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/dailys_alchemists_bag/dailys_alchemists_bag_overlay",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/dailys_alchemists_bag/dailys_alchemists_bag_4",
     "layer1": "monumenta_reborn:item/celsian_isles/skin/patron/dailys_alchemists_bag/dailys_alchemists_bag_4"
   },
   "display": {

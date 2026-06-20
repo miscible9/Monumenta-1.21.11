@@ -1,7 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/gnarzys_fruit_of_life/gnarzys_fruit_of_life_particle",
+    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/gnarzys_fruit_of_life/gnarzys_fruit_of_life_cd",
     "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/gnarzys_fruit_of_life/gnarzys_fruit_of_life_cd"
   },
   "display": {

@@ -5,8 +5,7 @@
     64
   ],
   "textures": {
-    "0": "monumenta_reborn:item/celsian_isles/skin/patron/pelis_tesseract_of_the_body/pelis_tesseract_of_the_body_1",
-    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/pelis_tesseract_of_the_body/pelis_tesseract_of_the_body_1"
+    "0": "monumenta_reborn:item/celsian_isles/skin/patron/pelis_tesseract_of_the_body/pelis_tesseract_of_the_body_1"
   },
   "elements": [
     {

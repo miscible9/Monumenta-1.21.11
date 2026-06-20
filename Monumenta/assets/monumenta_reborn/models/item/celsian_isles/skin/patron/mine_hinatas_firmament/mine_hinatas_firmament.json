@@ -6,7 +6,8 @@
   ],
   "textures": {
     "0": "monumenta_reborn:item/celsian_isles/skin/patron/mine_hinatas_firmament/mine_hinatas_firmament",
-    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/mine_hinatas_firmament/mine_hinatas_firmament"
+    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/mine_hinatas_firmament/mine_hinatas_firmament",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/mine_hinatas_firmament/mine_hinatas_firmament"
   },
   "elements": [
     {

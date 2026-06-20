@@ -1,103 +1,103 @@
-﻿{
-    "credit":  "Made with Blockbench",
-    "parent":  "minecraft:item/generated",
-    "textures":  {
-                     "layer0":  "monumenta_reborn:item/architects_ring/skin/patron/klaetius_wota/klaetius_wota_standby"
-                 },
-    "display":  {
-                    "thirdperson_righthand":  {
-                                                  "rotation":  [
-                                                                   -99,
-                                                                   -20,
-                                                                   -49
-                                                               ],
-                                                  "translation":  [
-                                                                      -2.25,
-                                                                      -1.5,
-                                                                      2.5
-                                                                  ],
-                                                  "scale":  [
-                                                                1.7,
-                                                                1.7,
-                                                                0.85
-                                                            ]
-                                              },
-                    "thirdperson_lefthand":  {
-                                                 "rotation":  [
-                                                                  -99,
-                                                                  -20,
-                                                                  41
-                                                              ],
-                                                 "translation":  [
-                                                                     -2.25,
-                                                                     -1.5,
-                                                                     2.5
-                                                                 ],
-                                                 "scale":  [
-                                                               1.7,
-                                                               1.7,
-                                                               0.85
-                                                           ]
-                                             },
-                    "firstperson_righthand":  {
-                                                  "rotation":  [
-                                                                   -74,
-                                                                   -10,
-                                                                   -35
-                                                               ],
-                                                  "translation":  [
-                                                                      -3.25,
-                                                                      1.25,
-                                                                      2.25
-                                                                  ],
-                                                  "scale":  [
-                                                                1.36,
-                                                                1.36,
-                                                                0.68
-                                                            ]
-                                              },
-                    "firstperson_lefthand":  {
-                                                 "rotation":  [
-                                                                  -74,
-                                                                  -10,
-                                                                  55
-                                                              ],
-                                                 "translation":  [
-                                                                     -3.25,
-                                                                     1.25,
-                                                                     2.25
-                                                                 ],
-                                                 "scale":  [
-                                                               1.36,
-                                                               1.36,
-                                                               0.68
-                                                           ]
-                                             },
-                    "ground":  {
-                                   "scale":  [
-                                                 1,
-                                                 1,
-                                                 0.5
-                                             ]
-                               },
-                    "gui":  {
-                                "scale":  [
-                                              2,
-                                              2,
-                                              1
-                                          ]
-                            },
-                    "fixed":  {
-                                  "rotation":  [
-                                                   180,
-                                                   0,
-                                                   180
-                                               ],
-                                  "scale":  [
-                                                1.75,
-                                                1.75,
-                                                1
-                                            ]
-                              }
-                }
+{
+  "credit": "Made with Blockbench",
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/architects_ring/skin/patron/klaetius_wota/klaetius_wota_standby"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -99,
+        -20,
+        -49
+      ],
+      "translation": [
+        -2.25,
+        -1.5,
+        2.5
+      ],
+      "scale": [
+        1.7,
+        1.7,
+        0.85
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        -99,
+        -20,
+        41
+      ],
+      "translation": [
+        -2.25,
+        -1.5,
+        2.5
+      ],
+      "scale": [
+        1.7,
+        1.7,
+        0.85
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -74,
+        -10,
+        -35
+      ],
+      "translation": [
+        -3.25,
+        1.25,
+        2.25
+      ],
+      "scale": [
+        1.36,
+        1.36,
+        0.68
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -74,
+        -10,
+        55
+      ],
+      "translation": [
+        -3.25,
+        1.25,
+        2.25
+      ],
+      "scale": [
+        1.36,
+        1.36,
+        0.68
+      ]
+    },
+    "ground": {
+      "scale": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    "gui": {
+      "scale": [
+        2,
+        2,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        180,
+        0,
+        180
+      ],
+      "scale": [
+        1.75,
+        1.75,
+        1
+      ]
+    }
+  }
 }

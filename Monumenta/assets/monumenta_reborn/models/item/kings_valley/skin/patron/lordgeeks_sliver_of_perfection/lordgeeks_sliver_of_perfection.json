@@ -1,9 +1,6 @@
 {
   "parent": "minecraft:item/generated",
-  "textures": {
-    "particle": "#layer0",
-    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/lordgeeks_sliver_of_perfection/lordgeek101s_sliver_of_perfection"
-  },
+  "textures": {},
   "display": {
     "thirdperson_righthand": {
       "rotation": [

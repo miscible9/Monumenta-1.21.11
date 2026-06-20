@@ -5,7 +5,8 @@
     32
   ],
   "textures": {
-    "0": "monumenta_reborn:item/kings_valley/skin/patron/slyyams_plague_bearers_head/slyyams_plague_bearers_head"
+    "0": "monumenta_reborn:item/kings_valley/skin/patron/slyyams_plague_bearers_head/slyyams_plague_bearers_head",
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/slyyams_plague_bearers_head/slyyams_plague_bearers_head"
   },
   "elements": [
     {

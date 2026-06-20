@@ -7,7 +7,7 @@
   "textures": {
     "0": "monumenta_reborn:item/monumenta/gui/trade/trade_menu/trade_menu_bg",
     "particle": "monumenta_reborn:item/monumenta/gui/trade/trade_menu/trade_menu_bg",
-    "missing": "monumenta_reborn:item/source_models/misc/empty"
+    "missing": "monumenta_reborn:item/misc/empty"
   },
   "elements": [
     {

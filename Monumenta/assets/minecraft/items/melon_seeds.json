@@ -1,20 +1,278 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "minecraft:component",
-                  "component":  "minecraft:custom_name",
-                  "cases":  [
-                                {
-                                    "when":  "Heart of the Jungle",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle_cooldown"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:model",
-                                   "model":  "minecraft:item/melon_seeds"
-                               }
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "0c0b5354-e73d-4228-b85e-d6a6782ac0b3",
+        "value": "0c0b5354-e73d-4228-b85e-d6a6782ac0b3"
+      },
+      {
+        "contains": "39bdc1ff-a718-47bc-b933-90021670a846",
+        "value": "39bdc1ff-a718-47bc-b933-90021670a846"
+      },
+      {
+        "contains": "7a871987-7e7a-4731-9ec9-256ca8f3518c",
+        "value": "7a871987-7e7a-4731-9ec9-256ca8f3518c"
+      },
+      {
+        "contains": "021c8b52-e130-433a-b0f6-f4d801642a6c",
+        "value": "021c8b52-e130-433a-b0f6-f4d801642a6c"
+      }
+    ],
+    "cases": [
+      {
+        "when": "0c0b5354-e73d-4228-b85e-d6a6782ac0b3",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Heart of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/fortes_heart_of_the_jungle/fortes_heart_of_the_jungle_cooldown"
               }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Heart of the Jungle",
+                "value": "Heart of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Heart of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/fortes_heart_of_the_jungle/fortes_heart_of_the_jungle_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Heart of the Jungle",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/melon_seeds"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "39bdc1ff-a718-47bc-b933-90021670a846",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Heart of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/getbentkids_heart_of_the_jungle/getbentkids_heart_of_the_jungle_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Heart of the Jungle",
+                "value": "Heart of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Heart of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/getbentkids_heart_of_the_jungle/getbentkids_heart_of_the_jungle_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Heart of the Jungle",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/melon_seeds"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "7a871987-7e7a-4731-9ec9-256ca8f3518c",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Heart of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/leafs_heart_of_the_jungle/leafs_heart_of_the_jungle_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Heart of the Jungle",
+                "value": "Heart of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Heart of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/leafs_heart_of_the_jungle/leafs_heart_of_the_jungle_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Heart of the Jungle",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/melon_seeds"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "021c8b52-e130-433a-b0f6-f4d801642a6c",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Heart of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/magshadowlights_heart_of_the_jungle/magshadowlights_heart_of_the_jungle_cooldown"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Heart of the Jungle",
+                "value": "Heart of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Heart of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/magshadowlights_heart_of_the_jungle/magshadowlights_heart_of_the_jungle_cooldown"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Heart of the Jungle",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle_cooldown"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/melon_seeds"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "Heart of the Jungle",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle_cooldown"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/melon_seeds"
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

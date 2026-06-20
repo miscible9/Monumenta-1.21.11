@@ -4,7 +4,8 @@
     "1": "monumenta_reborn:item/celsian_isles/skin/patron/gasps_remnant_of_the_rose/gasps_remnant_open",
     "2": "monumenta_reborn:item/celsian_isles/skin/patron/gasps_remnant_of_the_rose/gasps_remnant_base",
     "3": "monumenta_reborn:item/celsian_isles/skin/patron/gasps_remnant_of_the_rose/gasps_remnant_void",
-    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/gasps_remnant_of_the_rose/gasps_remnant_base"
+    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/gasps_remnant_of_the_rose/gasps_remnant_base",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/gasps_remnant_of_the_rose/gasps_remnant_base"
   },
   "elements": [
     {

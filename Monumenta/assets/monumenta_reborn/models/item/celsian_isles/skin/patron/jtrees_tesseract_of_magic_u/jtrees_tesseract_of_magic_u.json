@@ -6,7 +6,8 @@
   ],
   "textures": {
     "1": "monumenta_reborn:item/celsian_isles/skin/patron/jtrees_tesseract_of_magic_u/jtrees_tesseract_of_magic_u",
-    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/jtrees_tesseract_of_magic_u/jtrees_tesseract_of_magic_u"
+    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/jtrees_tesseract_of_magic_u/jtrees_tesseract_of_magic_u",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/jtrees_tesseract_of_magic_u/jtrees_tesseract_of_magic_u"
   },
   "elements": [
     {

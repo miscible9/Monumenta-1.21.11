@@ -1,108 +1,112 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
-                  "cases":  [
-                                {
-                                    "when":  "82160fa4-e4f6-4746-ae1b-19d8d6c4a97e",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  {
-                                                                "when":  "Comrade Kirkomotyga",
-                                                                "model":  {
-                                                                              "type":  "minecraft:model",
-                                                                              "model":  "monumenta_reborn:item/kings_valley/skin/patron/mehazs_helician_spitzhacke/mehaz_helician_spitzhacke"
-                                                                          }
-                                                            },
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Comrade Kirkomotyga",
-                                                                                       "value":  "Comrade Kirkomotyga"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Comrade Kirkomotyga",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/kings_valley/skin/patron/mehazs_helician_spitzhacke/mehaz_helician_spitzhacke"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/stone_pickaxe"
-                                                                                }
-                                                               }
-                                              }
-                                },
-                                {
-                                    "when":  "83ca35b3-9658-4e6d-8a5a-4a4e6b7ee921",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  {
-                                                                "when":  "Stoneborn Sculptor",
-                                                                "model":  {
-                                                                              "type":  "minecraft:model",
-                                                                              "model":  "monumenta_reborn:item/kings_valley/skin/patron/probswinter_stoneborn_sculptor/probswinter_stoneborn_sculptor"
-                                                                          }
-                                                            },
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Stoneborn Sculptor",
-                                                                                       "value":  "Stoneborn Sculptor"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Stoneborn Sculptor",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/kings_valley/skin/patron/probswinter_stoneborn_sculptor/probswinter_stoneborn_sculptor"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/stone_pickaxe"
-                                                                                }
-                                                               }
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:model",
-                                   "model":  "minecraft:item/stone_pickaxe"
-                               },
-                  "matches":  [
-                                  {
-                                      "contains":  "82160fa4-e4f6-4746-ae1b-19d8d6c4a97e",
-                                      "value":  "82160fa4-e4f6-4746-ae1b-19d8d6c4a97e"
-                                  },
-                                  {
-                                      "contains":  "83ca35b3-9658-4e6d-8a5a-4a4e6b7ee921",
-                                      "value":  "83ca35b3-9658-4e6d-8a5a-4a4e6b7ee921"
-                                  }
-                              ]
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "cases": [
+      {
+        "when": "82160fa4-e4f6-4746-ae1b-19d8d6c4a97e",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Comrade Kirkomotyga",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/mehazs_helician_spitzhacke/mehaz_helician_spitzhacke"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Comrade Kirkomotyga",
+                "value": "Comrade Kirkomotyga"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Comrade Kirkomotyga",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/mehazs_helician_spitzhacke/mehaz_helician_spitzhacke"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/stone_pickaxe"
+            }
+          }
+        }
+      },
+      {
+        "when": "83ca35b3-9658-4e6d-8a5a-4a4e6b7ee921",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Stoneborn Sculptor",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/probswinter_stoneborn_sculptor/probswinter_stoneborn_sculptor"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Stoneborn Sculptor",
+                "value": "Stoneborn Sculptor"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Stoneborn Sculptor",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/probswinter_stoneborn_sculptor/probswinter_stoneborn_sculptor"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/stone_pickaxe"
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/stone_pickaxe"
+    },
+    "matches": [
+      {
+        "contains": "82160fa4-e4f6-4746-ae1b-19d8d6c4a97e",
+        "value": "82160fa4-e4f6-4746-ae1b-19d8d6c4a97e"
+      },
+      {
+        "contains": "83ca35b3-9658-4e6d-8a5a-4a4e6b7ee921",
+        "value": "83ca35b3-9658-4e6d-8a5a-4a4e6b7ee921"
+      }
+    ]
+  },
+  "oversized_in_gui": true
 }

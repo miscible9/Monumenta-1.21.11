@@ -2,7 +2,6 @@
   "credit": "Made with Blockbench",
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/peli_alchemists_bag/peli_alchemists_bag_overlay",
     "layer1": "monumenta_reborn:item/celsian_isles/skin/patron/peli_alchemists_bag/peli_alchemists_bag_half"
   },
   "display": {

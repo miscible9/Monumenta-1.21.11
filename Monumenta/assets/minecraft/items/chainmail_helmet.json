@@ -1,139 +1,688 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "minecraft:component",
-                  "component":  "minecraft:custom_name",
-                  "cases":  [
-                                {
-                                    "when":  "Scout\u0027s Halfhelm",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/scouts_halfhelm/scouts_halfhelm_icon"
-                                              }
-                                },
-                                {
-                                    "when":  "Silver Order Shako",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/silver_order_shako/silver_order_shako_icon"
-                                              }
-                                },
-                                {
-                                    "when":  "Tarri\u0027s Windeater",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/skr/tarris_windeater/tarris_windeater_icon"
-                                              }
-                                },
-                                {
-                                    "when":  "Dragonscale Helm",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/dragonscale_helm/dragonscale_helm_icon"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:select",
-                                   "property":  "monumenta:custom_data",
-                                   "path":  "Monumenta.Invisible",
-                                   "cases":  [
-                                                 {
-                                                     "when":  "1",
-                                                     "model":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/helmet_invisible_icon_overlay"
-                                                               }
-                                                 }
-                                             ],
-                                   "fallback":  {
-                                                    "type":  "minecraft:select",
-                                                    "cases":  [
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/chainmail_helmet_quartz_trim"
-                                                                                },
-                                                                      "when":  "minecraft:quartz"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/chainmail_helmet_iron_trim"
-                                                                                },
-                                                                      "when":  "minecraft:iron"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/chainmail_helmet_netherite_trim"
-                                                                                },
-                                                                      "when":  "minecraft:netherite"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/chainmail_helmet_redstone_trim"
-                                                                                },
-                                                                      "when":  "minecraft:redstone"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/chainmail_helmet_copper_trim"
-                                                                                },
-                                                                      "when":  "minecraft:copper"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/chainmail_helmet_gold_trim"
-                                                                                },
-                                                                      "when":  "minecraft:gold"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/chainmail_helmet_emerald_trim"
-                                                                                },
-                                                                      "when":  "minecraft:emerald"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/chainmail_helmet_diamond_trim"
-                                                                                },
-                                                                      "when":  "minecraft:diamond"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/chainmail_helmet_lapis_trim"
-                                                                                },
-                                                                      "when":  "minecraft:lapis"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/chainmail_helmet_amethyst_trim"
-                                                                                },
-                                                                      "when":  "minecraft:amethyst"
-                                                                  },
-                                                                  {
-                                                                      "model":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/chainmail_helmet_resin_trim"
-                                                                                },
-                                                                      "when":  "minecraft:resin"
-                                                                  }
-                                                              ],
-                                                    "fallback":  {
-                                                                     "type":  "minecraft:model",
-                                                                     "model":  "minecraft:item/chainmail_helmet"
-                                                                 },
-                                                    "property":  "minecraft:trim_material"
-                                                }
-                               }
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "64136b77-ec92-4b65-86f6-efcf62ea3f08",
+        "value": "64136b77-ec92-4b65-86f6-efcf62ea3f08"
+      },
+      {
+        "contains": "44d5a746-644b-4ca3-a327-532b1efc50de",
+        "value": "44d5a746-644b-4ca3-a327-532b1efc50de"
+      },
+      {
+        "contains": "a741820c-397f-45d3-90ab-c6b1f79ac9ec",
+        "value": "a741820c-397f-45d3-90ab-c6b1f79ac9ec"
+      }
+    ],
+    "cases": [
+      {
+        "when": "64136b77-ec92-4b65-86f6-efcf62ea3f08",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Crown of Chains",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/michs_crown_of_chains/michs_crown_of_chains_icon"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Crown of Chains",
+                "value": "Crown of Chains"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Crown of Chains",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/michs_crown_of_chains/michs_crown_of_chains_icon"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Scout's Halfhelm",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/bounty/scouts_halfhelm/scouts_halfhelm_icon"
+                  }
+                },
+                {
+                  "when": "Silver Order Shako",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/quest_reward/silver_order_shako/silver_order_shako_icon"
+                  }
+                },
+                {
+                  "when": "Tarri's Windeater",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skr/tarris_windeater/tarris_windeater_icon"
+                  }
+                },
+                {
+                  "when": "Dragonscale Helm",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skt/dragonscale_helm/dragonscale_helm_icon"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "monumenta:custom_data",
+                "path": "Monumenta.Invisible",
+                "cases": [
+                  {
+                    "when": "1",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/helmet_invisible_icon_overlay"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "cases": [
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_quartz_trim"
+                      },
+                      "when": "minecraft:quartz"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_iron_trim"
+                      },
+                      "when": "minecraft:iron"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_netherite_trim"
+                      },
+                      "when": "minecraft:netherite"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_redstone_trim"
+                      },
+                      "when": "minecraft:redstone"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_copper_trim"
+                      },
+                      "when": "minecraft:copper"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_gold_trim"
+                      },
+                      "when": "minecraft:gold"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_emerald_trim"
+                      },
+                      "when": "minecraft:emerald"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_diamond_trim"
+                      },
+                      "when": "minecraft:diamond"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_lapis_trim"
+                      },
+                      "when": "minecraft:lapis"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_amethyst_trim"
+                      },
+                      "when": "minecraft:amethyst"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_resin_trim"
+                      },
+                      "when": "minecraft:resin"
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/chainmail_helmet"
+                  },
+                  "property": "minecraft:trim_material"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "44d5a746-644b-4ca3-a327-532b1efc50de",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Crown of Chains",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/celsian_isles/skin/patron/stickers_crown_of_chains/stickers_crown_of_chains_icon"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Crown of Chains",
+                "value": "Crown of Chains"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Crown of Chains",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/celsian_isles/skin/patron/stickers_crown_of_chains/stickers_crown_of_chains_icon"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Scout's Halfhelm",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/bounty/scouts_halfhelm/scouts_halfhelm_icon"
+                  }
+                },
+                {
+                  "when": "Silver Order Shako",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/quest_reward/silver_order_shako/silver_order_shako_icon"
+                  }
+                },
+                {
+                  "when": "Tarri's Windeater",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skr/tarris_windeater/tarris_windeater_icon"
+                  }
+                },
+                {
+                  "when": "Dragonscale Helm",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skt/dragonscale_helm/dragonscale_helm_icon"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "monumenta:custom_data",
+                "path": "Monumenta.Invisible",
+                "cases": [
+                  {
+                    "when": "1",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/helmet_invisible_icon_overlay"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "cases": [
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_quartz_trim"
+                      },
+                      "when": "minecraft:quartz"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_iron_trim"
+                      },
+                      "when": "minecraft:iron"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_netherite_trim"
+                      },
+                      "when": "minecraft:netherite"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_redstone_trim"
+                      },
+                      "when": "minecraft:redstone"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_copper_trim"
+                      },
+                      "when": "minecraft:copper"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_gold_trim"
+                      },
+                      "when": "minecraft:gold"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_emerald_trim"
+                      },
+                      "when": "minecraft:emerald"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_diamond_trim"
+                      },
+                      "when": "minecraft:diamond"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_lapis_trim"
+                      },
+                      "when": "minecraft:lapis"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_amethyst_trim"
+                      },
+                      "when": "minecraft:amethyst"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_resin_trim"
+                      },
+                      "when": "minecraft:resin"
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/chainmail_helmet"
+                  },
+                  "property": "minecraft:trim_material"
+                }
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "a741820c-397f-45d3-90ab-c6b1f79ac9ec",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Hellborn Crown",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/prets_hellborn_crown/prets_hellborn_icon"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Hellborn Crown",
+                "value": "Hellborn Crown"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Hellborn Crown",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/prets_hellborn_crown/prets_hellborn_icon"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Scout's Halfhelm",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/bounty/scouts_halfhelm/scouts_halfhelm_icon"
+                  }
+                },
+                {
+                  "when": "Silver Order Shako",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/quest_reward/silver_order_shako/silver_order_shako_icon"
+                  }
+                },
+                {
+                  "when": "Tarri's Windeater",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skr/tarris_windeater/tarris_windeater_icon"
+                  }
+                },
+                {
+                  "when": "Dragonscale Helm",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skt/dragonscale_helm/dragonscale_helm_icon"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:select",
+                "property": "monumenta:custom_data",
+                "path": "Monumenta.Invisible",
+                "cases": [
+                  {
+                    "when": "1",
+                    "model": {
+                      "type": "minecraft:model",
+                      "model": "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/helmet_invisible_icon_overlay"
+                    }
+                  }
+                ],
+                "fallback": {
+                  "type": "minecraft:select",
+                  "cases": [
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_quartz_trim"
+                      },
+                      "when": "minecraft:quartz"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_iron_trim"
+                      },
+                      "when": "minecraft:iron"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_netherite_trim"
+                      },
+                      "when": "minecraft:netherite"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_redstone_trim"
+                      },
+                      "when": "minecraft:redstone"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_copper_trim"
+                      },
+                      "when": "minecraft:copper"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_gold_trim"
+                      },
+                      "when": "minecraft:gold"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_emerald_trim"
+                      },
+                      "when": "minecraft:emerald"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_diamond_trim"
+                      },
+                      "when": "minecraft:diamond"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_lapis_trim"
+                      },
+                      "when": "minecraft:lapis"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_amethyst_trim"
+                      },
+                      "when": "minecraft:amethyst"
+                    },
+                    {
+                      "model": {
+                        "type": "minecraft:model",
+                        "model": "minecraft:item/chainmail_helmet_resin_trim"
+                      },
+                      "when": "minecraft:resin"
+                    }
+                  ],
+                  "fallback": {
+                    "type": "minecraft:model",
+                    "model": "minecraft:item/chainmail_helmet"
+                  },
+                  "property": "minecraft:trim_material"
+                }
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "Scout's Halfhelm",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/bounty/scouts_halfhelm/scouts_halfhelm_icon"
+          }
+        },
+        {
+          "when": "Silver Order Shako",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/quest_reward/silver_order_shako/silver_order_shako_icon"
+          }
+        },
+        {
+          "when": "Tarri's Windeater",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/skr/tarris_windeater/tarris_windeater_icon"
+          }
+        },
+        {
+          "when": "Dragonscale Helm",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/skt/dragonscale_helm/dragonscale_helm_icon"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:select",
+        "property": "monumenta:custom_data",
+        "path": "Monumenta.Invisible",
+        "cases": [
+          {
+            "when": "1",
+            "model": {
+              "type": "minecraft:model",
+              "model": "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/helmet_invisible_icon_overlay"
+            }
+          }
+        ],
+        "fallback": {
+          "type": "minecraft:select",
+          "cases": [
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_helmet_quartz_trim"
               },
-    "oversized_in_gui":  true
+              "when": "minecraft:quartz"
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_helmet_iron_trim"
+              },
+              "when": "minecraft:iron"
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_helmet_netherite_trim"
+              },
+              "when": "minecraft:netherite"
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_helmet_redstone_trim"
+              },
+              "when": "minecraft:redstone"
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_helmet_copper_trim"
+              },
+              "when": "minecraft:copper"
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_helmet_gold_trim"
+              },
+              "when": "minecraft:gold"
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_helmet_emerald_trim"
+              },
+              "when": "minecraft:emerald"
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_helmet_diamond_trim"
+              },
+              "when": "minecraft:diamond"
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_helmet_lapis_trim"
+              },
+              "when": "minecraft:lapis"
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_helmet_amethyst_trim"
+              },
+              "when": "minecraft:amethyst"
+            },
+            {
+              "model": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/chainmail_helmet_resin_trim"
+              },
+              "when": "minecraft:resin"
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:model",
+            "model": "minecraft:item/chainmail_helmet"
+          },
+          "property": "minecraft:trim_material"
+        }
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

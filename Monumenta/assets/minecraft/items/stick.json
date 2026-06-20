@@ -1,35 +1,196 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "minecraft:component",
-                  "component":  "minecraft:custom_name",
-                  "cases":  [
-                                {
-                                    "when":  "Woolwoven Staff",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/woolwoven_staff/woolwoven_staff"
-                                              }
-                                },
-                                {
-                                    "when":  "Timerift Stave",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/timerift_stave/timerift_stave"
-                                              }
-                                },
-                                {
-                                    "when":  "Aspect of the Wand",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_wand/aspect_of_the_wand"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:model",
-                                   "model":  "minecraft:item/stick"
-                               }
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "fc5deba1-36ee-4402-a7f5-144a0da0aa24",
+        "value": "fc5deba1-36ee-4402-a7f5-144a0da0aa24"
+      },
+      {
+        "contains": "e890b12a-4c64-4da4-beed-f4ba624b5f3e",
+        "value": "e890b12a-4c64-4da4-beed-f4ba624b5f3e"
+      }
+    ],
+    "cases": [
+      {
+        "when": "fc5deba1-36ee-4402-a7f5-144a0da0aa24",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Glass Rod",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/tks_rod/tks_rod"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Glass Rod",
+                "value": "Glass Rod"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Glass Rod",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/tks_rod/tks_rod"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Woolwoven Staff",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/woolwoven_staff/woolwoven_staff"
+                  }
+                },
+                {
+                  "when": "Timerift Stave",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skt/timerift_stave/timerift_stave"
+                  }
+                },
+                {
+                  "when": "Aspect of the Wand",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_wand/aspect_of_the_wand"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/stick"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "e890b12a-4c64-4da4-beed-f4ba624b5f3e",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Corrupted Siershen's Caster",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/tylers_corrupted_siershens_caster/tylers_corrupted_siershens_caster"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Corrupted Siershen's Caster",
+                "value": "Corrupted Siershen's Caster"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Corrupted Siershen's Caster",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/tylers_corrupted_siershens_caster/tylers_corrupted_siershens_caster"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Woolwoven Staff",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/woolwoven_staff/woolwoven_staff"
+                  }
+                },
+                {
+                  "when": "Timerift Stave",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/architects_ring/masterwork/skt/timerift_stave/timerift_stave"
+                  }
+                },
+                {
+                  "when": "Aspect of the Wand",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_wand/aspect_of_the_wand"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/stick"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "Woolwoven Staff",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/woolwoven_staff/woolwoven_staff"
+          }
+        },
+        {
+          "when": "Timerift Stave",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/architects_ring/masterwork/skt/timerift_stave/timerift_stave"
+          }
+        },
+        {
+          "when": "Aspect of the Wand",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_wand/aspect_of_the_wand"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/stick"
+      }
+    }
+  },
+  "oversized_in_gui": true
 }

@@ -6,8 +6,7 @@
   ],
   "textures": {
     "0": "monumenta_reborn:item/celsian_isles/skin/patron/fishy3927_muranic_urn/fishy3927_muranic_urn_1",
-    "1": "monumenta_reborn:item/celsian_isles/skin/patron/fishy3927_muranic_urn/fishy3927_muranic_urn_2",
-    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/fishy3927_muranic_urn/fishy3927_muranic_urn_1"
+    "1": "monumenta_reborn:item/celsian_isles/skin/patron/fishy3927_muranic_urn/fishy3927_muranic_urn_2"
   },
   "elements": [
     {

@@ -7,7 +7,7 @@
   "textures": {
     "0": "monumenta_reborn:item/monumenta/gui/class_selection/skill_select/skill_select_bg_2",
     "particle": "monumenta_reborn:item/monumenta/gui/class_selection/skill_select/skill_select_bg_2",
-    "missing": "monumenta_reborn:item/source_models/misc/empty"
+    "missing": "monumenta_reborn:item/misc/empty"
   },
   "elements": [
     {

@@ -1,62 +1,64 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
-                  "cases":  [
-                                {
-                                    "when":  "7fa51014-8fbb-4c23-8615-179892652238",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  {
-                                                                "when":  "Gladiolus",
-                                                                "model":  {
-                                                                              "type":  "minecraft:model",
-                                                                              "model":  "monumenta_reborn:item/kings_valley/skin/patron/alychemists_gladiolus/alychemists_gladiolus"
-                                                                          }
-                                                            },
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Gladiolus",
-                                                                                       "value":  "Gladiolus"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Gladiolus",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/kings_valley/skin/patron/alychemists_gladiolus/alychemists_gladiolus"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/azure_bluet"
-                                                                                }
-                                                               }
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:model",
-                                   "model":  "minecraft:item/azure_bluet"
-                               },
-                  "matches":  [
-                                  {
-                                      "contains":  "7fa51014-8fbb-4c23-8615-179892652238",
-                                      "value":  "7fa51014-8fbb-4c23-8615-179892652238"
-                                  }
-                              ]
-              },
-    "oversized_in_gui":  true
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "cases": [
+      {
+        "when": "7fa51014-8fbb-4c23-8615-179892652238",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Gladiolus",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/alychemists_gladiolus/alychemists_gladiolus"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Gladiolus",
+                "value": "Gladiolus"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Gladiolus",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/alychemists_gladiolus/alychemists_gladiolus"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/azure_bluet"
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/azure_bluet"
+    },
+    "matches": [
+      {
+        "contains": "7fa51014-8fbb-4c23-8615-179892652238",
+        "value": "7fa51014-8fbb-4c23-8615-179892652238"
+      }
+    ]
+  },
+  "oversized_in_gui": true
 }

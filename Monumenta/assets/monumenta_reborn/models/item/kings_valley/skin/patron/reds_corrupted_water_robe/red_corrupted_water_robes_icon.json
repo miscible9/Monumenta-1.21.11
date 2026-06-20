@@ -1,6 +1,7 @@
 {
   "parent": "minecraft:item/generated",
   "textures": {
-    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/reds_corrupted_water_robe/red_corrupted_water_robes_icon1"
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/reds_corrupted_water_robe/red_corrupted_water_robes_icon1",
+    "layer1": "monumenta_reborn:item/kings_valley/skin/patron/reds_corrupted_water_robe/red_corrupted_water_robes_icon2"
   }
 }

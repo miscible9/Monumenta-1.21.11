@@ -1,82 +1,82 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "monumenta:custom_data",
-                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
-                  "cases":  [
-                                {
-                                    "when":  "48aaf20b-7fe2-4c6a-9bc5-9f602ff0a2cb",
-                                    "model":  {
-                                                  "type":  "minecraft:select",
-                                                  "property":  "minecraft:component",
-                                                  "component":  "minecraft:custom_name",
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Eternal Bloom",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/kings_valley/skin/patron/lordgeeks_teewies_eternal_tulip/lordgeeks_teewies_eternal_tulip"
-                                                                              }
-                                                                },
-                                                                {
-                                                                    "when":  "Teewie\u0027s Eternal Tulip",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/kings_valley/skin/patron/lordgeeks_teewies_eternal_tulip/lordgeeks_teewies_eternal_tulip2"
-                                                                              }
-                                                                }
-                                                            ],
-                                                  "fallback":  {
-                                                                   "type":  "minecraft:select",
-                                                                   "property":  "monumenta:custom_data",
-                                                                   "path":  "plain.display.Name",
-                                                                   "fallback_paths":  [
-                                                                                          "display.Name"
-                                                                                      ],
-                                                                   "matches":  [
-                                                                                   {
-                                                                                       "contains":  "Eternal Bloom",
-                                                                                       "value":  "Eternal Bloom"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Teewie\u0027s Eternal Tulip",
-                                                                                       "value":  "Teewie\u0027s Eternal Tulip"
-                                                                                   }
-                                                                               ],
-                                                                   "cases":  [
-                                                                                 {
-                                                                                     "when":  "Eternal Bloom",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/kings_valley/skin/patron/lordgeeks_teewies_eternal_tulip/lordgeeks_teewies_eternal_tulip"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Teewie\u0027s Eternal Tulip",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/kings_valley/skin/patron/lordgeeks_teewies_eternal_tulip/lordgeeks_teewies_eternal_tulip2"
-                                                                                               }
-                                                                                 }
-                                                                             ],
-                                                                   "fallback":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/pink_tulip"
-                                                                                }
-                                                               }
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:model",
-                                   "model":  "minecraft:item/pink_tulip"
-                               },
-                  "matches":  [
-                                  {
-                                      "contains":  "48aaf20b-7fe2-4c6a-9bc5-9f602ff0a2cb",
-                                      "value":  "48aaf20b-7fe2-4c6a-9bc5-9f602ff0a2cb"
-                                  }
-                              ]
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "cases": [
+      {
+        "when": "48aaf20b-7fe2-4c6a-9bc5-9f602ff0a2cb",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Eternal Bloom",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/lordgeeks_teewies_eternal_tulip/lordgeeks_teewies_eternal_tulip"
+              }
+            },
+            {
+              "when": "Teewie's Eternal Tulip",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/lordgeeks_teewies_eternal_tulip/lordgeeks_teewies_eternal_tulip2"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Eternal Bloom",
+                "value": "Eternal Bloom"
               },
-    "oversized_in_gui":  true
+              {
+                "contains": "Teewie's Eternal Tulip",
+                "value": "Teewie's Eternal Tulip"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Eternal Bloom",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/lordgeeks_teewies_eternal_tulip/lordgeeks_teewies_eternal_tulip"
+                }
+              },
+              {
+                "when": "Teewie's Eternal Tulip",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/lordgeeks_teewies_eternal_tulip/lordgeeks_teewies_eternal_tulip2"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:model",
+              "model": "minecraft:item/pink_tulip"
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:model",
+      "model": "minecraft:item/pink_tulip"
+    },
+    "matches": [
+      {
+        "contains": "48aaf20b-7fe2-4c6a-9bc5-9f602ff0a2cb",
+        "value": "48aaf20b-7fe2-4c6a-9bc5-9f602ff0a2cb"
+      }
+    ]
+  },
+  "oversized_in_gui": true
 }

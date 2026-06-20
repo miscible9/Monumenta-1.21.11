@@ -1,20 +1,588 @@
-﻿{
-    "model":  {
-                  "type":  "minecraft:select",
-                  "property":  "minecraft:component",
-                  "component":  "minecraft:custom_name",
-                  "cases":  [
-                                {
-                                    "when":  "Heart of the Jungle",
-                                    "model":  {
-                                                  "type":  "minecraft:model",
-                                                  "model":  "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle"
-                                              }
-                                }
-                            ],
-                  "fallback":  {
-                                   "type":  "minecraft:model",
-                                   "model":  "minecraft:item/apple"
-                               }
+{
+  "model": {
+    "type": "minecraft:select",
+    "property": "monumenta:custom_data",
+    "path": "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+    "matches": [
+      {
+        "contains": "df4bd6f8-dce0-46e3-bc8c-6d56da483056",
+        "value": "df4bd6f8-dce0-46e3-bc8c-6d56da483056"
+      },
+      {
+        "contains": "0c0b5354-e73d-4228-b85e-d6a6782ac0b3",
+        "value": "0c0b5354-e73d-4228-b85e-d6a6782ac0b3"
+      },
+      {
+        "contains": "39bdc1ff-a718-47bc-b933-90021670a846",
+        "value": "39bdc1ff-a718-47bc-b933-90021670a846"
+      },
+      {
+        "contains": "6fc87157-31eb-4e3b-a3ce-079a3e633717",
+        "value": "6fc87157-31eb-4e3b-a3ce-079a3e633717"
+      },
+      {
+        "contains": "7a871987-7e7a-4731-9ec9-256ca8f3518c",
+        "value": "7a871987-7e7a-4731-9ec9-256ca8f3518c"
+      },
+      {
+        "contains": "021c8b52-e130-433a-b0f6-f4d801642a6c",
+        "value": "021c8b52-e130-433a-b0f6-f4d801642a6c"
+      },
+      {
+        "contains": "0065977b-9622-4fc0-9ddd-fe2793cfcbd3",
+        "value": "0065977b-9622-4fc0-9ddd-fe2793cfcbd3"
+      },
+      {
+        "contains": "65222623-7560-4fe7-b03e-e2efa9abfdc9",
+        "value": "65222623-7560-4fe7-b03e-e2efa9abfdc9"
+      },
+      {
+        "contains": "76da0d5e-b391-4306-bdb4-3ede93d22285",
+        "value": "76da0d5e-b391-4306-bdb4-3ede93d22285"
+      }
+    ],
+    "cases": [
+      {
+        "when": "df4bd6f8-dce0-46e3-bc8c-6d56da483056",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Heart of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/bonnys_heart_of_the_jungle/bonnys_heart_of_the_jungle"
               }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Heart of the Jungle",
+                "value": "Heart of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Heart of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/bonnys_heart_of_the_jungle/bonnys_heart_of_the_jungle"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Heart of the Jungle",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/apple"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "0c0b5354-e73d-4228-b85e-d6a6782ac0b3",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Heart of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/fortes_heart_of_the_jungle/fortes_heart_of_the_jungle"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Heart of the Jungle",
+                "value": "Heart of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Heart of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/fortes_heart_of_the_jungle/fortes_heart_of_the_jungle"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Heart of the Jungle",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/apple"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "39bdc1ff-a718-47bc-b933-90021670a846",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Heart of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/getbentkids_heart_of_the_jungle/getbentkids_heart_of_the_jungle"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Heart of the Jungle",
+                "value": "Heart of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Heart of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/getbentkids_heart_of_the_jungle/getbentkids_heart_of_the_jungle"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Heart of the Jungle",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/apple"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "6fc87157-31eb-4e3b-a3ce-079a3e633717",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Heart of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/imfrons_heart_of_the_jungle/imfrons_heart_of_the_jungle"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Heart of the Jungle",
+                "value": "Heart of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Heart of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/imfrons_heart_of_the_jungle/imfrons_heart_of_the_jungle"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Heart of the Jungle",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/apple"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "7a871987-7e7a-4731-9ec9-256ca8f3518c",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Heart of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/leafs_heart_of_the_jungle/leafs_heart_of_the_jungle"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Heart of the Jungle",
+                "value": "Heart of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Heart of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/leafs_heart_of_the_jungle/leafs_heart_of_the_jungle"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Heart of the Jungle",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/apple"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "021c8b52-e130-433a-b0f6-f4d801642a6c",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Heart of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/magshadowlights_heart_of_the_jungle/magshadowlights_heart_of_the_jungle"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Heart of the Jungle",
+                "value": "Heart of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Heart of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/magshadowlights_heart_of_the_jungle/magshadowlights_heart_of_the_jungle"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Heart of the Jungle",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/apple"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "0065977b-9622-4fc0-9ddd-fe2793cfcbd3",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Heart of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/moonberserkers_heart_of_the_jungle/moonberserkers_heart_of_the_jungle"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Heart of the Jungle",
+                "value": "Heart of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Heart of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/moonberserkers_heart_of_the_jungle/moonberserkers_heart_of_the_jungle"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Heart of the Jungle",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/apple"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "65222623-7560-4fe7-b03e-e2efa9abfdc9",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Heart of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/reds_heart_of_the_jungle/reds_heart_of_the_jungle"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Heart of the Jungle",
+                "value": "Heart of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Heart of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/reds_heart_of_the_jungle/reds_heart_of_the_jungle"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Heart of the Jungle",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/apple"
+              }
+            }
+          }
+        }
+      },
+      {
+        "when": "76da0d5e-b391-4306-bdb4-3ede93d22285",
+        "model": {
+          "type": "minecraft:select",
+          "property": "minecraft:component",
+          "component": "minecraft:custom_name",
+          "cases": [
+            {
+              "when": "Heart of the Jungle",
+              "model": {
+                "type": "minecraft:model",
+                "model": "monumenta_reborn:item/kings_valley/skin/patron/warwolfs_heart_of_the_jungle/warwolfs_heart_of_the_jungle"
+              }
+            }
+          ],
+          "fallback": {
+            "type": "minecraft:select",
+            "property": "monumenta:custom_data",
+            "path": "plain.display.Name",
+            "fallback_paths": [
+              "display.Name"
+            ],
+            "matches": [
+              {
+                "contains": "Heart of the Jungle",
+                "value": "Heart of the Jungle"
+              }
+            ],
+            "cases": [
+              {
+                "when": "Heart of the Jungle",
+                "model": {
+                  "type": "minecraft:model",
+                  "model": "monumenta_reborn:item/kings_valley/skin/patron/warwolfs_heart_of_the_jungle/warwolfs_heart_of_the_jungle"
+                }
+              }
+            ],
+            "fallback": {
+              "type": "minecraft:select",
+              "property": "minecraft:component",
+              "component": "minecraft:custom_name",
+              "cases": [
+                {
+                  "when": "Heart of the Jungle",
+                  "model": {
+                    "type": "minecraft:model",
+                    "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle"
+                  }
+                }
+              ],
+              "fallback": {
+                "type": "minecraft:model",
+                "model": "minecraft:item/apple"
+              }
+            }
+          }
+        }
+      }
+    ],
+    "fallback": {
+      "type": "minecraft:select",
+      "property": "minecraft:component",
+      "component": "minecraft:custom_name",
+      "cases": [
+        {
+          "when": "Heart of the Jungle",
+          "model": {
+            "type": "minecraft:model",
+            "model": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle"
+          }
+        }
+      ],
+      "fallback": {
+        "type": "minecraft:model",
+        "model": "minecraft:item/apple"
+      }
+    }
+  },
+  "oversized_in_gui": true
 }
