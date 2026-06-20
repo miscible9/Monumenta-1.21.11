@@ -388,35 +388,8 @@ function New-CrossbowMapping {
         return New-ModelMapping -ModelId $BaseModelId
     }
 
-    $standby = if ($states.Contains("standby")) { $states["standby"] } else { $BaseModelId }
-    $pull0 = if ($states.Contains("pulling_0")) { $states["pulling_0"] } else { $standby }
-    $pull1 = if ($states.Contains("pulling_1")) { $states["pulling_1"] } else { $pull0 }
-    $pull2 = if ($states.Contains("pulling_2")) { $states["pulling_2"] } else { $pull1 }
-    $arrow = if ($states.Contains("arrow")) { $states["arrow"] } else { $standby }
-    $firework = if ($states.Contains("firework")) { $states["firework"] } else { $arrow }
-
-    return [ordered]@{
-        type = "minecraft:select"
-        property = "minecraft:charge_type"
-        cases = @(
-            [ordered]@{ when = "arrow"; model = New-ModelMapping -ModelId $arrow },
-            [ordered]@{ when = "rocket"; model = New-ModelMapping -ModelId $firework }
-        )
-        fallback = [ordered]@{
-            type = "minecraft:condition"
-            property = "minecraft:using_item"
-            on_false = New-ModelMapping -ModelId $standby
-            on_true = [ordered]@{
-                type = "minecraft:range_dispatch"
-                property = "minecraft:crossbow/pull"
-                entries = @(
-                    [ordered]@{ threshold = 0.58; model = New-ModelMapping -ModelId $pull1 },
-                    [ordered]@{ threshold = 1; model = New-ModelMapping -ModelId $pull2 }
-                )
-                fallback = New-ModelMapping -ModelId $pull0
-            }
-        }
-    }
+    $arrow = if ($states.Contains("arrow")) { $states["arrow"] } else { $BaseModelId }
+    return New-ModelMapping -ModelId $arrow
 }
 
 function New-RuleMapping {
