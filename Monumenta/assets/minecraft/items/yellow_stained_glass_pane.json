@@ -1,0 +1,77 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "gui_exclamation_mark",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/generic/icons/gui_exclamation_mark/gui_exclamation_mark1"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "monumenta:custom_data",
+                                   "path":  "Gui.texture",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "power_charms_1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/charms/icons/power_charms_1"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "slot_charms_1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/charms/icons/slot_charms_1"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "skill_select_en_lit",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/class_selection/skill_select/skill_select_en_lit"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "create_boss_2",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/boss/create_boss_2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "create_dungeon_2",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/create_dungeon_2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "delve_dungeon_2",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/delve_dungeon_2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "reenter_dungeon_2",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/reenter_dungeon_2"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/yellow_stained_glass_pane"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

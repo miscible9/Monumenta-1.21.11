@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/epic/silverthread_raiment/silverthread_raiment_icon"
+  }
+}

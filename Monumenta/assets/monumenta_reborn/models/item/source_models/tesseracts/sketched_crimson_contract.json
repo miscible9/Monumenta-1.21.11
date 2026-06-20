@@ -1,0 +1,9 @@
+﻿{
+    "parent":  "monumenta_reborn:item/source_models/tesseracts/tesseract_base",
+    "textures":  {
+                     "texture":  "monumenta_reborn:item/optifine/cit/kings_valley/skin/battle_pass/sketched_crimson_contract/sketched_crimson_contract",
+                     "inside":  "monumenta_reborn:item/optifine/cit/kings_valley/skin/battle_pass/sketched_crimson_contract/sketched_crimson_contract_inside",
+                     "effect":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/blank_effects"
+                 }
+}
+

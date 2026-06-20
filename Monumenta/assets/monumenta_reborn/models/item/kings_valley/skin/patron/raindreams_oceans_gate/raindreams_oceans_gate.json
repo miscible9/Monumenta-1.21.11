@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/raindreams_oceans_gate/potion_overlay",
+    "layer1": "monumenta_reborn:item/kings_valley/skin/patron/raindreams_oceans_gate/potion"
+  }
+}

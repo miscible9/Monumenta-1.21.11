@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/forte927s_silverthread_raiment/forte927s_silverthread_raiment_icon"
+  }
+}

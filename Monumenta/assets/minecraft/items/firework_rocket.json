@@ -1,0 +1,21 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Firework Blast",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/depths/steelsage/firework_blast"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/firework_rocket"
+                               }
+              },
+    "oversized_in_gui":  true
+}

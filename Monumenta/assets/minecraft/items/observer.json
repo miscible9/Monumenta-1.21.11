@@ -1,0 +1,65 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Unstable Reactor",
+                                      "value":  "Unstable Reactor"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Unstable Reactor",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/charm/shaman/epic/unstable_reactor/unstable_reactor"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Unstable Reactor",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/charm/shaman/epic/unstable_reactor/unstable_reactor"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:select",
+                                                    "property":  "monumenta:custom_data",
+                                                    "path":  "Gui.texture",
+                                                    "cases":  [
+                                                                  {
+                                                                      "when":  "start_delve_1",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/delve/start_delve_1"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "start_delve_2",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/delve/start_delve_2"
+                                                                                }
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:model",
+                                                                     "model":  "minecraft:block/observer"
+                                                                 }
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/pandamoniums_fruit_of_life/pandamoniums_fruit_of_life_cooldown"
+  }
+}

@@ -1,0 +1,21 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Gui.texture",
+                  "cases":  [
+                                {
+                                    "when":  "Hand of Light",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/skills/hand_of_light"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/pink_dye"
+                               }
+              },
+    "oversized_in_gui":  true
+}

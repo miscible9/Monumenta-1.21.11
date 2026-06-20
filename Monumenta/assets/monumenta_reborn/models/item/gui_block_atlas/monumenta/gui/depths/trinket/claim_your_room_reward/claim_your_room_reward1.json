@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:block/monumenta/gui/depths/trinket/claim_your_room_reward/claim_your_room_reward"
+  }
+}

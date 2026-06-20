@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/venom_of_the_broodmother/venom_of_the_broodmother"
+                 }
+}

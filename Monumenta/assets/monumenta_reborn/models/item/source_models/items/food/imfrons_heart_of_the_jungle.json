@@ -1,0 +1,8 @@
+﻿{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "particle": "#layer0",
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/imfrons_heart_of_the_jungle/imfrons_heart_of_the_jungle"
+  }
+}
+

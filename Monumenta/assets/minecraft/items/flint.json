@@ -1,0 +1,21 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Dark Combos",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/dark_combos/dark_combos"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/flint"
+                               }
+              },
+    "oversized_in_gui":  true
+}

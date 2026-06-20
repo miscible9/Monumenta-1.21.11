@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/prets_hellborn_crown/prets_hellborn_icon"
+  }
+}

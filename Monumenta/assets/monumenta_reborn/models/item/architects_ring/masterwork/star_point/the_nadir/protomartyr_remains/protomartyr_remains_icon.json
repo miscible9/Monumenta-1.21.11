@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/star_point/the_nadir/protomartyr_remains/protomartyr_remains_icon",
+                     "layer1":  "monumenta_reborn:item/architects_ring/masterwork/star_point/the_nadir/protomartyr_remains/protomartyr_remains_icon_overlay"
+                 }
+}

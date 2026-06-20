@@ -1,0 +1,21 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Blackblood Coagulant",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/blackblood_coagulant/blackblood_coagulant"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/black_dye"
+                               }
+              },
+    "oversized_in_gui":  true
+}

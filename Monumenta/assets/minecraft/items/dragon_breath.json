@@ -1,0 +1,162 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Hierophant Specialization Skills",
+                                      "value":  "Hierophant Specialization Skills"
+                                  },
+                                  {
+                                      "contains":  "Arcanist Specialization Skills",
+                                      "value":  "Arcanist Specialization Skills"
+                                  },
+                                  {
+                                      "contains":  "Hierophant",
+                                      "value":  "Hierophant"
+                                  },
+                                  {
+                                      "contains":  "Arcanist",
+                                      "value":  "Arcanist"
+                                  },
+                                  {
+                                      "contains":  "Coven Vial",
+                                      "value":  "Coven Vial"
+                                  },
+                                  {
+                                      "contains":  "Starblood Ichor",
+                                      "value":  "Starblood Ichor"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Arcanist",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/mage/arcanist"
+                                              }
+                                },
+                                {
+                                    "when":  "Arcanist Specialization Skills",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/mage/arcanist"
+                                              }
+                                },
+                                {
+                                    "when":  "Hierophant",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/hierophant"
+                                              }
+                                },
+                                {
+                                    "when":  "Hierophant Specialization Skills",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/hierophant"
+                                              }
+                                },
+                                {
+                                    "when":  "Coven Vial",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/charm/alchemist/epic/coven_vial/coven_vial"
+                                              }
+                                },
+                                {
+                                    "when":  "Starblood Ichor",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/epic/starblood_ichor/starblood_ichor"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Starblood Ichor",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/starblood_ichor/starblood_ichor"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Last Breath",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/windwalker/last_breath/last_breath"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Hierophant",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/hierophant"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Hierophant Specialization Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/hierophant"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Arcanist",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/mage/arcanist"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Arcanist Specialization Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/mage/arcanist"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Coven Vial",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/charm/alchemist/epic/coven_vial/coven_vial"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:select",
+                                                    "property":  "monumenta:custom_data",
+                                                    "path":  "Gui.texture",
+                                                    "cases":  [
+                                                                  {
+                                                                      "when":  "Escape Death",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/skills/escape_death"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Amplifying Hex",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/skills/amplifying_hex"
+                                                                                }
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:model",
+                                                                     "model":  "minecraft:item/dragon_breath"
+                                                                 }
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

@@ -1,0 +1,21 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Gui.texture",
+                  "cases":  [
+                                {
+                                    "when":  "Shield Wall",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/class/icons/warrior/skills/shield_wall"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:block/stone_brick_wall_inventory"
+                               }
+              },
+    "oversized_in_gui":  true
+}

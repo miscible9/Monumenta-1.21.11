@@ -1,0 +1,62 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Apothecary Specialization Skills",
+                                      "value":  "Apothecary Specialization Skills"
+                                  },
+                                  {
+                                      "contains":  "Apothecary",
+                                      "value":  "Apothecary"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Apothecary",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/apothecary"
+                                              }
+                                },
+                                {
+                                    "when":  "Apothecary Specialization Skills",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/apothecary"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Apothecary",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/apothecary"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Apothecary Specialization Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/apothecary"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/blue_orchid"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

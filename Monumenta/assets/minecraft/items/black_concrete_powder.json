@@ -1,0 +1,84 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Deadly Strike",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/shadowdancer/deadly_strike/deadly_strike"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "monumenta:custom_data",
+                                   "path":  "Gui.texture",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "custom_delve_1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/delve/custom_delve_1"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "preset_delve_1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/delve/preset_delve_1"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "endless_depths_1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/depths/endless_depths_1"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "normal_depths_1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/depths/normal_depths_1"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "riggedendless_depths_1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/depths/riggedendless_depths_1"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "create_dungeon_1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/create_dungeon_1"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "delve_dungeon_1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/delve_dungeon_1"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "reenter_dungeon_1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/reenter_dungeon_1"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:block/black_concrete_powder"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

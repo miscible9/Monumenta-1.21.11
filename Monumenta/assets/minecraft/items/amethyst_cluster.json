@@ -1,0 +1,42 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Multiplicity",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/prismatic/multiplicity/multiplicity"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "monumenta:custom_data",
+                                   "path":  "Gui.texture",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "trade_menu_show_all",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/trade/trade_menu/trade_menu_show_all"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Crystalline Combos",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/skills/crystalline_combos"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/amethyst_cluster"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

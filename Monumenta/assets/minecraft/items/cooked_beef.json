@@ -1,0 +1,65 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Sliver of Perfection",
+                                      "value":  "Sliver of Perfection"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Sliver of Perfection",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Sliver of Perfection",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/sliver_of_perfection/sliver_of_perfection"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:select",
+                                                    "property":  "monumenta:custom_data",
+                                                    "path":  "Gui.texture",
+                                                    "cases":  [
+                                                                  {
+                                                                      "when":  "trigger_detail_hold_food_false",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_false"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "trigger_detail_hold_food_true",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_food_true"
+                                                                                }
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:model",
+                                                                     "model":  "minecraft:item/cooked_beef"
+                                                                 }
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

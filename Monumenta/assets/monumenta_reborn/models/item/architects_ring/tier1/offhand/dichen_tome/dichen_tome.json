@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/tier1/offhand/dichen_tome/dichen_tome"
+                 }
+}

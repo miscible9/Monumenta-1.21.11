@@ -1,0 +1,28 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Gui.texture",
+                  "cases":  [
+                                {
+                                    "when":  "Energizing Elixir",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/skills/energizing_elixir"
+                                              }
+                                },
+                                {
+                                    "when":  "Swiftness",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/swiftness"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/rabbit_foot"
+                               }
+              },
+    "oversized_in_gui":  true
+}

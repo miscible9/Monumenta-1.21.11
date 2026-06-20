@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/duskborn_graft/duskborn_graft_icon"
+                 }
+}

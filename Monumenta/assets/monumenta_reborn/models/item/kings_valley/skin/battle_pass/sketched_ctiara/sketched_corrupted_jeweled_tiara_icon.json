@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/skin/battle_pass/sketched_ctiara/sketched_corrupted_jeweled_tiara_icon"
+  }
+}

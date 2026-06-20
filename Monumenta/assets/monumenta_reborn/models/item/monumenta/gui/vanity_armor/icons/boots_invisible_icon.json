@@ -1,0 +1,7 @@
+{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/boots_invisible_icon",
+                     "layer1":  "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/boots_invisible_icon_overlay"
+                 }
+}

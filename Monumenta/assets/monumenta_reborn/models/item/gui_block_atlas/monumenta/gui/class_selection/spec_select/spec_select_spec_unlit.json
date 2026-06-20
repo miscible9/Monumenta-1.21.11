@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:block/monumenta/gui/class_selection/spec_select/spec_select_spec_unlit"
+  }
+}

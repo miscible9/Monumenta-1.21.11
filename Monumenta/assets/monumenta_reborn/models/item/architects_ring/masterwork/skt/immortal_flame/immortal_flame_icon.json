@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/skt/immortal_flame/immortal_flame_icon"
+                 }
+}

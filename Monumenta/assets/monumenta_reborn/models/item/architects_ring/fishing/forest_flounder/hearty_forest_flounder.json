@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/fishing/forest_flounder/hearty_forest_flounder"
+                 }
+}

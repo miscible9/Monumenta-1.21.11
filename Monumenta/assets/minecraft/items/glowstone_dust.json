@@ -1,0 +1,28 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Gui.texture",
+                  "cases":  [
+                                {
+                                    "when":  "Empowering Odor",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/skills/empowering_odor"
+                                              }
+                                },
+                                {
+                                    "when":  "Spellshock",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/mage/skills/spellshock"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/glowstone_dust"
+                               }
+              },
+    "oversized_in_gui":  true
+}

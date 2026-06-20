@@ -1,0 +1,87 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Toxic Steroid",
+                                      "value":  "Toxic Steroid"
+                                  },
+                                  {
+                                      "contains":  "Grand Prize Ticket",
+                                      "value":  "Grand Prize Ticket"
+                                  },
+                                  {
+                                      "contains":  "Serebrian Godbrew",
+                                      "value":  "Serebrian Godbrew"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Toxic Steroid",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/charm/alchemist/epic/toxic_steroid/toxic_steroid"
+                                              }
+                                },
+                                {
+                                    "when":  "Grand Prize Ticket",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/epic/grand_prize_ticket/grand_prize_ticket"
+                                              }
+                                },
+                                {
+                                    "when":  "Serebrian Godbrew",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Grand Prize Ticket",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/grand_prize_ticket/grand_prize_ticket"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Serebrian Godbrew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew_cooldown"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Soothing Combos",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/dawnbringer/soothing_combos/soothing_combos"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Toxic Steroid",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/charm/alchemist/epic/toxic_steroid/toxic_steroid"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/honeycomb"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

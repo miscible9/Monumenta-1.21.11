@@ -1,0 +1,112 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Volley",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/depths/steelsage/volley"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "monumenta:custom_data",
+                                   "path":  "Gui.texture",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "skill_select_back",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/skill_select/skill_select_back"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "spec_select_back",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/spec_select/spec_select_back"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "trigger_detail_back",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_back"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "trigger_detail_scroll_back",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_scroll_back"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "trigger_detail_scroll_forward",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_scroll_forward"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "trigger_main_back",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_main/trigger_main_back"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "left_delve_1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/dungeon/delve/left_delve_1"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "right_delve_1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/dungeon/delve/right_delve_1"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "trade_confirm_back",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/trade/trade_confirm/trade_confirm_back"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "trade_menu_next_page",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/trade/trade_menu/trade_menu_next_page"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "trade_menu_prev_page",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/trade/trade_menu/trade_menu_prev_page"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Volley",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/volley"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/arrow"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

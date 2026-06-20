@@ -1,0 +1,90 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Advanced Extinguisher Bomb",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/potions/advanced_extinguisher_bomb/advanced_extinguisher_bomb"
+                                              }
+                                },
+                                {
+                                    "when":  "Ascension Platform",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/potions/ascension_platform/ascension_platform"
+                                              }
+                                },
+                                {
+                                    "when":  "Barrier Potion",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/potions/barrier_potion/barrier_potion"
+                                              }
+                                },
+                                {
+                                    "when":  "Elixir of Exorcism",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/potions/elixir_of_exorcism/elixir_of_exorcism"
+                                              }
+                                },
+                                {
+                                    "when":  "Extinguisher Bomb",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/potions/extinguisher_bomb/extinguisher_bomb"
+                                              }
+                                },
+                                {
+                                    "when":  "Sanctify Potion",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/potions/sanctify_potion/sanctify_potion"
+                                              }
+                                },
+                                {
+                                    "when":  "Strong Barrier Potion",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/potions/strong_barrier_potion/strong_barrier_potion"
+                                              }
+                                },
+                                {
+                                    "when":  "Strong Sanctify Potion",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/potions/strong_sanctify_potion/strong_sanctify_potion"
+                                              }
+                                },
+                                {
+                                    "when":  "Weak Barrier Potion",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/potions/weak_barrier_potion/weak_barrier_potion"
+                                              }
+                                },
+                                {
+                                    "when":  "Weak Sanctify Potion",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/potions/weak_sanctify_potion/weak_sanctify_potion"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/lingering_potion",
+                                   "tints":  [
+                                                 {
+                                                     "type":  "minecraft:potion",
+                                                     "default":  -13083194
+                                                 }
+                                             ]
+                               }
+              },
+    "oversized_in_gui":  true
+}

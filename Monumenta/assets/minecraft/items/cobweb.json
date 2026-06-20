@@ -1,0 +1,28 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Broodmother\u0027s Webbing",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/celestial_gifts/broodmothers_webbing/broodmothers_webbing"
+                                              }
+                                },
+                                {
+                                    "when":  "Dodging",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/windwalker/dodging/dodging"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/cobweb"
+                               }
+              },
+    "oversized_in_gui":  true
+}

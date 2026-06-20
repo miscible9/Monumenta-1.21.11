@@ -1,0 +1,32 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Prosperity",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/prismatic/prosperity/prosperity"
+                                              }
+                                },
+                                {
+                                    "when":  "Utility Room",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/rooms/utility_room/utility_room"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:special",
+                                   "base":  "minecraft:item/ender_chest",
+                                   "model":  {
+                                                 "type":  "minecraft:chest",
+                                                 "texture":  "minecraft:ender"
+                                             }
+                               }
+              },
+    "oversized_in_gui":  true
+}

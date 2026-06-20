@@ -1,0 +1,8 @@
+{
+  "parent": "monumenta_reborn:item/source_models/potions/alch_bag_skins/white_ouhuang/white_ouhuangs_alchemists_bag_base",
+  "textures": {
+    "1": "monumenta_reborn:item/celsian_isles/skin/patron/white_ouhuangs_alchemists_bag/white_ouhuangs_alchemists_bag",
+    "2": "monumenta_reborn:item/celsian_isles/skin/patron/white_ouhuangs_alchemists_bag/sparks_left_half",
+    "3": "monumenta_reborn:item/celsian_isles/skin/patron/white_ouhuangs_alchemists_bag/sparks_right_half"
+  }
+}

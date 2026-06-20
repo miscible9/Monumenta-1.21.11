@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/skin/battle_pass/sketched_dexplorer/sketched_desert_explorer_icon_layer_2",
+    "layer1": "monumenta_reborn:item/kings_valley/skin/battle_pass/sketched_dexplorer/sketched_desert_explorer_icon_overlay"
+  }
+}

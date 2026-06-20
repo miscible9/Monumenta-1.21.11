@@ -1,0 +1,9 @@
+{
+  "credit": "I WIN CRONDIS I MADE ANNILYS THE TEAL TESSERACT",
+  "parent": "monumenta_reborn:item/source_models/tesseracts/tesseract_base",
+  "textures": {
+    "texture": "monumenta_reborn:item/celsian_isles/skin/battle_pass/sketched_annilys/sketched_annilys",
+    "inside": "monumenta_reborn:item/celsian_isles/skin/battle_pass/sketched_annilys/sketched_annilys_inside",
+    "effect": "monumenta_reborn:item/celsian_isles/unique/tesseracts/blank_effects"
+  }
+}

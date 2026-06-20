@@ -1,0 +1,21 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Gui.texture",
+                  "cases":  [
+                                {
+                                    "when":  "Brutal Alchemy",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/skills/brutal_alchemy"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/redstone"
+                               }
+              },
+    "oversized_in_gui":  true
+}

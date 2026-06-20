@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "monumenta_reborn:item/source_models/shields/bulwark_shield_blocking",
+    "textures":  {
+                     "all":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/locum_vernantia/iridium_bulwark/iridium_bulwark"
+                 }
+}

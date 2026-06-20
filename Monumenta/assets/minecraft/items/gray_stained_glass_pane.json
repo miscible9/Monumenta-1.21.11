@@ -1,0 +1,105 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "gui_blank",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/generic/icons/gui_blank/gui_blank2"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "monumenta:custom_data",
+                                   "path":  "Gui.texture",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "trigger_detail_empty",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/class_selection/trigger_detail/trigger_detail_empty"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "create_boss_2",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/boss/create_boss_2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "create_dungeon_2",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/create_dungeon_2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "delve_dungeon_2",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/delve_dungeon_2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "reenter_dungeon_2",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/reenter_dungeon_2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "normal_skt_2",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/skt/normal_skt_2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "reenter_skt_2",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/skt/reenter_skt_2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "savage_skt_2",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/skt/savage_skt_2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "story_skt_2",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/skt/story_skt_2"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:select",
+                                                    "property":  "monumenta:custom_data",
+                                                    "path":  "Gui.Filler",
+                                                    "cases":  [
+                                                                  {
+                                                                      "when":  "1",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/generic/icons/gui_blank/gui_blank1"
+                                                                                }
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:model",
+                                                                     "model":  "minecraft:item/gray_stained_glass_pane"
+                                                                 }
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

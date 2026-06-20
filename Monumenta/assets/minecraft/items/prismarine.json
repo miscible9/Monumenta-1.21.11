@@ -1,0 +1,44 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Firmament",
+                                      "value":  "Firmament"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Firmament",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Firmament",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/delves/firmament/undyed/firmament_undyed_prismarine"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:block/prismarine"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

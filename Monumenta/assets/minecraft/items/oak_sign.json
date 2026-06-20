@@ -1,0 +1,35 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Gui.texture",
+                  "cases":  [
+                                {
+                                    "when":  "trigger_main_help",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_main/trigger_main_help"
+                                              }
+                                },
+                                {
+                                    "when":  "trade_confirm_help",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/trade/trade_confirm/trade_confirm_help"
+                                              }
+                                },
+                                {
+                                    "when":  "trade_menu_help",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/trade/trade_menu/trade_menu_help"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/oak_sign"
+                               }
+              },
+    "oversized_in_gui":  true
+}

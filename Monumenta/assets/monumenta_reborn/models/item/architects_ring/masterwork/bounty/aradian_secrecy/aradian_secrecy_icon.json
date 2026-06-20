@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/bounty/aradian_secrecy/aradian_secrecy_icon",
+                     "layer1":  "monumenta_reborn:item/architects_ring/masterwork/bounty/aradian_secrecy/aradian_secrecy_icon_overlay"
+                 }
+}

@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/sanguine_halls/sanguine_hood/sanguine_hood_icon",
+                     "layer1":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/sanguine_halls/sanguine_hood/sanguine_hood_icon_overlay"
+                 }
+}

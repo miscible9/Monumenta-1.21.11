@@ -1,0 +1,10 @@
+﻿{
+    "credit":  "kinda sus the frost moon were simping over alutana when shes only 10",
+    "parent":  "monumenta_reborn:item/source_models/tesseracts/tesseract_base",
+    "textures":  {
+                     "texture":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/light_gray/light_gray_tesseract",
+                     "inside":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/light_gray/light_gray_tesseract_inside",
+                     "effect":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/blank_effects",
+                     "particle":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/light_gray/light_gray_tesseract"
+                 }
+}

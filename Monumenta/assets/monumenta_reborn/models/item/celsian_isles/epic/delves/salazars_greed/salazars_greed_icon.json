@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/epic/delves/salazars_greed/salazars_greed_icon"
+  }
+}

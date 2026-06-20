@@ -1,0 +1,51 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Annilys",
+                                      "value":  "Annilys"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Annilys",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/annilys/annilys"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Pernicious",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/dungeon/delve/modifiers/pernicious"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Annilys",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/annilys/annilys"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/music_disc_11"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

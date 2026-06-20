@@ -1,0 +1,35 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Aeroblast",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/depths/windwalker/aeroblast/aeroblast"
+                                              }
+                                },
+                                {
+                                    "when":  "Slipstream",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/depths/windwalker/slipstream/slipstream"
+                                              }
+                                },
+                                {
+                                    "when":  "Spectral",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/dungeon/delve/modifiers/spectral"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/phantom_membrane"
+                               }
+              },
+    "oversized_in_gui":  true
+}

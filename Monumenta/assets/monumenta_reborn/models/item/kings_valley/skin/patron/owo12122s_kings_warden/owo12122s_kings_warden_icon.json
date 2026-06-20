@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/owo12122s_kings_warden/owo12122s_kings_warden_icon"
+  }
+}

@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "monumenta_reborn:item/source_models/items/carriers/carriers_base",
+    "textures":  {
+                     "0":  "optifine/cit/monumenta/items/misc/carrier_of_explosions/carrier_of_explosions_gray"
+                 }
+}

@@ -1,0 +1,116 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Cleric (No Specialization)",
+                                      "value":  "Cleric (No Specialization)"
+                                  },
+                                  {
+                                      "contains":  "Cleric (Hierophant)",
+                                      "value":  "Cleric (Hierophant)"
+                                  },
+                                  {
+                                      "contains":  "Cleric Class Skills",
+                                      "value":  "Cleric Class Skills"
+                                  },
+                                  {
+                                      "contains":  "Cleric (Paladin)",
+                                      "value":  "Cleric (Paladin)"
+                                  },
+                                  {
+                                      "contains":  "Cleric",
+                                      "value":  "Cleric"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Cleric",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/cleric"
+                                              }
+                                },
+                                {
+                                    "when":  "Cleric (Hierophant)",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/hierophant2"
+                                              }
+                                },
+                                {
+                                    "when":  "Cleric (No Specialization)",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/cleric2"
+                                              }
+                                },
+                                {
+                                    "when":  "Cleric (Paladin)",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/paladin2"
+                                              }
+                                },
+                                {
+                                    "when":  "Cleric Class Skills",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/cleric"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Cleric",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/cleric"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Cleric Class Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/cleric"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Cleric (No Specialization)",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/cleric2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Cleric (Hierophant)",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/hierophant2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Cleric (Paladin)",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/paladin2"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/poppy"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

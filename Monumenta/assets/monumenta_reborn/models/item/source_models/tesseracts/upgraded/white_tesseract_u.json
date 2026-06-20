@@ -1,0 +1,10 @@
+﻿{
+    "credit":  "im so creatively bankrupt",
+    "parent":  "monumenta_reborn:item/source_models/tesseracts/tesseract_base",
+    "textures":  {
+                     "texture":  "monumenta_reborn:item/optifine/cit/celsian_isles/artifact/upgraded_tesseracts/white/white_tesseract_u",
+                     "inside":  "monumenta_reborn:item/optifine/cit/celsian_isles/artifact/upgraded_tesseracts/white/white_tesseract_inside_u",
+                     "effect":  "monumenta_reborn:item/optifine/cit/celsian_isles/artifact/upgraded_tesseracts/white/white_tesseract_effects_u",
+                     "particle":  "monumenta_reborn:item/optifine/cit/celsian_isles/artifact/upgraded_tesseracts/white/white_tesseract_u"
+                 }
+}

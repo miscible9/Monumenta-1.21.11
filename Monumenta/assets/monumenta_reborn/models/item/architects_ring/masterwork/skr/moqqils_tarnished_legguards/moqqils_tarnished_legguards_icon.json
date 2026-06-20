@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/skr/moqqils_tarnished_legguards/moqqils_tarnished_legguards_icon"
+                 }
+}

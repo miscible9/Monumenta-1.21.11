@@ -1,0 +1,62 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Soothsayer Specialization Skills",
+                                      "value":  "Soothsayer Specialization Skills"
+                                  },
+                                  {
+                                      "contains":  "Soothsayer",
+                                      "value":  "Soothsayer"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Soothsayer",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/soothsayer"
+                                              }
+                                },
+                                {
+                                    "when":  "Soothsayer Specialization Skills",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/soothsayer"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Soothsayer",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/soothsayer"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Soothsayer Specialization Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/soothsayer"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/oak_sapling"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

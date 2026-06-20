@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/uncommon/dungeon/orange/albino_spider_egg/albino_spider_egg"
+  }
+}

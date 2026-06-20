@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/skin/patron/darknees_journeys_end/darknees_journeys_end_icon"
+                 }
+}

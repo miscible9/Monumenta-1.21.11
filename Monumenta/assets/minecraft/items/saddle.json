@@ -1,0 +1,44 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Paladin\u0027s Saddle",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/celsian_isles/uncommon/dungeon/purple/paladins_saddle/paladins_saddle"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "monumenta:custom_data",
+                                   "path":  "plain.display.Name",
+                                   "fallback_paths":  [
+                                                          "display.Name"
+                                                      ],
+                                   "matches":  [
+                                                   {
+                                                       "contains":  "Paladin\u0027s Saddle",
+                                                       "value":  "Paladin\u0027s Saddle"
+                                                   }
+                                               ],
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Paladin\u0027s Saddle",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/celsian_isles/uncommon/dungeon/purple/paladins_saddle/paladins_saddle"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/saddle"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

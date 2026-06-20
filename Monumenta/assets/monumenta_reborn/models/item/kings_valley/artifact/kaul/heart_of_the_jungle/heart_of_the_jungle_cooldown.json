@@ -1,0 +1,6 @@
+{
+    "parent": "minecraft:item/handheld",
+    "textures": {
+        "layer0": "monumenta_reborn:item/kings_valley/artifact/kaul/heart_of_the_jungle/heart_of_the_jungle_cooldown"
+    }
+}

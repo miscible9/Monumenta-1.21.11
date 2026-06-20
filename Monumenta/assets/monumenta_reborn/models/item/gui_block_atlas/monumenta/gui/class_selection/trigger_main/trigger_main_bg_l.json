@@ -1,0 +1,97 @@
+{
+  "credit": "Made with Blockbench",
+  "texture_size": [
+    256,
+    256
+  ],
+  "textures": {
+    "0": "monumenta_reborn:block/monumenta/gui/class_selection/trigger_main/trigger_main_bg",
+    "particle": "monumenta_reborn:block/monumenta/gui/class_selection/trigger_main/trigger_main_bg",
+    "missing": "monumenta_reborn:block/source_models/gui/empty"
+  },
+  "elements": [
+    {
+      "from": [
+        -16,
+        -16,
+        0
+      ],
+      "to": [
+        32,
+        32,
+        0
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2,
+            2
+          ],
+          "texture": "#missing"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "texture": "#missing"
+        },
+        "south": {
+          "uv": [
+            0,
+            2,
+            12,
+            14
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            0,
+            2
+          ],
+          "texture": "#missing"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "texture": "#missing"
+        },
+        "down": {
+          "uv": [
+            0,
+            0,
+            2,
+            0
+          ],
+          "texture": "#missing"
+        }
+      }
+    }
+  ],
+  "gui_light": "front",
+  "display": {
+    "gui": {
+      "translation": [
+        40,
+        77,
+        0
+      ],
+      "scale": [
+        4,
+        4,
+        1
+      ]
+    }
+  }
+}

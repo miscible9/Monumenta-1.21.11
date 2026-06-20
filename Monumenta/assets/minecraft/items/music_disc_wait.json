@@ -1,0 +1,44 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Faimynyw\u0027s Call",
+                                      "value":  "Faimynyw\u0027s Call"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Faimynyw\u0027s Call",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/annilys/faimynyws_call"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Faimynyw\u0027s Call",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/annilys/faimynyws_call"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/music_disc_wait"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

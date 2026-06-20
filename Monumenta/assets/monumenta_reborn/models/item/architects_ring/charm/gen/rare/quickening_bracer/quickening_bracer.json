@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/charm/gen/rare/quickening_bracer/quickening_bracer"
+                 }
+}

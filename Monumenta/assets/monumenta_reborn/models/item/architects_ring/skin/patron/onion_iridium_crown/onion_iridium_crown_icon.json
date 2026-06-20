@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/skin/patron/onion_iridium_crown/onion_iridium_crown_icon"
+                 }
+}

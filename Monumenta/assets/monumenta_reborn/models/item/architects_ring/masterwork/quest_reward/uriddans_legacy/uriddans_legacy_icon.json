@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/uriddans_legacy/uriddans_legacy_icon"
+                 }
+}

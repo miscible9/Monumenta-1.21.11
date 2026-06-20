@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/tier1/armor/dichen_set/icons/dichen_greaves_icon",
+                     "layer1":  "monumenta_reborn:item/architects_ring/tier1/armor/dichen_set/icons/dichen_greaves_icon_overlay"
+                 }
+}

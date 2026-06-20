@@ -1,0 +1,62 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Tenebrist Specialization Skills",
+                                      "value":  "Tenebrist Specialization Skills"
+                                  },
+                                  {
+                                      "contains":  "Tenebrist",
+                                      "value":  "Tenebrist"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Tenebrist",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/class/icons/warlock/tenebrist"
+                                              }
+                                },
+                                {
+                                    "when":  "Tenebrist Specialization Skills",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/class/icons/warlock/tenebrist"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Tenebrist",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/class/icons/warlock/tenebrist"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Tenebrist Specialization Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/class/icons/warlock/tenebrist"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:block/crimson_nylium"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

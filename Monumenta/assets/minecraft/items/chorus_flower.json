@@ -1,0 +1,44 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Nihilo Core",
+                                      "value":  "Nihilo Core"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Nihilo Core",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/charm/gen/epic/nihilo_core/nihilo_core"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Nihilo Core",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/charm/gen/epic/nihilo_core/nihilo_core"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:block/chorus_flower"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

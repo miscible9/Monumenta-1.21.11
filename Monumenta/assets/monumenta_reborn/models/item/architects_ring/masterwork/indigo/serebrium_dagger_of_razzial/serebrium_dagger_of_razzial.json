@@ -1,0 +1,109 @@
+﻿{
+    "format_version":  "1.21.6",
+    "credit":  "Made with Blockbench",
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/indigo/serebrium_dagger_of_razzial/serebrium_dagger_of_razzial"
+                 },
+    "display":  {
+                    "thirdperson_righthand":  {
+                                                  "rotation":  [
+                                                                   0,
+                                                                   -90,
+                                                                   97
+                                                               ],
+                                                  "translation":  [
+                                                                      0,
+                                                                      2.5,
+                                                                      -4.75
+                                                                  ],
+                                                  "scale":  [
+                                                                1.5,
+                                                                1.5,
+                                                                0.85
+                                                            ]
+                                              },
+                    "thirdperson_lefthand":  {
+                                                 "rotation":  [
+                                                                  0,
+                                                                  90,
+                                                                  -97
+                                                              ],
+                                                 "translation":  [
+                                                                     0,
+                                                                     2.5,
+                                                                     -4.75
+                                                                 ],
+                                                 "scale":  [
+                                                               1.5,
+                                                               1.5,
+                                                               0.85
+                                                           ]
+                                             },
+                    "firstperson_righthand":  {
+                                                  "rotation":  [
+                                                                   -180,
+                                                                   -90,
+                                                                   -100
+                                                               ],
+                                                  "translation":  [
+                                                                      1.25,
+                                                                      4.5,
+                                                                      2
+                                                                  ],
+                                                  "scale":  [
+                                                                1,
+                                                                1,
+                                                                0.68
+                                                            ]
+                                              },
+                    "firstperson_lefthand":  {
+                                                 "rotation":  [
+                                                                  -180,
+                                                                  90,
+                                                                  100
+                                                              ],
+                                                 "translation":  [
+                                                                     1.25,
+                                                                     4.5,
+                                                                     2
+                                                                 ],
+                                                 "scale":  [
+                                                               1,
+                                                               1,
+                                                               0.68
+                                                           ]
+                                             },
+                    "ground":  {
+                                   "scale":  [
+                                                 1,
+                                                 1,
+                                                 0.5
+                                             ]
+                               },
+                    "gui":  {
+                                "translation":  [
+                                                    3,
+                                                    3,
+                                                    0
+                                                ],
+                                "scale":  [
+                                              2,
+                                              2,
+                                              1
+                                          ]
+                            },
+                    "fixed":  {
+                                  "rotation":  [
+                                                   -180,
+                                                   0,
+                                                   -180
+                                               ],
+                                  "scale":  [
+                                                1.75,
+                                                1.75,
+                                                1
+                                            ]
+                              }
+                }
+}

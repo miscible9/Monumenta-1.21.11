@@ -1,0 +1,62 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Harbinger Specialization Skills",
+                                      "value":  "Harbinger Specialization Skills"
+                                  },
+                                  {
+                                      "contains":  "Harbinger",
+                                      "value":  "Harbinger"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Harbinger",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/harbinger"
+                                              }
+                                },
+                                {
+                                    "when":  "Harbinger Specialization Skills",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/harbinger"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Harbinger",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/harbinger"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Harbinger Specialization Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/harbinger"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/dead_bush"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

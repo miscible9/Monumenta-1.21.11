@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "monumenta_reborn:item/source_models/shields/base_shield_blocking",
+    "textures":  {
+                     "all":  "optifine/cit/kings_valley/rare/overworld/keeper_of_the_jungle/keeper_of_the_jungle"
+                 }
+}

@@ -1,0 +1,1000 @@
+{
+  "credit": "monumenta_reborn:item/source_models/shields/items/celsian_isles/skin/patron/Made with Blockbench",
+  "texture_size": [
+    64,
+    64
+  ],
+  "textures": {
+    "1": "monumenta_reborn:item/celsian_isles/skin/patron/alittars_homestead/alittars_homestead",
+    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/alittars_homestead/alittars_homestead"
+  },
+  "elements": [
+    {
+      "name": "monumenta_reborn:item/source_models/shields/items/celsian_isles/skin/patron/Base",
+      "from": [
+        2,
+        5,
+        11
+      ],
+      "to": [
+        14,
+        17,
+        12
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3.5,
+            0.25,
+            6.5,
+            3.25
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            3.25,
+            0.25,
+            3.5,
+            3.25
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            0.25,
+            0.25,
+            3.25,
+            3.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            0,
+            0.25,
+            0.25,
+            3.25
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            3.25,
+            0.25,
+            0.25,
+            0
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            3.5,
+            0.25
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/shields/items/celsian_isles/skin/patron/Handle",
+      "from": [
+        7,
+        8,
+        5
+      ],
+      "to": [
+        9,
+        14,
+        11
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            3,
+            3.25,
+            3.5,
+            4.75
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            1.5,
+            3.25,
+            3,
+            4.75
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            4.5,
+            3.25,
+            5,
+            4.75
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            0,
+            3.25,
+            1.5,
+            4.75
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            4,
+            4.75,
+            3.5,
+            3.25
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            4.5,
+            3.25,
+            4,
+            4.75
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/shields/items/celsian_isles/skin/patron/Front",
+      "from": [
+        -5,
+        -2,
+        12.5
+      ],
+      "to": [
+        21,
+        24,
+        12.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0.5,
+          0.5,
+          11.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9.5,
+            6.5,
+            16,
+            13
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            0,
+            0,
+            0,
+            6.5
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            9.5,
+            0,
+            16,
+            6.5
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            0,
+            0,
+            0,
+            6.5
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            6.5,
+            0,
+            0,
+            0
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            6.5,
+            0,
+            0,
+            0
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        0,
+        11.5
+      ],
+      "to": [
+        16.5,
+        2,
+        13.5
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          8,
+          0,
+          13
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            10.5,
+            2.625,
+            11
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            0,
+            9.75,
+            0.5,
+            10.25
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            0,
+            8.5,
+            2.625,
+            9
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            2.25,
+            9.25,
+            2.75,
+            9.75
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            0,
+            11.25,
+            2.625,
+            11.75
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            0,
+            9.75,
+            2.625,
+            10.25
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "from": [
+        17,
+        2.5,
+        11.25
+      ],
+      "to": [
+        19,
+        11,
+        13.25
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "z",
+        "origin": [
+          19,
+          11,
+          13
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            9.75,
+            2.625,
+            10.25
+          ],
+          "rotation": 90,
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            0,
+            8.5,
+            2.625,
+            9
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            0,
+            10.75,
+            2.625,
+            11.25
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            0,
+            8.25,
+            2.625,
+            8.75
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            0,
+            11.25,
+            0.5,
+            11.75
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            2,
+            11.25,
+            2.5,
+            11.75
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "from": [
+        17,
+        11,
+        11.5
+      ],
+      "to": [
+        19,
+        19.5,
+        13.5
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          19,
+          11,
+          13
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2.625,
+            8,
+            0,
+            8.5
+          ],
+          "rotation": 90,
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            2.625,
+            9,
+            0,
+            9.5
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            2.625,
+            10.5,
+            0,
+            11
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            2.625,
+            9.25,
+            0,
+            9.75
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            2.5,
+            11,
+            2,
+            11.5
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            0.5,
+            11,
+            0,
+            11.5
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "from": [
+        8,
+        20,
+        11.25
+      ],
+      "to": [
+        16.5,
+        22,
+        13.25
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "z",
+        "origin": [
+          8,
+          22,
+          13
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            11,
+            2.625,
+            10.5
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            2.25,
+            11.5,
+            2.75,
+            11
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            0,
+            10.25,
+            2.625,
+            9.75
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            0,
+            11.75,
+            0.5,
+            11.25
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            0,
+            10.5,
+            2.625,
+            10
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            0,
+            8.75,
+            2.625,
+            8.25
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "from": [
+        -0.5,
+        20,
+        11.5
+      ],
+      "to": [
+        8,
+        22,
+        13.5
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          8,
+          22,
+          13
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2.625,
+            9.25,
+            0,
+            8.75
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            2.5,
+            11.5,
+            2,
+            11
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            2.625,
+            8.75,
+            0,
+            8.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            0.5,
+            10.75,
+            0,
+            10.25
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            2.625,
+            10.25,
+            0,
+            9.75
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            2.625,
+            11.25,
+            0,
+            10.75
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "from": [
+        -3,
+        11,
+        11.25
+      ],
+      "to": [
+        -1,
+        19.5,
+        13.25
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "z",
+        "origin": [
+          -3,
+          11,
+          13
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2.625,
+            10.5,
+            0,
+            10
+          ],
+          "rotation": 90,
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            2.625,
+            8.75,
+            0,
+            8.25
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            2.625,
+            10.75,
+            0,
+            10.25
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            2.625,
+            12,
+            0,
+            11.5
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            2.75,
+            9.75,
+            2.25,
+            9.25
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            0.5,
+            9.75,
+            0,
+            9.25
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "from": [
+        -3,
+        2.5,
+        11.5
+      ],
+      "to": [
+        -1,
+        11,
+        13.5
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          -3,
+          11,
+          13
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8.75,
+            2.625,
+            8.25
+          ],
+          "rotation": 90,
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            0,
+            9.25,
+            2.625,
+            8.75
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            0,
+            11.25,
+            2.625,
+            10.75
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            0,
+            9.5,
+            2.625,
+            9
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            1.75,
+            11.75,
+            2.25,
+            11.25
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            0,
+            12,
+            0.5,
+            11.5
+          ],
+          "rotation": 270,
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "from": [
+        -0.5,
+        0,
+        11.25
+      ],
+      "to": [
+        8,
+        2,
+        13.25
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "z",
+        "origin": [
+          8,
+          0,
+          13
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2.625,
+            9.75,
+            0,
+            10.25
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            2.25,
+            10.25,
+            1.75,
+            10.75
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            2.625,
+            8.75,
+            0,
+            9.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            0.5,
+            10.25,
+            0,
+            10.75
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            2.625,
+            8.5,
+            0,
+            9
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            2.625,
+            9,
+            0,
+            9.5
+          ],
+          "texture": "#1"
+        }
+      }
+    }
+  ],
+  "gui_light": "front",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        0,
+        -5,
+        4
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        0
+      ],
+      "translation": [
+        0,
+        -5,
+        4
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        90,
+        -90
+      ],
+      "translation": [
+        3,
+        -10.5,
+        2
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        90,
+        -90
+      ],
+      "translation": [
+        3,
+        -10.5,
+        2
+      ],
+      "scale": [
+        1.25,
+        1.25,
+        1.25
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        4,
+        0
+      ],
+      "scale": [
+        0.25,
+        0.25,
+        0.25
+      ]
+    },
+    "gui": {
+      "rotation": [
+        15,
+        -25,
+        -5
+      ],
+      "translation": [
+        0,
+        -1.25,
+        0
+      ],
+      "scale": [
+        0.65,
+        0.65,
+        0.65
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        -7,
+        5
+      ],
+      "scale": [
+        2,
+        2,
+        2
+      ]
+    }
+  },
+  "groups": [
+    0,
+    1,
+    2,
+    {
+      "name": "monumenta_reborn:item/source_models/shields/items/celsian_isles/skin/patron/crust",
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "color": 0,
+      "children": [
+        3,
+        4,
+        5,
+        6,
+        7,
+        8,
+        9,
+        10
+      ]
+    }
+  ]
+}

@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/doomed_encampment/stalwart_protector/stalwart_protector_icon"
+                 }
+}

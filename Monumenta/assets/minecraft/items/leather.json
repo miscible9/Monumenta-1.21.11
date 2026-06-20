@@ -1,0 +1,62 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Hunter Specialization Skills",
+                                      "value":  "Hunter Specialization Skills"
+                                  },
+                                  {
+                                      "contains":  "Hunter",
+                                      "value":  "Hunter"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Hunter",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/scout/hunter"
+                                              }
+                                },
+                                {
+                                    "when":  "Hunter Specialization Skills",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/scout/hunter"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Hunter",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/hunter"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Hunter Specialization Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/hunter"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/leather"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

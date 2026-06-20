@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/battle_pass/sketched_mage_hunters_mask/sketched_mage_hunters_mask_icon"
+  }
+}

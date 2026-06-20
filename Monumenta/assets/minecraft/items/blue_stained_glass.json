@@ -1,0 +1,28 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Gui.texture",
+                  "cases":  [
+                                {
+                                    "when":  "Cleansing Totem",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/class/icons/shaman/skills/cleansing_totem"
+                                              }
+                                },
+                                {
+                                    "when":  "Whirlwind Totem",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/class/icons/shaman/skills/whirlwind_totem"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:block/blue_stained_glass"
+                               }
+              },
+    "oversized_in_gui":  true
+}

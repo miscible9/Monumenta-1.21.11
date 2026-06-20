@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "monumenta_reborn:item/source_models/shields/long_shield_blocking",
+    "textures":  {
+                     "all":  "monumenta_reborn:item/architects_ring/masterwork/bounty/vain_star/vain_star"
+                 }
+}

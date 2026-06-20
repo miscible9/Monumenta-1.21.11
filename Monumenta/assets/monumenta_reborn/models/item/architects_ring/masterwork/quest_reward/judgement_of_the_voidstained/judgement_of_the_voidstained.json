@@ -1,0 +1,104 @@
+﻿{
+    "format_version":  "1.21.6",
+    "credit":  "Made with Blockbench",
+    "parent":  "minecraft:item/generated",
+    "display":  {
+                    "thirdperson_righthand":  {
+                                                  "rotation":  [
+                                                                   0,
+                                                                   -90,
+                                                                   45
+                                                               ],
+                                                  "translation":  [
+                                                                      0,
+                                                                      0.75,
+                                                                      1.75
+                                                                  ],
+                                                  "scale":  [
+                                                                3.5,
+                                                                3.5,
+                                                                1
+                                                            ]
+                                              },
+                    "thirdperson_lefthand":  {
+                                                 "rotation":  [
+                                                                  0,
+                                                                  90,
+                                                                  -45
+                                                              ],
+                                                 "translation":  [
+                                                                     0,
+                                                                     0.75,
+                                                                     1.75
+                                                                 ],
+                                                 "scale":  [
+                                                               3.5,
+                                                               3.5,
+                                                               1
+                                                           ]
+                                             },
+                    "firstperson_righthand":  {
+                                                  "rotation":  [
+                                                                   0,
+                                                                   -90,
+                                                                   25
+                                                               ],
+                                                  "translation":  [
+                                                                      1.13,
+                                                                      3.95,
+                                                                      0.88
+                                                                  ],
+                                                  "scale":  [
+                                                                3,
+                                                                3,
+                                                                0.68
+                                                            ]
+                                              },
+                    "firstperson_lefthand":  {
+                                                 "rotation":  [
+                                                                  0,
+                                                                  90,
+                                                                  -25
+                                                              ],
+                                                 "translation":  [
+                                                                     1.13,
+                                                                     3.95,
+                                                                     0.88
+                                                                 ],
+                                                 "scale":  [
+                                                               3,
+                                                               3,
+                                                               0.68
+                                                           ]
+                                             },
+                    "ground":  {
+                                   "scale":  [
+                                                 3,
+                                                 3,
+                                                 0.5
+                                             ]
+                               },
+                    "gui":  {
+                                "scale":  [
+                                              4,
+                                              4,
+                                              1
+                                          ]
+                            },
+                    "fixed":  {
+                                  "rotation":  [
+                                                   -180,
+                                                   0,
+                                                   -180
+                                               ],
+                                  "scale":  [
+                                                3,
+                                                3,
+                                                1
+                                            ]
+                              }
+                },
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/judgement_of_the_voidstained/judgement_of_the_voidstained"
+                 }
+}

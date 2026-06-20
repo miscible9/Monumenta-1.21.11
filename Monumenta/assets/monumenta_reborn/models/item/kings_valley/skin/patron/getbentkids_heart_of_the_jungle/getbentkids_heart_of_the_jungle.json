@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "particle": "#layer0",
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/getbentkids_heart_of_the_jungle/getbentkids_heart_of_the_jungle"
+  }
+}

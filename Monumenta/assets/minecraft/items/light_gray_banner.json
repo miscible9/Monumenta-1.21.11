@@ -1,0 +1,25 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "One with the Wind",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/windwalker/one_with_the_wind/one_with_the_wind"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:special",
+                                   "base":  "minecraft:item/template_banner",
+                                   "model":  {
+                                                 "type":  "minecraft:banner",
+                                                 "color":  "light_gray"
+                                             }
+                               }
+              },
+    "oversized_in_gui":  true
+}

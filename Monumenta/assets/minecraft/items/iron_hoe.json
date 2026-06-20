@@ -1,0 +1,86 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Frost Giant\u0027s Crescent",
+                                      "value":  "Frost Giant\u0027s Crescent"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Frost Giant\u0027s Crescent",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_crescent/frost_giant_crescent"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Air-Purified Thresher",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/air_purified_thresher/air_purified_thresher"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Veinshredder",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/sanguine_halls/veinshredder/veinshredder"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Resonant Scythe",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/silvic_quarry/resonant_scythe/resonant_scythe"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Threadreaper",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/threadreaper/threadreaper"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Hycenea\u0027s Will",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/coven_fortress/hyceneas_will/hyceneas_will"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Aspect of the Scythe",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_scythe/aspect_of_the_scythe"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Frost Giant\u0027s Crescent",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_crescent/frost_giant_crescent"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/iron_hoe"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

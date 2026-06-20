@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/tylers_corrupted_siershens_caster/tylers_corrupted_siershens_caster"
+  }
+}

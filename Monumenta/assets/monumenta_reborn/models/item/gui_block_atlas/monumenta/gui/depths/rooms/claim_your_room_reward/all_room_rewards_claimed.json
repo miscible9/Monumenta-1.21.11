@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:block/monumenta/gui/depths/rooms/claim_your_room_reward/all_room_rewards_claimed"
+  }
+}

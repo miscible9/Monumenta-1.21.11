@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/uncommon/dungeon/depths/depths_trinket/depths_trinket"
+  }
+}

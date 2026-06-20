@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/epic/delves/zanils_regret/zanils_regret_icon"
+  }
+}

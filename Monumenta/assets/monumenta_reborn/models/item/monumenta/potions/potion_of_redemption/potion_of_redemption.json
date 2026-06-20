@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/monumenta/potions/potion_of_redemption/potion_overlay",
+                     "layer1":  "monumenta_reborn:item/monumenta/potions/potion_of_redemption/potion"
+                 }
+}

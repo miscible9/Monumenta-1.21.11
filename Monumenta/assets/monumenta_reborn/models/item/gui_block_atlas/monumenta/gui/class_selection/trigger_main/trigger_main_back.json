@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:block/monumenta/gui/class_selection/trigger_main/trigger_main_back"
+  }
+}

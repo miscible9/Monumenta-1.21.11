@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/epic/frost_giants_crown/frost_giant_crown_icon"
+  }
+}

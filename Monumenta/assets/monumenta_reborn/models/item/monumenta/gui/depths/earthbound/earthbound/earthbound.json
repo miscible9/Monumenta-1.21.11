@@ -1,0 +1,7 @@
+{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/monumenta/gui/depths/earthbound/earthbound/earthbound_blank",
+                     "layer1":  "monumenta_reborn:item/monumenta/gui/depths/earthbound/earthbound/earthbound"
+                 }
+}

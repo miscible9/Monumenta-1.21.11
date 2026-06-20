@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/artifact/celestial_zenith/talismans/earthbound_talisman/earthbound_talisman_blank",
+                     "layer1":  "monumenta_reborn:item/architects_ring/artifact/celestial_zenith/talismans/earthbound_talisman/earthbound_talisman"
+                 }
+}

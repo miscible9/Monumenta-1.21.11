@@ -1,0 +1,49 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Gui.texture",
+                  "cases":  [
+                                {
+                                    "when":  "class_select_trigger",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/class_selection/class_select/class_select_trigger"
+                                              }
+                                },
+                                {
+                                    "when":  "trigger_detail_drop",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/class_selection/trigger_detail/trigger_detail_drop"
+                                              }
+                                },
+                                {
+                                    "when":  "trigger_detail_left",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/class_selection/trigger_detail/trigger_detail_left"
+                                              }
+                                },
+                                {
+                                    "when":  "trigger_detail_right",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/class_selection/trigger_detail/trigger_detail_right"
+                                              }
+                                },
+                                {
+                                    "when":  "trigger_detail_swap",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/class_selection/trigger_detail/trigger_detail_swap"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:block/jigsaw"
+                               }
+              },
+    "oversized_in_gui":  true
+}

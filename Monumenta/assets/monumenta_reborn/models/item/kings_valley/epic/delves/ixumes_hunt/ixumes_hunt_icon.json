@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/epic/delves/ixumes_hunt/ixumes_hunt_icon",
+    "layer1": "monumenta_reborn:item/kings_valley/epic/delves/ixumes_hunt/ixumes_hunt_icon_overlay"
+  }
+}

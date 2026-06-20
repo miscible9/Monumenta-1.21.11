@@ -1,0 +1,6 @@
+{
+  "parent": "monumenta_reborn:item/source_models/large_bow_horizontal_held_idle",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/imphoebe_831s_aleph/imphoebe_831s_aleph"
+  }
+}

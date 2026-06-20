@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/kios_hrimnirs_eyeball/kios_hrimnir_eyeball"
+  }
+}

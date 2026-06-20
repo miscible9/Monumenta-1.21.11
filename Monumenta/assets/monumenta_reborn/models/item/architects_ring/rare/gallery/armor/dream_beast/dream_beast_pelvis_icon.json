@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/rare/gallery/armor/dream_beast/dream_beast_pelvis_icon"
+                 }
+}

@@ -1,0 +1,10 @@
+﻿{
+    "credit":  "the worst dungeon gets the best tesseract",
+    "parent":  "monumenta_reborn:item/source_models/tesseracts/tesseract_base",
+    "textures":  {
+                     "texture":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/yellow/yellow_tesseract_rogue",
+                     "inside":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/yellow/yellow_tesseract_inside",
+                     "effect":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/blank_effects"
+                 }
+}
+

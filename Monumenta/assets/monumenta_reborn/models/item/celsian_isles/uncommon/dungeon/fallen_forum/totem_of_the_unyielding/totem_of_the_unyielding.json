@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/uncommon/dungeon/fallen_forum/totem_of_the_unyielding/totem_of_the_unyielding"
+  }
+}

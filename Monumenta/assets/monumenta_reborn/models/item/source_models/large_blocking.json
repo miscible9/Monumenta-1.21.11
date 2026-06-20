@@ -1,0 +1,101 @@
+{
+  "format_version": "1.21.6",
+  "credit": "Made with Blockbench",
+  "parent": "minecraft:item/generated",
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        0,
+        -45,
+        30
+      ],
+      "translation": [
+        2.5,
+        -1.5,
+        0.75
+      ],
+      "scale": [
+        1.7,
+        1.7,
+        0.85
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        0,
+        120,
+        -30
+      ],
+      "translation": [
+        2.5,
+        -1.5,
+        0.75
+      ],
+      "scale": [
+        1.7,
+        1.7,
+        0.85
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        0,
+        -5
+      ],
+      "translation": [
+        -0.87,
+        -1.05,
+        1.13
+      ],
+      "scale": [
+        1.36,
+        1.36,
+        0.68
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        -180,
+        -5
+      ],
+      "translation": [
+        -0.87,
+        -1.05,
+        1.13
+      ],
+      "scale": [
+        1.36,
+        1.36,
+        0.68
+      ]
+    },
+    "ground": {
+      "scale": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    "gui": {
+      "scale": [
+        2,
+        2,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -180,
+        0,
+        -180
+      ],
+      "scale": [
+        1.75,
+        1.75,
+        1
+      ]
+    }
+  }
+}

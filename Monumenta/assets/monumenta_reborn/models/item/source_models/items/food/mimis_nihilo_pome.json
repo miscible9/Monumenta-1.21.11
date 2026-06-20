@@ -1,0 +1,8 @@
+﻿{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "particle": "monumenta_reborn:item/celsian_isles/skin/patron/mimis_nihilo_pome/mimis_nihilo_pome_particle",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/mimis_nihilo_pome/mimis_nihilo_pome"
+  }
+}
+

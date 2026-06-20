@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/doomed_encampment/pelias_greaves/pelias_greaves_icon"
+                 }
+}

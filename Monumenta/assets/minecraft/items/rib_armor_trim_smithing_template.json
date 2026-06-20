@@ -1,0 +1,7 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "minecraft:item/rib_armor_trim_smithing_template"
+              },
+    "oversized_in_gui":  true
+}

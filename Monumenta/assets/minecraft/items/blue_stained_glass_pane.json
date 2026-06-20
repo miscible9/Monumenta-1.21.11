@@ -1,0 +1,84 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Gui.texture",
+                  "cases":  [
+                                {
+                                    "when":  "create_boss_2",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/boss/create_boss_2"
+                                              }
+                                },
+                                {
+                                    "when":  "create_dungeon_2",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/create_dungeon_2"
+                                              }
+                                },
+                                {
+                                    "when":  "delve_dungeon_2",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/delve_dungeon_2"
+                                              }
+                                },
+                                {
+                                    "when":  "reenter_dungeon_2",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/reenter_dungeon_2"
+                                              }
+                                },
+                                {
+                                    "when":  "trade_menu_armor_selected",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/trade/trade_menu/trade_menu_armor_selected"
+                                              }
+                                },
+                                {
+                                    "when":  "trade_menu_charms_selected",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/trade/trade_menu/trade_menu_charms_selected"
+                                              }
+                                },
+                                {
+                                    "when":  "trade_menu_misc_selected",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/trade/trade_menu/trade_menu_misc_selected"
+                                              }
+                                },
+                                {
+                                    "when":  "trade_menu_offhands_selected",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/trade/trade_menu/trade_menu_offhands_selected"
+                                              }
+                                },
+                                {
+                                    "when":  "trade_menu_trade_selected",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/trade/trade_menu/trade_menu_trade_selected"
+                                              }
+                                },
+                                {
+                                    "when":  "trade_menu_weapons_selected",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/trade/trade_menu/trade_menu_weapons_selected"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/blue_stained_glass_pane"
+                               }
+              },
+    "oversized_in_gui":  true
+}

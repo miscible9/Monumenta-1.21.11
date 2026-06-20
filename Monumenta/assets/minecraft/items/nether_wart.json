@@ -1,0 +1,7 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "minecraft:item/nether_wart"
+              },
+    "oversized_in_gui":  true
+}

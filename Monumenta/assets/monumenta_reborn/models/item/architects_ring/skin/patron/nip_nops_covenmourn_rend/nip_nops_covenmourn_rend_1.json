@@ -1,0 +1,130 @@
+﻿{
+    "credit":  "Made with Blockbench",
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/skin/patron/nip_nops_covenmourn_rend/nip_nops_covenmourn_rend_arrow_1"
+                 },
+    "display":  {
+                    "thirdperson_righthand":  {
+                                                  "rotation":  [
+                                                                   45,
+                                                                   -90,
+                                                                   45
+                                                               ],
+                                                  "translation":  [
+                                                                      0,
+                                                                      -0.5,
+                                                                      -10
+                                                                  ],
+                                                  "scale":  [
+                                                                1.7,
+                                                                1.7,
+                                                                0.85
+                                                            ]
+                                              },
+                    "thirdperson_lefthand":  {
+                                                 "rotation":  [
+                                                                  45,
+                                                                  90,
+                                                                  -45
+                                                              ],
+                                                 "translation":  [
+                                                                     0,
+                                                                     -0.75,
+                                                                     -10
+                                                                 ],
+                                                 "scale":  [
+                                                               1.7,
+                                                               1.7,
+                                                               0.85
+                                                           ]
+                                             },
+                    "firstperson_righthand":  {
+                                                  "rotation":  [
+                                                                   36,
+                                                                   -95,
+                                                                   35
+                                                               ],
+                                                  "translation":  [
+                                                                      8.5,
+                                                                      4,
+                                                                      -1.25
+                                                                  ],
+                                                  "scale":  [
+                                                                1.2,
+                                                                1.2,
+                                                                0.68
+                                                            ]
+                                              },
+                    "firstperson_lefthand":  {
+                                                 "rotation":  [
+                                                                  35,
+                                                                  80,
+                                                                  -35
+                                                              ],
+                                                 "translation":  [
+                                                                     8.5,
+                                                                     4,
+                                                                     -0.55
+                                                                 ],
+                                                 "scale":  [
+                                                               1.2,
+                                                               1.2,
+                                                               0.68
+                                                           ]
+                                             },
+                    "ground":  {
+                                   "translation":  [
+                                                       0,
+                                                       2,
+                                                       0
+                                                   ],
+                                   "scale":  [
+                                                 1,
+                                                 1,
+                                                 0.5
+                                             ]
+                               },
+                    "gui":  {
+                                "scale":  [
+                                              2,
+                                              2,
+                                              1
+                                          ]
+                            },
+                    "head":  {
+                                 "rotation":  [
+                                                  0,
+                                                  -90,
+                                                  0
+                                              ],
+                                 "translation":  [
+                                                     7.5,
+                                                     0,
+                                                     -0.5
+                                                 ],
+                                 "scale":  [
+                                               2,
+                                               2,
+                                               2
+                                           ]
+                             },
+                    "fixed":  {
+                                  "rotation":  [
+                                                   180,
+                                                   0,
+                                                   180
+                                               ],
+                                  "translation":  [
+                                                      0.5,
+                                                      0.25,
+                                                      -0.25
+                                                  ],
+                                  "scale":  [
+                                                1.75,
+                                                1.75,
+                                                1
+                                            ]
+                              }
+                }
+}

@@ -1,0 +1,77 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Gui.texture",
+                  "cases":  [
+                                {
+                                    "when":  "custom_delve_1",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/delve/custom_delve_1"
+                                              }
+                                },
+                                {
+                                    "when":  "preset_delve_1",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/delve/preset_delve_1"
+                                              }
+                                },
+                                {
+                                    "when":  "create_dungeon_1",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/create_dungeon_1"
+                                              }
+                                },
+                                {
+                                    "when":  "delve_dungeon_1",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/delve_dungeon_1"
+                                              }
+                                },
+                                {
+                                    "when":  "reenter_dungeon_1",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/dungeon/reenter_dungeon_1"
+                                              }
+                                },
+                                {
+                                    "when":  "normal_skt_1",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/skt/normal_skt_1"
+                                              }
+                                },
+                                {
+                                    "when":  "reenter_skt_1",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/skt/reenter_skt_1"
+                                              }
+                                },
+                                {
+                                    "when":  "savage_skt_1",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/skt/savage_skt_1"
+                                              }
+                                },
+                                {
+                                    "when":  "story_skt_1",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/dungeon/skt/story_skt_1"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:block/gray_concrete_powder"
+                               }
+              },
+    "oversized_in_gui":  true
+}

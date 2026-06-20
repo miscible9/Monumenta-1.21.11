@@ -1,0 +1,6 @@
+{
+  "parent": "monumenta_reborn:item/architects_ring/masterwork/transmog/witchbane_revolver/witchbane_revolver",
+  "textures": {
+    "layer0": "monumenta_reborn:item/architects_ring/masterwork/transmog/witchbane_revolver/witchbane_revolver_loaded"
+  }
+}

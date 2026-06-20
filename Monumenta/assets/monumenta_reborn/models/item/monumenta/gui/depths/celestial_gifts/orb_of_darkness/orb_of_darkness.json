@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/orb_of_darkness/orb_of_darkness"
+                 }
+}

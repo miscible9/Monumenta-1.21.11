@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/silver_vestment/silver_vestment_icon"
+                 }
+}

@@ -1,0 +1,7 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "minecraft:block/black_carpet"
+              },
+    "oversized_in_gui":  true
+}

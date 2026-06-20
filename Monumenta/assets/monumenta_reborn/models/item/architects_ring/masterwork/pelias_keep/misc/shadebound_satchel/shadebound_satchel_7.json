@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/misc/shadebound_satchel/shadebound_satchel_overlay",
+                     "layer1":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/misc/shadebound_satchel/shadebound_satchel_full"
+                 }
+}

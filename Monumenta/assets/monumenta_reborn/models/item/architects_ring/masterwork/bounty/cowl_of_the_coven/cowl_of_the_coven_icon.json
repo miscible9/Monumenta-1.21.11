@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/bounty/cowl_of_the_coven/cowl_of_the_coven_icon",
+                     "layer1":  "monumenta_reborn:item/architects_ring/masterwork/bounty/cowl_of_the_coven/cowl_of_the_coven_icon_overlay"
+                 }
+}

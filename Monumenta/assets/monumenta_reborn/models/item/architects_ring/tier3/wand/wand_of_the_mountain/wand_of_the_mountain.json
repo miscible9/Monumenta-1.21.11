@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/tier3/wand/wand_of_the_mountain/wand_of_the_mountain"
+                 }
+}

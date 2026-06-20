@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "monumenta_reborn:item/source_models/items/carriers/carriers_base",
+    "textures":  {
+                     "0":  "optifine/cit/celsian_isles/skin/holiday/the_gift_wrapper/carriers/carrier_of_festivity_red"
+                 }
+}

@@ -1,0 +1,104 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Hexbreaker Specialization Skills",
+                                      "value":  "Hexbreaker Specialization Skills"
+                                  },
+                                  {
+                                      "contains":  "Hexbreaker",
+                                      "value":  "Hexbreaker"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Hexbreaker",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/class/icons/shaman/hexbreaker"
+                                              }
+                                },
+                                {
+                                    "when":  "Hexbreaker Specialization Skills",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/class/icons/shaman/hexbreaker"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Volcanic Meteor",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/flamecaller/volcanic_meteor/volcanic_meteor"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Veil Electus",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/source_models/gui/parrot_bell/veil_electus_display"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Buy Veil Electus",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/source_models/gui/parrot_bell/veil_electus_display"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Hexbreaker",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/class/icons/shaman/hexbreaker"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Hexbreaker Specialization Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/class/icons/shaman/hexbreaker"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:select",
+                                                    "property":  "monumenta:custom_data",
+                                                    "path":  "Gui.texture",
+                                                    "cases":  [
+                                                                  {
+                                                                      "when":  "Starfall",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/class/icons/mage/skills/starfall"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Flame Totem",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/class/icons/shaman/skills/flame_totem"
+                                                                                }
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:model",
+                                                                     "model":  "minecraft:block/magma_block"
+                                                                 }
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

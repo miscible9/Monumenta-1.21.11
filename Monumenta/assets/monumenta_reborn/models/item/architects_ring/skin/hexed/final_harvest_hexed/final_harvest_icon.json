@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/skin/hexed/final_harvest_hexed/final_harvest_hexed_icon",
+                     "layer1":  "monumenta_reborn:item/architects_ring/skin/hexed/final_harvest_hexed/final_harvest_hexed_icon_overlay"
+                 }
+}

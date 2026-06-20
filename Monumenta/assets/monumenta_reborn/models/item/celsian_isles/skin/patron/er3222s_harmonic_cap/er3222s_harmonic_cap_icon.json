@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/er3222s_harmonic_cap/er3222s_harmonic_cap_icon"
+  }
+}

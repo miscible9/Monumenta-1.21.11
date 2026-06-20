@@ -1,0 +1,7 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "minecraft:block/light_blue_stained_glass"
+              },
+    "oversized_in_gui":  true
+}

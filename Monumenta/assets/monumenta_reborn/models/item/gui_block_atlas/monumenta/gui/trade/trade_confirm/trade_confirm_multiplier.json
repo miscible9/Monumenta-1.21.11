@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:block/monumenta/gui/trade/trade_confirm/trade_confirm_multiplier"
+  }
+}

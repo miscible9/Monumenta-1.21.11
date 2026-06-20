@@ -1,0 +1,28 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Blackroot Kakapo",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/source_models/gui/parrot_bell/blackroot_kakapo_display"
+                                              }
+                                },
+                                {
+                                    "when":  "Buy Blackroot Kakapo",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/source_models/gui/parrot_bell/blackroot_kakapo_display"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:block/jungle_leaves"
+                               }
+              },
+    "oversized_in_gui":  true
+}

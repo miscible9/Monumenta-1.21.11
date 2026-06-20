@@ -1,0 +1,123 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Warlock (No Specialization)",
+                                      "value":  "Warlock (No Specialization)"
+                                  },
+                                  {
+                                      "contains":  "Warlock Class Skills",
+                                      "value":  "Warlock Class Skills"
+                                  },
+                                  {
+                                      "contains":  "Warlock (Tenebrist)",
+                                      "value":  "Warlock (Tenebrist)"
+                                  },
+                                  {
+                                      "contains":  "Warlock (Reaper)",
+                                      "value":  "Warlock (Reaper)"
+                                  },
+                                  {
+                                      "contains":  "Warlock",
+                                      "value":  "Warlock"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Warlock",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/warlock"
+                                              }
+                                },
+                                {
+                                    "when":  "Warlock (No Specialization)",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/warlock2"
+                                              }
+                                },
+                                {
+                                    "when":  "Warlock (Reaper)",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/reaper2"
+                                              }
+                                },
+                                {
+                                    "when":  "Warlock (Tenebrist)",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/tenebrist2"
+                                              }
+                                },
+                                {
+                                    "when":  "Warlock Class Skills",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/warlock"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Crescent of Dominion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/godspore/crescent_of_dominion/crescent_of_dominion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Warlock (Reaper)",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/reaper2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Warlock (Tenebrist)",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/tenebrist2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Warlock",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/warlock"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Warlock Class Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/warlock"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Warlock (No Specialization)",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/warlock2"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/stone_hoe"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/matis_alchemists_bag/matis_alchemists_bag_overlay",
+    "layer1": "monumenta_reborn:item/celsian_isles/skin/patron/matis_alchemists_bag/matis_alchemists_bag_half"
+  }
+}

@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/tier3/armor/snowblossom/icons/snowblossom_tunic_icon",
+                     "layer1":  "monumenta_reborn:item/architects_ring/tier3/armor/snowblossom/icons/snowblossom_tunic_icon_overlay"
+                 }
+}

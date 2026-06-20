@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "particle": "#layer0",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/weekendtechs_fruit_of_life/weekendtechs_fruit_of_life"
+  }
+}

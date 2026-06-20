@@ -1,0 +1,28 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Gray Cockatiel",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/source_models/gui/parrot_bell/gray_cockatiel_display"
+                                              }
+                                },
+                                {
+                                    "when":  "Buy Gray Cockatiel",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/source_models/gui/parrot_bell/gray_cockatiel_display"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:block/light_gray_wool"
+                               }
+              },
+    "oversized_in_gui":  true
+}

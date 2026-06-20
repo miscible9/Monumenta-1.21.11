@@ -1,0 +1,1766 @@
+{
+  "credit": "monumenta_reborn:item/source_models/items/Made with Blockbench",
+  "texture_size": [
+    32,
+    32
+  ],
+  "textures": {
+    "0": "monumenta_reborn:item/architects_ring/skin/patron/dedemoris_bag_of_hoarding/dedemoris_bag_of_hoarding",
+    "particle": "monumenta_reborn:item/architects_ring/skin/patron/dedemoris_bag_of_hoarding/dedemoris_bag_of_hoarding"
+  },
+  "elements": [
+    {
+      "name": "monumenta_reborn:item/source_models/items/head",
+      "from": [
+        4.25,
+        5.5,
+        5
+      ],
+      "to": [
+        12.25,
+        12.5,
+        12.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.5,
+          8.25,
+          9
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.75,
+            3.1875,
+            10.25,
+            6.1875
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            3.5,
+            3.0625,
+            6.75,
+            6.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0,
+            0.025,
+            3.4375,
+            3.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            6.75,
+            3,
+            3.5,
+            6.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            6.6875,
+            2.9375,
+            3.5,
+            0
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            15.5,
+            0.25,
+            12.7625,
+            2.9875
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/head",
+      "from": [
+        3.5,
+        5,
+        6.7
+      ],
+      "to": [
+        13,
+        9.5,
+        11.5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          15.25,
+          9,
+          9
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            3.5,
+            4.7375,
+            5.25,
+            5.8875
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            3.8125,
+            5,
+            5.9875,
+            6.4875
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            3.525,
+            5.025,
+            4.875,
+            6.475
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            5.975,
+            5.0125,
+            3.7625,
+            6.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            5.225,
+            2.725,
+            6.225,
+            6.5125
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            4.225,
+            6.1,
+            3.6375,
+            6.4875
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/mouth",
+      "from": [
+        5.85,
+        5.65,
+        4.2
+      ],
+      "to": [
+        9.85,
+        8.65,
+        4.2
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          6.85,
+          5.65,
+          2.8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            11.1125,
+            4.8,
+            13,
+            6.2875
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            10.9375,
+            4.625,
+            11.275,
+            5.625
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            10.9375,
+            4.625,
+            11.25,
+            5.625
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            10.9375,
+            4.625,
+            11,
+            5.625
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            10.9375,
+            4.625,
+            11.25,
+            4.65
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            10.9375,
+            4.625,
+            11.25,
+            4.65
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/snout",
+      "from": [
+        6.6,
+        5.5,
+        4.25
+      ],
+      "to": [
+        9.85,
+        7.78,
+        5
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.1,
+          5.75,
+          3.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.75,
+            5.25,
+            9.2375,
+            6.25
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            8.9875,
+            4.75,
+            9.2375,
+            4.9875
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0,
+            0,
+            2.375,
+            1
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            9.2625,
+            5,
+            9.4875,
+            5.2375
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            7.0125,
+            6.5,
+            10.2375,
+            7.25
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            13.25,
+            1.5875,
+            15.2375,
+            0.9125
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/hair layer",
+      "from": [
+        3.75,
+        4.75,
+        4.9
+      ],
+      "to": [
+        12.75,
+        13.25,
+        5.45
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.5,
+          8,
+          9.25
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5125,
+            7.275,
+            10.5,
+            10.4875
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            6.25,
+            8.1,
+            6.475,
+            10.25
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            6.7625,
+            7.275,
+            10.25,
+            10.4875
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            10.575,
+            7.9,
+            10.7375,
+            10.45
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            13.65,
+            16,
+            11.65,
+            15
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            10.5,
+            10.575,
+            6.5,
+            10.45
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/body",
+      "from": [
+        5.5,
+        0.25,
+        6.5
+      ],
+      "to": [
+        11,
+        5.6,
+        11
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.75,
+          2.75,
+          9
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            8.2625,
+            10.975,
+            10.7375,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            11,
+            11,
+            13.5,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            5.475,
+            11,
+            7.975,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            13.75,
+            11,
+            11,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            1.375,
+            1.25
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            12.7875,
+            2.525,
+            13.175,
+            2.975
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/leftarm",
+      "from": [
+        9.7,
+        2.35,
+        7.6
+      ],
+      "to": [
+        11.7,
+        6.85,
+        9.6
+      ],
+      "rotation": {
+        "angle": 45,
+        "axis": "z",
+        "origin": [
+          12.35,
+          5.1,
+          10.35
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0.25,
+            11.75,
+            1.25,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0.25,
+            11.75,
+            1.25,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0.25,
+            11.75,
+            1.25,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0.25,
+            11.75,
+            1.25,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0,
+            0,
+            0.5,
+            0.4375
+          ],
+          "rotation": 90,
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            0,
+            14.25,
+            1.5,
+            15.75
+          ],
+          "rotation": 270,
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/rightarm",
+      "from": [
+        4.8,
+        2.25,
+        7.6
+      ],
+      "to": [
+        6.8,
+        6.75,
+        9.6
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "z",
+        "origin": [
+          4.05,
+          5,
+          7.35
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0.25,
+            11.75,
+            1.1875,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0.25,
+            11.75,
+            1.25,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0.25,
+            11.75,
+            1.1875,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0.25,
+            11.75,
+            1.25,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0.25,
+            11.75,
+            1.25,
+            13.5625
+          ],
+          "rotation": 270,
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            0,
+            14.25,
+            1.5,
+            15.75
+          ],
+          "rotation": 90,
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/rightleg",
+      "from": [
+        4.5,
+        0,
+        4
+      ],
+      "to": [
+        6.5,
+        2,
+        8.5
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "y",
+        "origin": [
+          4,
+          2.75,
+          7
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            14.75,
+            6.25,
+            15.75,
+            7.25
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            13.75,
+            7.25,
+            15.75,
+            8.25
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            14.075,
+            6.275,
+            15.525,
+            10.4375
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            13.75,
+            7.25,
+            15.75,
+            8.25
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            14.75,
+            8.2625,
+            15.75,
+            9.75
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            13.75,
+            8,
+            14.75,
+            8.25
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/leftleg",
+      "from": [
+        10,
+        0,
+        2.75
+      ],
+      "to": [
+        12,
+        2,
+        7.25
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "y",
+        "origin": [
+          9.5,
+          2.75,
+          5.75
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            14.75,
+            6.25,
+            15.75,
+            7.25
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            13.75,
+            7.25,
+            15.75,
+            8.25
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            14.775,
+            8.25,
+            15.75,
+            11.25
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            15.75,
+            7.25,
+            13.75,
+            8.25
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            14.75,
+            8.25,
+            15.7625,
+            9.7625
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            13.825,
+            8,
+            14.7,
+            8.25
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/head",
+      "from": [
+        9,
+        12.5,
+        7.7
+      ],
+      "to": [
+        11.5,
+        16.75,
+        9.2
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8.5,
+          15.25,
+          9.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.75,
+            0.75,
+            8.225,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            8.5,
+            0.75,
+            10,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            6.75,
+            0.75,
+            8.25,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            6.75,
+            0.75,
+            7.75,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            6.75,
+            0.75,
+            8.25,
+            1
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            6.75,
+            0.75,
+            7.75,
+            2.5
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/head",
+      "from": [
+        8.5,
+        12.5,
+        8.25
+      ],
+      "to": [
+        12.25,
+        15,
+        9.75
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          11.25,
+          15.25,
+          10
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            10.25,
+            1.5,
+            12,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            10.25,
+            1.5,
+            11.75,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            10.3125,
+            1.5,
+            12,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            6.75,
+            1.3125,
+            7.125,
+            1.9375
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            6.75,
+            1.3125,
+            7.6875,
+            1.6875
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            6.75,
+            1.3125,
+            7.6875,
+            1.6875
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/head",
+      "from": [
+        5,
+        12.5,
+        7.7
+      ],
+      "to": [
+        7.25,
+        16.75,
+        9.2
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          4.5,
+          15.25,
+          9.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.75,
+            0.75,
+            8.25,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            8.5,
+            0.75,
+            10,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            8.2125,
+            0.75,
+            6.75,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            8.5,
+            0.75,
+            10,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            6.75,
+            0.75,
+            8.25,
+            1
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            6.9375,
+            1.3125,
+            7.5,
+            1.3125
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/head",
+      "from": [
+        4.25,
+        12.5,
+        8.25
+      ],
+      "to": [
+        7.75,
+        15,
+        9.75
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          7.5,
+          15.25,
+          10
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            10.25,
+            1.5,
+            11.9875,
+            2.49375
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            10.25,
+            1.5,
+            12,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            10.25,
+            1.5,
+            12,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            10.5125,
+            1.5,
+            12,
+            2.5
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            6.75,
+            1.25,
+            7.625,
+            1.625
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            6.875,
+            1,
+            7.625,
+            1.625
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/tail",
+      "from": [
+        6.25,
+        0.75,
+        10
+      ],
+      "to": [
+        10.25,
+        3.75,
+        16
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "x",
+        "origin": [
+          7.75,
+          3.75,
+          12.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0.5,
+            6.5,
+            2.2375,
+            7.75
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            3.725,
+            7.775,
+            0.55,
+            10
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0.5,
+            6,
+            2.225,
+            7.625
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0.5,
+            7.775,
+            3.75,
+            9.9875
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0.5,
+            3.5125,
+            2.225,
+            6
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            4.5,
+            8.95,
+            5.625,
+            9.25
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/tail",
+      "from": [
+        6.75,
+        3.75,
+        14
+      ],
+      "to": [
+        9.75,
+        6,
+        17
+      ],
+      "rotation": {
+        "angle": -45,
+        "axis": "x",
+        "origin": [
+          7.75,
+          6,
+          16.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            1.5,
+            1.125
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            0.5,
+            3.5,
+            2.25,
+            5.975
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            0.525,
+            6.025,
+            2.25,
+            7.225
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            0.5,
+            3.5,
+            2.25,
+            6
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            0.5,
+            3.5,
+            2.25,
+            6
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            4.5,
+            7.75,
+            5.75,
+            9.25
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/har har harhar har",
+      "from": [
+        1.3,
+        2,
+        7.5
+      ],
+      "to": [
+        4.8,
+        5.5,
+        7.75
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          1.3,
+          2,
+          5.75
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            11.225,
+            9,
+            13.55,
+            11
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            5,
+            12.75,
+            4.25,
+            14.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            11.25,
+            8.925,
+            13.55,
+            11
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            4.25,
+            13.25,
+            5.125,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            11.5,
+            15.375,
+            13.25,
+            16
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            12.25,
+            14.75,
+            13,
+            15.875
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/hcs",
+      "from": [
+        6.5,
+        0.6,
+        5.2
+      ],
+      "to": [
+        10,
+        4.1,
+        5.45
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "x",
+        "origin": [
+          6.5,
+          0.6,
+          3.45
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            1.725,
+            13.4875,
+            4.2375,
+            16
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            5,
+            13.75,
+            4.25,
+            15.5
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            1.75,
+            13.4875,
+            4.2375,
+            16
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            5,
+            14.5,
+            6.525,
+            15
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            11.5,
+            15.375,
+            13.25,
+            16
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            4.25,
+            12,
+            5,
+            13.125
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/hxp",
+      "from": [
+        12.3,
+        2.85,
+        7.4
+      ],
+      "to": [
+        15.05,
+        7.35,
+        7.65
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "z",
+        "origin": [
+          11.55,
+          2.85,
+          5.65
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2.225,
+            10.4875,
+            4.2375,
+            13.25
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            5,
+            12.5,
+            4.25,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            2.25,
+            10.4875,
+            4.2375,
+            13.25
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            5,
+            14.5,
+            6.525,
+            15
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            11.5,
+            15.375,
+            13.25,
+            16
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            4.25,
+            12.5,
+            5,
+            13.625
+          ],
+          "texture": "#0"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/cherry",
+      "from": [
+        3.75,
+        10.2,
+        4.8
+      ],
+      "to": [
+        7.5,
+        13.7,
+        5.05
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          3,
+          9.2,
+          3.05
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            13.225,
+            3.4875,
+            14.9875,
+            5.75
+          ],
+          "texture": "#0"
+        },
+        "east": {
+          "uv": [
+            5,
+            12.5,
+            4.25,
+            14.25
+          ],
+          "texture": "#0"
+        },
+        "south": {
+          "uv": [
+            13.25,
+            3.4875,
+            14.9875,
+            5.75
+          ],
+          "texture": "#0"
+        },
+        "west": {
+          "uv": [
+            5,
+            14.5,
+            6.525,
+            15
+          ],
+          "texture": "#0"
+        },
+        "up": {
+          "uv": [
+            11.5,
+            15.375,
+            13.25,
+            16
+          ],
+          "texture": "#0"
+        },
+        "down": {
+          "uv": [
+            4.25,
+            12.5,
+            5,
+            13.625
+          ],
+          "texture": "#0"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        55,
+        4,
+        -7
+      ],
+      "translation": [
+        0,
+        2.5,
+        1
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        56,
+        4,
+        -7
+      ],
+      "translation": [
+        0,
+        2.5,
+        1
+      ],
+      "scale": [
+        0.5,
+        0.5,
+        0.5
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -9,
+        142,
+        0
+      ],
+      "translation": [
+        1,
+        4.25,
+        0
+      ],
+      "scale": [
+        0.46,
+        0.46,
+        0.46
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -9,
+        142,
+        0
+      ],
+      "translation": [
+        1,
+        4.25,
+        0
+      ],
+      "scale": [
+        0.46,
+        0.46,
+        0.46
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        5.5,
+        0
+      ]
+    },
+    "gui": {
+      "rotation": [
+        0,
+        152,
+        0
+      ],
+      "translation": [
+        0.5,
+        1,
+        0
+      ],
+      "scale": [
+        1.17,
+        1.17,
+        1.17
+      ]
+    },
+    "head": {
+      "translation": [
+        0,
+        12.75,
+        -1.25
+      ],
+      "scale": [
+        0.84,
+        0.84,
+        0.84
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        -20
+      ],
+      "scale": [
+        2.5,
+        2.5,
+        2.5
+      ]
+    }
+  },
+  "groups": [
+    {
+      "name": "monumenta_reborn:item/source_models/items/head",
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "color": 0,
+      "children": [
+        0,
+        1,
+        2,
+        3,
+        4
+      ]
+    },
+    5,
+    6,
+    7,
+    8,
+    9,
+    {
+      "name": "monumenta_reborn:item/source_models/items/ear_left",
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "color": 0,
+      "children": [
+        10,
+        11
+      ]
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/ear_right",
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "color": 0,
+      "children": [
+        12,
+        13
+      ]
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/items/tail",
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "color": 0,
+      "children": [
+        14,
+        15
+      ]
+    },
+    16,
+    17,
+    18,
+    19
+  ]
+}

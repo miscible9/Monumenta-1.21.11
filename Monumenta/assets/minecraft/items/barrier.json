@@ -1,0 +1,693 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Gui.texture",
+                  "cases":  [
+                                {
+                                    "when":  "exit_charms_1",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/charms/icons/exit_charms_1"
+                                              }
+                                },
+                                {
+                                    "when":  "cross_gui_total_en_none",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/class_selection/cross_gui/cross_gui_total_en_none"
+                                              }
+                                },
+                                {
+                                    "when":  "cross_gui_total_sp_none",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/class_selection/cross_gui/cross_gui_total_sp_none"
+                                              }
+                                },
+                                {
+                                    "when":  "cross_gui_total_spec_none",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/class_selection/cross_gui/cross_gui_total_spec_none"
+                                              }
+                                },
+                                {
+                                    "when":  "skill_select_en_disabled",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/class_selection/skill_select/skill_select_en_disabled"
+                                              }
+                                },
+                                {
+                                    "when":  "trigger_detail_disabled",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_disabled"
+                                              }
+                                },
+                                {
+                                    "when":  "trigger_detail_enabled",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_enabled"
+                                              }
+                                },
+                                {
+                                    "when":  "trigger_detail_revert",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_revert"
+                                              }
+                                },
+                                {
+                                    "when":  "trigger_main_reset_trigger",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_main/trigger_main_reset_trigger"
+                                              }
+                                },
+                                {
+                                    "when":  "backtobounty_delve_1",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/dungeon/delve/backtobounty_delve_1"
+                                              }
+                                },
+                                {
+                                    "when":  "clear_delve_1",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/dungeon/delve/clear_delve_1"
+                                              }
+                                },
+                                {
+                                    "when":  "trade_confirm_unaffordable",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/trade/trade_confirm/trade_confirm_unaffordable"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "monumenta:custom_data",
+                                   "path":  "plain.display.Name",
+                                   "fallback_paths":  [
+                                                          "display.Name"
+                                                      ],
+                                   "matches":  [
+                                                   {
+                                                       "contains":  "Alchemist Class Skills",
+                                                       "value":  "Alchemist Class Skills"
+                                                   },
+                                                   {
+                                                       "contains":  "Warlock Class Skills",
+                                                       "value":  "Warlock Class Skills"
+                                                   },
+                                                   {
+                                                       "contains":  "Warrior Class Skills",
+                                                       "value":  "Warrior Class Skills"
+                                                   },
+                                                   {
+                                                       "contains":  "Cleric Class Skills",
+                                                       "value":  "Cleric Class Skills"
+                                                   },
+                                                   {
+                                                       "contains":  "Shaman Class Skills",
+                                                       "value":  "Shaman Class Skills"
+                                                   },
+                                                   {
+                                                       "contains":  "Rogue Class Skills",
+                                                       "value":  "Rogue Class Skills"
+                                                   },
+                                                   {
+                                                       "contains":  "Scout Class Skills",
+                                                       "value":  "Scout Class Skills"
+                                                   },
+                                                   {
+                                                       "contains":  "Mage Class Skills",
+                                                       "value":  "Mage Class Skills"
+                                                   },
+                                                   {
+                                                       "contains":  "Elementalist",
+                                                       "value":  "Elementalist"
+                                                   },
+                                                   {
+                                                       "contains":  "Apothecary",
+                                                       "value":  "Apothecary"
+                                                   },
+                                                   {
+                                                       "contains":  "Hexbreaker",
+                                                       "value":  "Hexbreaker"
+                                                   },
+                                                   {
+                                                       "contains":  "Hierophant",
+                                                       "value":  "Hierophant"
+                                                   },
+                                                   {
+                                                       "contains":  "Soothsayer",
+                                                       "value":  "Soothsayer"
+                                                   },
+                                                   {
+                                                       "contains":  "Alchemist",
+                                                       "value":  "Alchemist"
+                                                   },
+                                                   {
+                                                       "contains":  "Berserker",
+                                                       "value":  "Berserker"
+                                                   },
+                                                   {
+                                                       "contains":  "Harbinger",
+                                                       "value":  "Harbinger"
+                                                   },
+                                                   {
+                                                       "contains":  "Swordsage",
+                                                       "value":  "Swordsage"
+                                                   },
+                                                   {
+                                                       "contains":  "Tenebrist",
+                                                       "value":  "Tenebrist"
+                                                   },
+                                                   {
+                                                       "contains":  "Arcanist",
+                                                       "value":  "Arcanist"
+                                                   },
+                                                   {
+                                                       "contains":  "Assassin",
+                                                       "value":  "Assassin"
+                                                   },
+                                                   {
+                                                       "contains":  "Guardian",
+                                                       "value":  "Guardian"
+                                                   },
+                                                   {
+                                                       "contains":  "Paladin",
+                                                       "value":  "Paladin"
+                                                   },
+                                                   {
+                                                       "contains":  "Warlock",
+                                                       "value":  "Warlock"
+                                                   },
+                                                   {
+                                                       "contains":  "Warrior",
+                                                       "value":  "Warrior"
+                                                   },
+                                                   {
+                                                       "contains":  "Cleric",
+                                                       "value":  "Cleric"
+                                                   },
+                                                   {
+                                                       "contains":  "Hunter",
+                                                       "value":  "Hunter"
+                                                   },
+                                                   {
+                                                       "contains":  "Ranger",
+                                                       "value":  "Ranger"
+                                                   },
+                                                   {
+                                                       "contains":  "Reaper",
+                                                       "value":  "Reaper"
+                                                   },
+                                                   {
+                                                       "contains":  "Shaman",
+                                                       "value":  "Shaman"
+                                                   },
+                                                   {
+                                                       "contains":  "Rogue",
+                                                       "value":  "Rogue"
+                                                   },
+                                                   {
+                                                       "contains":  "Scout",
+                                                       "value":  "Scout"
+                                                   },
+                                                   {
+                                                       "contains":  "Mage",
+                                                       "value":  "Mage"
+                                                   }
+                                               ],
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Alchemist",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/alchemist_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Alchemist Class Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/alchemist_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Apothecary",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/apothecary_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Arcanist",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/mage/arcanist_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Assassin",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Berserker",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/berserker_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Cleric",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/cleric_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Cleric Class Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/cleric_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Elementalist",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/mage/elementalist_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Guardian",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/guardian_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Harbinger",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/harbinger_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Hexbreaker",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/hexbreaker_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Hierophant",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/hierophant_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Hunter",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/hunter_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Mage",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/mage/mage_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Mage Class Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/mage/mage_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Paladin",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/paladin_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Ranger",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/ranger_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Reaper",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/reaper_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Rogue",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Rogue Class Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Scout",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Scout Class Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Shaman",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/shaman_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Shaman Class Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/shaman_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Soothsayer",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/soothsayer_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Swordsage",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Tenebrist",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/tenebrist_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Warlock",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/warlock_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Warlock Class Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/warlock_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Warrior",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/warrior_disabled"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Warrior Class Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/warrior_disabled"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:select",
+                                                    "property":  "minecraft:component",
+                                                    "component":  "minecraft:custom_name",
+                                                    "cases":  [
+                                                                  {
+                                                                      "when":  "Alchemist",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/alchemist_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Alchemist Class Skills",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/alchemist_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Apothecary",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/apothecary_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Harbinger",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/harbinger_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Cleric",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/cleric_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Cleric Class Skills",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/cleric_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Hierophant",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/hierophant_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Paladin",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/paladin_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Arcanist",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/mage/arcanist_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Elementalist",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/mage/elementalist_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Mage",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/mage/mage_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Mage Class Skills",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/mage/mage_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Assassin",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Rogue",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Rogue Class Skills",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Swordsage",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Hunter",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/hunter_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Ranger",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/ranger_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Scout",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Scout Class Skills",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/scout/scout_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Hexbreaker",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/hexbreaker_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Shaman",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/shaman_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Shaman Class Skills",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/shaman_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Soothsayer",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/shaman/soothsayer_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Reaper",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/reaper_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Tenebrist",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/tenebrist_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Warlock",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/warlock_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Warlock Class Skills",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/warlock_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Berserker",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/berserker_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Guardian",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/guardian_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Warrior",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/warrior_disabled"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Warrior Class Skills",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/warrior_disabled"
+                                                                                }
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:model",
+                                                                     "model":  "minecraft:item/barrier"
+                                                                 }
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

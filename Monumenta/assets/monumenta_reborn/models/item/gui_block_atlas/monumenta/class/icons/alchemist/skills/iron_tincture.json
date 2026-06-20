@@ -1,0 +1,7 @@
+{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:block/monumenta/class/icons/alchemist/skills/iron_tincture_overlay",
+                     "layer1":  "monumenta_reborn:block/monumenta/class/icons/alchemist/skills/iron_tincture"
+                 }
+}

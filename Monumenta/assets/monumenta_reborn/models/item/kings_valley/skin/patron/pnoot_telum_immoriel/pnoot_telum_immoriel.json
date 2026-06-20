@@ -1,0 +1,103 @@
+{
+  "credit": "Made with Blockbench",
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/pnoot_telum_immoriel/pnoot_telum_immoriel"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        10,
+        -90,
+        55
+      ],
+      "translation": [
+        0,
+        5.5,
+        2
+      ],
+      "scale": [
+        1.75,
+        1.75,
+        0.85
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        10,
+        90,
+        -55
+      ],
+      "translation": [
+        0,
+        5.5,
+        2
+      ],
+      "scale": [
+        1.75,
+        1.75,
+        1
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -4,
+        -100,
+        75
+      ],
+      "translation": [
+        1,
+        1.7,
+        -0.25
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.2
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -4,
+        80,
+        -75
+      ],
+      "translation": [
+        1,
+        1.7,
+        -0.25
+      ],
+      "scale": [
+        0.55,
+        0.55,
+        0.2
+      ]
+    },
+    "ground": {
+      "scale": [
+        1,
+        1,
+        0.5
+      ]
+    },
+    "gui": {
+      "scale": [
+        2,
+        2,
+        1
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        180,
+        0,
+        180
+      ],
+      "scale": [
+        1.75,
+        1.75,
+        1
+      ]
+    }
+  }
+}

@@ -1,0 +1,42 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Claim your Room Reward!",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/depths/rooms/claim_your_room_reward/claim_your_room_reward"
+                                              }
+                                },
+                                {
+                                    "when":  "Claim your Room Rewards!",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/depths/rooms/claim_your_room_reward/claim_your_room_rewards"
+                                              }
+                                },
+                                {
+                                    "when":  "Elite Room with Treasure Reward",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/depths/rooms/elite_room_with_treasure_reward/elite_room_with_treasure_reward"
+                                              }
+                                },
+                                {
+                                    "when":  "gui_exclamation_mark",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/generic/icons/gui_exclamation_mark/gui_exclamation_mark2"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/gold_ingot"
+                               }
+              },
+    "oversized_in_gui":  true
+}

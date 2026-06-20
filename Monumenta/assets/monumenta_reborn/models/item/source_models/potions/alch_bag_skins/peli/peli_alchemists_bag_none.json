@@ -1,0 +1,116 @@
+{
+  "credit": "monumenta_reborn:item/source_models/potions/alch_bag_skins/peli/Made with Blockbench",
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/peli_alchemists_bag/peli_alchemists_bag_overlay",
+    "layer1": "monumenta_reborn:item/celsian_isles/skin/patron/peli_alchemists_bag/peli_alchemists_bag_none"
+  },
+  "display": {
+    "thirdperson_righthand": {
+      "translation": [
+        0,
+        2,
+        1.5
+      ],
+      "scale": [
+        1.4,
+        1.4,
+        0.7
+      ]
+    },
+    "thirdperson_lefthand": {
+      "translation": [
+        0,
+        2,
+        1.5
+      ],
+      "scale": [
+        1.4,
+        1.4,
+        0.7
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        0,
+        -80,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        -0.5
+      ],
+      "scale": [
+        1.4,
+        1.4,
+        0.7
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        0,
+        95,
+        0
+      ],
+      "translation": [
+        0,
+        3,
+        -0.5
+      ],
+      "scale": [
+        1.4,
+        1.4,
+        0.7
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        4,
+        0
+      ],
+      "scale": [
+        2,
+        2,
+        1
+      ]
+    },
+    "gui": {
+      "scale": [
+        2,
+        2,
+        1
+      ]
+    },
+    "head": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "translation": [
+        0,
+        11,
+        0
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        0.75
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        0,
+        180,
+        0
+      ],
+      "scale": [
+        2,
+        2,
+        1
+      ]
+    }
+  }
+}

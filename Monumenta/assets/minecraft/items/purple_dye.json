@@ -1,0 +1,44 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Unicorn Puke",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/kings_valley/uncommon/dungeon/light_blue/unicorn_puke/unicorn_puke"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "monumenta:custom_data",
+                                   "path":  "plain.display.Name",
+                                   "fallback_paths":  [
+                                                          "display.Name"
+                                                      ],
+                                   "matches":  [
+                                                   {
+                                                       "contains":  "Unicorn Puke",
+                                                       "value":  "Unicorn Puke"
+                                                   }
+                                               ],
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Unicorn Puke",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/kings_valley/uncommon/dungeon/light_blue/unicorn_puke/unicorn_puke"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/purple_dye"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

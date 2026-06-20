@@ -1,0 +1,28 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Gui.texture",
+                  "cases":  [
+                                {
+                                    "when":  "trigger_detail_hold_block_false",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_block_false"
+                                              }
+                                },
+                                {
+                                    "when":  "trigger_detail_hold_block_true",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_block_true"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:block/cobblestone"
+                               }
+              },
+    "oversized_in_gui":  true
+}

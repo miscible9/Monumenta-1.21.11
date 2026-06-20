@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "monumenta_reborn:item/source_models/crossbow_big_gun",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/oneiro_mavros/oneiro_mavros_pulling_2"
+                 }
+}

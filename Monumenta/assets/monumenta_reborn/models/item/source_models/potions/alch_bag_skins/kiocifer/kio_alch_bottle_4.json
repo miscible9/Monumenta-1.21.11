@@ -1,0 +1,10 @@
+{
+  "parent": "monumenta_reborn:item/source_models/potions/alch_bag_skins/kiocifer/kio_alch_bottle_model",
+  "textures": {
+    "1": "monumenta_reborn:item/source_models/potions/alch_bag_skins/kiocifer/kio_potion_active",
+    "2": "monumenta_reborn:item/source_models/potions/alch_bag_skins/kiocifer/kio_alchemist_bottle",
+    "3": "monumenta_reborn:item/source_models/potions/alch_bag_skins/kiocifer/kio_potion_active",
+    "4": "monumenta_reborn:item/source_models/potions/alch_bag_skins/kiocifer/kio_potion_active",
+    "5": "monumenta_reborn:item/source_models/potions/alch_bag_skins/kiocifer/kio_potion_active"
+  }
+}

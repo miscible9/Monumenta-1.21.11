@@ -1,0 +1,44 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "Monumenta.PlayerModified.Infusions.Hope.Infuser",
+                  "cases":  [
+                                {
+                                    "when":  "c533926d-8c02-4dbf-91e8-268e66aaecca",
+                                    "model":  {
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "plain.display.Name",
+                                                  "fallback_paths":  [
+                                                                         "display.Name"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Shaman\u0027s Quiver",
+                                                                      "value":  "Shaman\u0027s Quiver"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Shaman\u0027s Quiver",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/kings_valley/skin/patron/laapsaps_shamans_quiver/laapsaps_shamans_quiver"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "minecraft:item/tipped_arrow"
+                                                               }
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:item/tipped_arrow"
+                               }
+              },
+    "oversized_in_gui":  true
+}

@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/blue/treads_of_the_hungerer/treads_of_the_hungerer_icon",
+                     "layer1":  "monumenta_reborn:item/architects_ring/masterwork/blue/treads_of_the_hungerer/treads_of_the_hungerer_icon_overlay"
+                 }
+}

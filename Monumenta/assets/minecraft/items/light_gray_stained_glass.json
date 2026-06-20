@@ -1,0 +1,28 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Tesseract of Light",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/light_gray_tesseract"
+                                              }
+                                },
+                                {
+                                    "when":  "Tesseract of Light (u)",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/upgraded/light_gray_tesseract_u"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:block/light_gray_stained_glass"
+                               }
+              },
+    "oversized_in_gui":  true
+}

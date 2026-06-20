@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:block/monumenta/gui/depths/rooms/normal_room_with_ability_reward/normal_room_with_ability_reward"
+  }
+}

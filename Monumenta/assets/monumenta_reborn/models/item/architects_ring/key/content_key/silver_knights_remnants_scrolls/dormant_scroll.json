@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/key/content_key/silver_knights_remnants_scrolls/dormant_scroll"
+                 }
+}

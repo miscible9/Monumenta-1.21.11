@@ -1,0 +1,218 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Final Harvest",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/final_harvest/final_harvest_icon"
+                                              }
+                                },
+                                {
+                                    "when":  "Matted Gorefur",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/matted_gorefur/matted_gorefur_icon"
+                                              }
+                                },
+                                {
+                                    "when":  "Roots of Life",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/fortnite/roots_of_life/roots_of_life_icon"
+                                              }
+                                },
+                                {
+                                    "when":  "Sporesoaked Robe",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/vibrant_hollow/sporesoaked_robe/sporesoaked_robe_icon"
+                                              }
+                                },
+                                {
+                                    "when":  "Earthbound",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/depths/earthbound/earthbound/earthbound"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "monumenta:custom_data",
+                                   "path":  "Monumenta.Invisible",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/chestplate_invisible_icon"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:select",
+                                                    "cases":  [
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/leather_chestplate_quartz_trim",
+                                                                                    "tints":  [
+                                                                                                  {
+                                                                                                      "type":  "minecraft:dye",
+                                                                                                      "default":  -6265536
+                                                                                                  }
+                                                                                              ]
+                                                                                },
+                                                                      "when":  "minecraft:quartz"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/leather_chestplate_iron_trim",
+                                                                                    "tints":  [
+                                                                                                  {
+                                                                                                      "type":  "minecraft:dye",
+                                                                                                      "default":  -6265536
+                                                                                                  }
+                                                                                              ]
+                                                                                },
+                                                                      "when":  "minecraft:iron"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/leather_chestplate_netherite_trim",
+                                                                                    "tints":  [
+                                                                                                  {
+                                                                                                      "type":  "minecraft:dye",
+                                                                                                      "default":  -6265536
+                                                                                                  }
+                                                                                              ]
+                                                                                },
+                                                                      "when":  "minecraft:netherite"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/leather_chestplate_redstone_trim",
+                                                                                    "tints":  [
+                                                                                                  {
+                                                                                                      "type":  "minecraft:dye",
+                                                                                                      "default":  -6265536
+                                                                                                  }
+                                                                                              ]
+                                                                                },
+                                                                      "when":  "minecraft:redstone"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/leather_chestplate_copper_trim",
+                                                                                    "tints":  [
+                                                                                                  {
+                                                                                                      "type":  "minecraft:dye",
+                                                                                                      "default":  -6265536
+                                                                                                  }
+                                                                                              ]
+                                                                                },
+                                                                      "when":  "minecraft:copper"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/leather_chestplate_gold_trim",
+                                                                                    "tints":  [
+                                                                                                  {
+                                                                                                      "type":  "minecraft:dye",
+                                                                                                      "default":  -6265536
+                                                                                                  }
+                                                                                              ]
+                                                                                },
+                                                                      "when":  "minecraft:gold"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/leather_chestplate_emerald_trim",
+                                                                                    "tints":  [
+                                                                                                  {
+                                                                                                      "type":  "minecraft:dye",
+                                                                                                      "default":  -6265536
+                                                                                                  }
+                                                                                              ]
+                                                                                },
+                                                                      "when":  "minecraft:emerald"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/leather_chestplate_diamond_trim",
+                                                                                    "tints":  [
+                                                                                                  {
+                                                                                                      "type":  "minecraft:dye",
+                                                                                                      "default":  -6265536
+                                                                                                  }
+                                                                                              ]
+                                                                                },
+                                                                      "when":  "minecraft:diamond"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/leather_chestplate_lapis_trim",
+                                                                                    "tints":  [
+                                                                                                  {
+                                                                                                      "type":  "minecraft:dye",
+                                                                                                      "default":  -6265536
+                                                                                                  }
+                                                                                              ]
+                                                                                },
+                                                                      "when":  "minecraft:lapis"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/leather_chestplate_amethyst_trim",
+                                                                                    "tints":  [
+                                                                                                  {
+                                                                                                      "type":  "minecraft:dye",
+                                                                                                      "default":  -6265536
+                                                                                                  }
+                                                                                              ]
+                                                                                },
+                                                                      "when":  "minecraft:amethyst"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/leather_chestplate_resin_trim",
+                                                                                    "tints":  [
+                                                                                                  {
+                                                                                                      "type":  "minecraft:dye",
+                                                                                                      "default":  -6265536
+                                                                                                  }
+                                                                                              ]
+                                                                                },
+                                                                      "when":  "minecraft:resin"
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:model",
+                                                                     "model":  "minecraft:item/leather_chestplate",
+                                                                     "tints":  [
+                                                                                   {
+                                                                                       "type":  "minecraft:dye",
+                                                                                       "default":  -6265536
+                                                                                   }
+                                                                               ]
+                                                                 },
+                                                    "property":  "minecraft:trim_material"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

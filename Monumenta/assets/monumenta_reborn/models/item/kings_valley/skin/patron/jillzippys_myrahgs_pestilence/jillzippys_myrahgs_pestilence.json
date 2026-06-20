@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/kings_valley/skin/patron/jillzippys_myrahgs_pestilence/jillzippys_myrahgs_pestilence"
+  }
+}

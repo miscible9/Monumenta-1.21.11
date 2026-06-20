@@ -1,0 +1,6 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/stickers_crown_of_chains/stickers_crown_of_chains_icon"
+  }
+}

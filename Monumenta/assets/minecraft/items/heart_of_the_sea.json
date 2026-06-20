@@ -1,0 +1,100 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Perfect Crystallizer",
+                                      "value":  "Perfect Crystallizer"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Perfect Crystallizer",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/perfect_crystallizer/perfect_crystallizer/perfect_crystallizer"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Perfect Crystallizer",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/perfect_crystallizer/perfect_crystallizer/perfect_crystallizer"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:select",
+                                                    "property":  "monumenta:custom_data",
+                                                    "path":  "Gui.texture",
+                                                    "cases":  [
+                                                                  {
+                                                                      "when":  "trigger_detail_look_all",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_look_all"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "trigger_detail_look_down",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_look_down"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "trigger_detail_look_mid",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_look_mid"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "trigger_detail_look_mid_down",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_look_mid_down"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "trigger_detail_look_up",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_look_up"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "trigger_detail_look_up_down",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_look_up_down"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "trigger_detail_look_up_mid",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_look_up_mid"
+                                                                                }
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:model",
+                                                                     "model":  "minecraft:item/heart_of_the_sea"
+                                                                 }
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

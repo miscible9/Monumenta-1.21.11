@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "monumenta_reborn:item/source_models/items/peb/template_peb",
+    "textures":  {
+                     "t":  "optifine/cit/monumenta/items/peb/peb_ck/peb_ck"
+                 }
+}

@@ -1,0 +1,35 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Sundrops",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/dawnbringer/sundrops/sundrops"
+                                              }
+                                },
+                                {
+                                    "when":  "Bee Conure",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/source_models/gui/parrot_bell/bee_conure_display"
+                                              }
+                                },
+                                {
+                                    "when":  "Buy Bee Conure",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/source_models/gui/parrot_bell/bee_conure_display"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:block/honeycomb_block"
+                               }
+              },
+    "oversized_in_gui":  true
+}

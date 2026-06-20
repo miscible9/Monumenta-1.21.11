@@ -1,0 +1,8 @@
+﻿{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "particle": "#layer0",
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/patron/pandamoniums_fruit_of_life/pandamoniums_fruit_of_life"
+  }
+}
+

@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/fortnite/roots_of_life/roots_of_life_icon",
+                     "layer1":  "monumenta_reborn:item/architects_ring/masterwork/fortnite/roots_of_life/roots_of_life_icon_overlay"
+                 }
+}

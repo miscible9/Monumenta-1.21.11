@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/star_point/chittering_gutters/rotting_skullcap/rotting_skullcap_icon"
+                 }
+}

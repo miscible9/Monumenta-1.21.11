@@ -1,0 +1,143 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Dragonbone Dagger",
+                                      "value":  "Dragonbone Dagger"
+                                  },
+                                  {
+                                      "contains":  "Dragonbone Dagger Replica",
+                                      "value":  "Dragonbone Dagger Replica"
+                                  },
+                                  {
+                                      "contains":  "Kingslayer",
+                                      "value":  "Kingslayer"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Dragonbone Dagger",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/dragonbone_dagger/dragonbone_dagger"
+                                              }
+                                },
+                                {
+                                    "when":  "Dragonbone Dagger Replica",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/dragonbone_dagger/dragonbone_dagger_carnival"
+                                              }
+                                },
+                                {
+                                    "when":  "Kingslayer",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/kings_valley/epic/delves/kingslayer/kingslayer"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Soulcopper Defender",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/soulcopper_defender/soulcopper_defender"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Ignistone Cluster",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/hunts/ignistone_cluster/ignistone_cluster"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Irrus\u0027 Memory",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/irrus_memory/irrus_memory"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Tolumaeus Gatekey",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/the_tolumaeus/tolumaeus_gatekey/tolumaeus_gatekey"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Samsara Vessel",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/amanita_colony/samsara_vessel/samsara_vessel"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Dragonbone Dagger",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/dragonbone_dagger/dragonbone_dagger"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Dragonbone Dagger Replica",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/dragonbone_dagger/dragonbone_dagger_carnival"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Kingslayer",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/kingslayer/kingslayer"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:select",
+                                                    "property":  "monumenta:custom_data",
+                                                    "path":  "Gui.texture",
+                                                    "cases":  [
+                                                                  {
+                                                                      "when":  "Holy Javelin",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/cleric/skills/holy_javelin"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Arcane Strike",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/mage/skills/arcane_strike"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Cursed Wound",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/skills/cursed_wound"
+                                                                                }
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:model",
+                                                                     "model":  "minecraft:item/golden_sword"
+                                                                 }
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

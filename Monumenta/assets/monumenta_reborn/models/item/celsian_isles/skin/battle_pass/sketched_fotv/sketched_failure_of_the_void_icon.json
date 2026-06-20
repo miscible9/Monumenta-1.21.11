@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/battle_pass/sketched_fotv/sketched_failure_of_the_void_icon_layer_1",
+    "layer1": "monumenta_reborn:item/celsian_isles/skin/battle_pass/sketched_fotv/sketched_failure_of_the_void_icon_overlay"
+  }
+}

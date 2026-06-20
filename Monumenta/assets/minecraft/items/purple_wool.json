@@ -1,0 +1,28 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Scoundrel Macaw",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/source_models/gui/parrot_bell/scoundrel_macaw_display"
+                                              }
+                                },
+                                {
+                                    "when":  "Buy Scoundrel Macaw",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/source_models/gui/parrot_bell/scoundrel_macaw_display"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:block/purple_wool"
+                               }
+              },
+    "oversized_in_gui":  true
+}

@@ -1,0 +1,1627 @@
+{
+  "credit": "monumenta_reborn:item/source_models/potions/Made with Blockbench",
+  "texture_size": [
+    64,
+    64
+  ],
+  "textures": {
+    "1": "monumenta_reborn:item/architects_ring/skin/patron/qwq_yingbing_forgeflame_liquor/qwq_yingbing_forgeflame_liquor_cooldown",
+    "particle": "monumenta_reborn:item/architects_ring/skin/patron/qwq_yingbing_forgeflame_liquor/qwq_yingbing_forgeflame_liquor_cooldown"
+  },
+  "elements": [
+    {
+      "name": "monumenta_reborn:item/source_models/potions/head",
+      "from": [
+        4,
+        11.75,
+        4
+      ],
+      "to": [
+        12,
+        19.75,
+        12
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          7.75,
+          11
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2.25,
+            4.5,
+            4.25,
+            6.5
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            4.5,
+            2.25,
+            6.5,
+            4.25
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            4.25,
+            4.5,
+            6.25,
+            6.5
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            6.25,
+            4.25,
+            8.25,
+            6.25
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            8.25,
+            8.25,
+            6.25,
+            6.25
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            4.25,
+            6.5,
+            2.25,
+            8.5
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/hair",
+      "from": [
+        3.75,
+        11.5,
+        3.75
+      ],
+      "to": [
+        12.25,
+        20,
+        12.25
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8.25,
+          16,
+          8.25
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            0,
+            2.25,
+            2.25
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            0,
+            2.25,
+            2.25,
+            4.5
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            2.25,
+            0,
+            4.5,
+            2.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            2.25,
+            2.25,
+            4.5,
+            4.5
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            2.25,
+            6.75,
+            0,
+            4.5
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            6.75,
+            0,
+            4.5,
+            2.25
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/top_hair_1",
+      "from": [
+        7,
+        19.25,
+        7
+      ],
+      "to": [
+        9,
+        22.25,
+        9
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0,
+          3.75,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            11.5,
+            6.75,
+            12,
+            7.5
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            11.5,
+            7.5,
+            12,
+            8.25
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            8.5,
+            11.5,
+            9,
+            12.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            11.5,
+            9.5,
+            12,
+            10.25
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            11.25,
+            10.75,
+            10.75,
+            10.25
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            11.75,
+            4.25,
+            11.25,
+            4.75
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/top_hair_2",
+      "from": [
+        6.75,
+        18.75,
+        6.75
+      ],
+      "to": [
+        9.25,
+        21.25,
+        9.25
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0,
+          3.75,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            8.75,
+            3.25,
+            9.5,
+            4
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            9.5,
+            7.5,
+            10.25,
+            8.25
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            10.75,
+            6.5,
+            11.5,
+            7.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            10.75,
+            7.25,
+            11.5,
+            8
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            11.5,
+            8.75,
+            10.75,
+            8
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            9.25,
+            10.75,
+            8.5,
+            11.5
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/back_hair",
+      "from": [
+        3.75,
+        4.5,
+        11.25
+      ],
+      "to": [
+        12.25,
+        11.5,
+        12.25
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          8,
+          8.5,
+          11.25
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            2.25,
+            8.75,
+            4
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            6,
+            6.5,
+            6.25,
+            8.25
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            0,
+            6.75,
+            2.25,
+            8.5
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            5,
+            11.25,
+            5.25,
+            13
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            13,
+            9,
+            10.75,
+            8.75
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            13,
+            9,
+            10.75,
+            9.25
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/front_hair",
+      "from": [
+        3.75,
+        7.5,
+        3.75
+      ],
+      "to": [
+        12.25,
+        11.5,
+        4.75
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          -0.25,
+          3.5,
+          -0.25
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            0,
+            8.5,
+            2.25,
+            9.5
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            3.75,
+            9.75,
+            4,
+            10.75
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            8.5,
+            0,
+            10.75,
+            1
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            5.25,
+            11.25,
+            5.5,
+            12.25
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            11.5,
+            11,
+            9.25,
+            10.75
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            13,
+            9.25,
+            10.75,
+            9.5
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/body",
+      "from": [
+        5,
+        4.75,
+        6
+      ],
+      "to": [
+        11,
+        12.75,
+        10
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0,
+          3.75,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            8.25,
+            4,
+            9.75,
+            6
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            4,
+            8.75,
+            5,
+            10.75
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            6,
+            8.25,
+            7.5,
+            10.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            5,
+            8.75,
+            6,
+            10.75
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            10.25,
+            3.25,
+            8.75,
+            2.25
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            10.25,
+            8.25,
+            8.75,
+            9.25
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/coat",
+      "from": [
+        4.75,
+        4,
+        5.75
+      ],
+      "to": [
+        11.25,
+        12.5,
+        10.25
+      ],
+      "rotation": {
+        "angle": 0,
+        "axis": "y",
+        "origin": [
+          0,
+          3.75,
+          0
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            4.25,
+            6.5,
+            6,
+            8.75
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            8.25,
+            6,
+            9.5,
+            8.25
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            6.75,
+            0,
+            8.5,
+            2.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            7.5,
+            8.25,
+            8.75,
+            10.5
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            10.25,
+            2.25,
+            8.5,
+            1
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            4,
+            8.5,
+            2.25,
+            9.75
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/l_coat_sleeve",
+      "from": [
+        4.25,
+        7.5,
+        9.5
+      ],
+      "to": [
+        6.25,
+        12.5,
+        11.5
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "x",
+        "origin": [
+          4.5,
+          9,
+          10.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9.75,
+            4.75,
+            10.25,
+            6
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            10.25,
+            7,
+            10.75,
+            8.25
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            10.25,
+            8.25,
+            10.75,
+            9.5
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            10.25,
+            9.5,
+            10.75,
+            10.75
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            11.75,
+            10.75,
+            11.25,
+            10.25
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            12,
+            8.25,
+            11.5,
+            8.75
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/r_coat_sleeve",
+      "from": [
+        9.75,
+        7.5,
+        9.5
+      ],
+      "to": [
+        11.75,
+        12.5,
+        11.5
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "x",
+        "origin": [
+          11.5,
+          9,
+          10.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            7.5,
+            10.5,
+            8,
+            11.75
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            8,
+            10.5,
+            8.5,
+            11.75
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            10.75,
+            0,
+            11.25,
+            1.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            10.75,
+            1.25,
+            11.25,
+            2.5
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            12,
+            11.25,
+            11.5,
+            10.75
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            12,
+            11.25,
+            11.5,
+            11.75
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/l_arm",
+      "from": [
+        3,
+        6.75,
+        6.5
+      ],
+      "to": [
+        5,
+        12.75,
+        8.5
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "z",
+        "origin": [
+          3,
+          8.75,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9.75,
+            3.25,
+            10.25,
+            4.75
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            10.25,
+            1,
+            10.75,
+            2.5
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            10.25,
+            2.5,
+            10.75,
+            4
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            10.25,
+            4,
+            10.75,
+            5.5
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            0.5,
+            12.25,
+            0,
+            11.75
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            1,
+            11.75,
+            0.5,
+            12.25
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/l_sleeve",
+      "from": [
+        2.75,
+        8.25,
+        6.25
+      ],
+      "to": [
+        5.25,
+        13.75,
+        8.75
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "z",
+        "origin": [
+          3,
+          8.75,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            8.75,
+            9.25,
+            9.5,
+            10.75
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            0,
+            9.5,
+            0.75,
+            11
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            0.75,
+            9.5,
+            1.5,
+            11
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            1.5,
+            9.5,
+            2.25,
+            11
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            11.5,
+            10.25,
+            10.75,
+            9.5
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            0.75,
+            11,
+            0,
+            11.75
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/r_arm",
+      "from": [
+        11,
+        6.75,
+        6.5
+      ],
+      "to": [
+        13,
+        12.75,
+        8.5
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          13,
+          8.75,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            10.25,
+            5.5,
+            10.75,
+            7
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            6,
+            10.25,
+            6.5,
+            11.75
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            6.5,
+            10.25,
+            7,
+            11.75
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            7,
+            10.25,
+            7.5,
+            11.75
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            1.5,
+            12.25,
+            1,
+            11.75
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            2,
+            11.75,
+            1.5,
+            12.25
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/r_sleeve",
+      "from": [
+        10.75,
+        8.25,
+        6.25
+      ],
+      "to": [
+        13.25,
+        13.75,
+        8.75
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "z",
+        "origin": [
+          13,
+          8.75,
+          8
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9.5,
+            6,
+            10.25,
+            7.5
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            9.5,
+            9.25,
+            10.25,
+            10.75
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            2.25,
+            9.75,
+            3,
+            11.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            3,
+            9.75,
+            3.75,
+            11.25
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            1.5,
+            11.75,
+            0.75,
+            11
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            2.25,
+            11,
+            1.5,
+            11.75
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/l_shoes",
+      "from": [
+        3.675,
+        4,
+        2.5
+      ],
+      "to": [
+        5.675,
+        6,
+        4.5
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "y",
+        "origin": [
+          5,
+          4.875,
+          3
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            9.25,
+            11,
+            10,
+            11.75
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            10,
+            11,
+            10.75,
+            11.75
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            10.75,
+            11,
+            11.5,
+            11.75
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            11.25,
+            0,
+            12,
+            0.75
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            12,
+            1.5,
+            11.25,
+            0.75
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            12,
+            1.5,
+            11.25,
+            2.25
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/l_leg",
+      "from": [
+        3.625,
+        4.125,
+        3.375
+      ],
+      "to": [
+        5.375,
+        5.875,
+        8.125
+      ],
+      "rotation": {
+        "angle": 22.5,
+        "axis": "y",
+        "origin": [
+          5.25,
+          4.75,
+          2.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            11.75,
+            4.25,
+            12.25,
+            4.75
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            10.75,
+            2.5,
+            12,
+            3
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            6,
+            11.75,
+            6.5,
+            12.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            10.75,
+            3,
+            12,
+            3.5
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            11.25,
+            4.75,
+            10.75,
+            3.5
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            4.25,
+            10.75,
+            3.75,
+            12
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/r_leg",
+      "from": [
+        10.625,
+        4.125,
+        3.375
+      ],
+      "to": [
+        12.375,
+        5.875,
+        8.125
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "y",
+        "origin": [
+          10.75,
+          4.75,
+          2.5
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            6.5,
+            11.75,
+            7,
+            12.25
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            4.25,
+            10.75,
+            5.5,
+            11.25
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            7,
+            11.75,
+            7.5,
+            12.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            10.75,
+            4.75,
+            12,
+            5.25
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            11.25,
+            6.5,
+            10.75,
+            5.25
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            6,
+            10.75,
+            5.5,
+            12
+          ],
+          "texture": "#1"
+        }
+      }
+    },
+    {
+      "name": "monumenta_reborn:item/source_models/potions/r_shoes",
+      "from": [
+        10.325,
+        4,
+        2.5
+      ],
+      "to": [
+        12.325,
+        6,
+        4.5
+      ],
+      "rotation": {
+        "angle": -22.5,
+        "axis": "y",
+        "origin": [
+          11,
+          4.875,
+          3
+        ]
+      },
+      "faces": {
+        "north": {
+          "uv": [
+            2.25,
+            11.25,
+            3,
+            12
+          ],
+          "texture": "#1"
+        },
+        "east": {
+          "uv": [
+            3,
+            11.25,
+            3.75,
+            12
+          ],
+          "texture": "#1"
+        },
+        "south": {
+          "uv": [
+            11.25,
+            3.5,
+            12,
+            4.25
+          ],
+          "texture": "#1"
+        },
+        "west": {
+          "uv": [
+            4.25,
+            11.25,
+            5,
+            12
+          ],
+          "texture": "#1"
+        },
+        "up": {
+          "uv": [
+            12,
+            6,
+            11.25,
+            5.25
+          ],
+          "texture": "#1"
+        },
+        "down": {
+          "uv": [
+            12.25,
+            6,
+            11.5,
+            6.75
+          ],
+          "texture": "#1"
+        }
+      }
+    }
+  ],
+  "display": {
+    "thirdperson_righthand": {
+      "rotation": [
+        -169,
+        36,
+        -160
+      ],
+      "translation": [
+        0,
+        2,
+        1.25
+      ],
+      "scale": [
+        0.35,
+        0.35,
+        0.35
+      ]
+    },
+    "thirdperson_lefthand": {
+      "rotation": [
+        21,
+        158,
+        0
+      ],
+      "translation": [
+        0,
+        2,
+        1.25
+      ],
+      "scale": [
+        0.35,
+        0.35,
+        0.35
+      ]
+    },
+    "firstperson_righthand": {
+      "rotation": [
+        -180,
+        63.5,
+        -180
+      ],
+      "translation": [
+        13.75,
+        -4.75,
+        -14.75
+      ]
+    },
+    "firstperson_lefthand": {
+      "rotation": [
+        -180,
+        63.5,
+        180
+      ],
+      "translation": [
+        13.75,
+        -4.75,
+        -14.75
+      ]
+    },
+    "ground": {
+      "translation": [
+        0,
+        0.25,
+        0
+      ],
+      "scale": [
+        0.6,
+        0.6,
+        0.6
+      ]
+    },
+    "gui": {
+      "rotation": [
+        -169.61,
+        24,
+        179.04
+      ],
+      "translation": [
+        0.25,
+        -3.5,
+        0
+      ],
+      "scale": [
+        0.8,
+        0.8,
+        0.8
+      ]
+    },
+    "head": {
+      "translation": [
+        0,
+        10.25,
+        0
+      ]
+    },
+    "fixed": {
+      "rotation": [
+        -90,
+        0,
+        0
+      ],
+      "translation": [
+        0,
+        0,
+        -5.25
+      ],
+      "scale": [
+        1.5,
+        1.5,
+        1.5
+      ]
+    }
+  },
+  "groups": [
+    {
+      "name": "monumenta_reborn:item/source_models/potions/Shao",
+      "origin": [
+        8,
+        8,
+        8
+      ],
+      "color": 0,
+      "children": [
+        {
+          "name": "monumenta_reborn:item/source_models/potions/head",
+          "origin": [
+            8,
+            8,
+            8
+          ],
+          "color": 0,
+          "children": [
+            0,
+            1,
+            2,
+            3,
+            4,
+            5
+          ]
+        },
+        {
+          "name": "monumenta_reborn:item/source_models/potions/body",
+          "origin": [
+            8,
+            8,
+            8
+          ],
+          "color": 0,
+          "children": [
+            6,
+            7,
+            8,
+            9
+          ]
+        },
+        {
+          "name": "monumenta_reborn:item/source_models/potions/left_arm",
+          "origin": [
+            8,
+            8,
+            8
+          ],
+          "color": 0,
+          "children": [
+            10,
+            11
+          ]
+        },
+        {
+          "name": "monumenta_reborn:item/source_models/potions/right_arm",
+          "origin": [
+            8,
+            8,
+            8
+          ],
+          "color": 0,
+          "children": [
+            12,
+            13
+          ]
+        },
+        {
+          "name": "monumenta_reborn:item/source_models/potions/left_leg",
+          "origin": [
+            8,
+            8,
+            8
+          ],
+          "color": 0,
+          "children": [
+            14,
+            15
+          ]
+        },
+        {
+          "name": "monumenta_reborn:item/source_models/potions/right_leg",
+          "origin": [
+            8,
+            8,
+            8
+          ],
+          "color": 0,
+          "children": [
+            16,
+            17
+          ]
+        }
+      ]
+    }
+  ]
+}

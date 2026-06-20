@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "monumenta_reborn:item/source_models/items/prismatic_enigma_hexed",
+    "textures":  {
+                     "2":  "monumenta_reborn:item/architects_ring/skin/hexed/prismatic_enigma_hexed/prismatic_enigma_hexed_pulling_2"
+                 }
+}

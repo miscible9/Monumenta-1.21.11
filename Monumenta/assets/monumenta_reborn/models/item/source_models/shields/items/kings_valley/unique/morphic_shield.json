@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "monumenta_reborn:item/source_models/shields/bulwark_shield",
+    "textures":  {
+                     "all":  "optifine/cit/kings_valley/unique/shields/morphic_shield/morphic_shield"
+                 }
+}

@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/skin/battle_pass/sketched_bark_of_the_gateway_tree/sketched_bark_of_the_gateway_tree_icon",
+    "layer1": "monumenta_reborn:item/celsian_isles/skin/battle_pass/sketched_bark_of_the_gateway_tree/sketched_bark_of_the_gateway_tree_icon_overlay"
+  }
+}

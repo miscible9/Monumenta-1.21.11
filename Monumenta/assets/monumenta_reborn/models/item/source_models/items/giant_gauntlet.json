@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "monumenta_reborn:item/source_models/gauntlet",
+    "textures":  {
+                     "all":  "optifine/cit/celsian_isles/patron/materials/giant_armor/giant_gauntlet"
+                 }
+}

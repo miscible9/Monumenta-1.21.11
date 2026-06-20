@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:item/celsian_isles/epic/mists_wake/mists_wake_icon",
+    "layer1": "monumenta_reborn:item/celsian_isles/epic/mists_wake/mists_wake_icon_overlay"
+  }
+}

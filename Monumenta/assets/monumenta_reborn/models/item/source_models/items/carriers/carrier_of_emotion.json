@@ -1,0 +1,8 @@
+﻿{
+    "parent":  "minecraft:block/cube_bottom_top",
+    "textures":  {
+                     "side":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/purple/carrier_of_emotion_side",
+                     "bottom":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/purple/carrier_of_emotion_bottom",
+                     "top":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/purple/carrier_of_emotion_top"
+                 }
+}

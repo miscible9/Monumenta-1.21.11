@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/tier3/misc/branch_of_chenmai/branch_of_chenmai_uncast"
+                 }
+}

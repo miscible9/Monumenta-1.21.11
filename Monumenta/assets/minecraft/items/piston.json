@@ -1,0 +1,7 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "minecraft:block/piston"
+              },
+    "oversized_in_gui":  true
+}

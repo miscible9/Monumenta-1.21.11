@@ -1,0 +1,10 @@
+{
+  "format_version": "monumenta_reborn:item/source_models/shields/items/architects_ring/skin/patron/1.21.6",
+  "credit": "monumenta_reborn:item/source_models/shields/items/architects_ring/skin/patron/Made with Blockbench",
+  "parent": "monumenta_reborn:item/source_models/large",
+  "textures": {
+    "particle": "monumenta_reborn:item/architects_ring/skin/patron/marcy_foundational_plate_of_nessi/marcy_foundational_plate_of_nessi",
+    "layer0": "monumenta_reborn:item/architects_ring/skin/patron/marcy_foundational_plate_of_nessi/marcy_foundational_plate_of_nessi"
+  },
+  "display": {}
+}

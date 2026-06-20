@@ -1,0 +1,35 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "The Forge",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/city_guide/forge/forge"
+                                              }
+                                },
+                                {
+                                    "when":  "Elite Room with Upgrade Reward",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/rooms/elite_room_with_upgrade_reward/elite_room_with_upgrade_reward"
+                                              }
+                                },
+                                {
+                                    "when":  "Shadow Slam",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/shadowdancer/shadow_slam/shadow_slam"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:block/anvil"
+                               }
+              },
+    "oversized_in_gui":  true
+}

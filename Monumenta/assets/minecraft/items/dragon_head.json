@@ -1,0 +1,25 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Dethroner",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/gui_block_atlas/monumenta/gui/depths/shadowdancer/dethroner/dethroner"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:special",
+                                   "base":  "minecraft:item/dragon_head",
+                                   "model":  {
+                                                 "type":  "minecraft:head",
+                                                 "kind":  "dragon"
+                                             }
+                               }
+              },
+    "oversized_in_gui":  true
+}

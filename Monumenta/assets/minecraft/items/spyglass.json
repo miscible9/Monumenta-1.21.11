@@ -1,0 +1,53 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Kaleidoscopic Lens",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/kaleidoscopic_lens/kaleidoscopic_lens"
+                                              }
+                                },
+                                {
+                                    "when":  "Refraction",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/depths/prismatic/refraction/refraction"
+                                              }
+                                },
+                                {
+                                    "when":  "Astral",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/gui/dungeon/delve/modifiers/astral"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "cases":  [
+                                                 {
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "minecraft:item/spyglass"
+                                                               },
+                                                     "when":  [
+                                                                  "gui",
+                                                                  "ground",
+                                                                  "fixed",
+                                                                  "on_shelf"
+                                                              ]
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:model",
+                                                    "model":  "minecraft:item/spyglass_in_hand"
+                                                },
+                                   "property":  "minecraft:display_context"
+                               }
+              },
+    "oversized_in_gui":  true
+}

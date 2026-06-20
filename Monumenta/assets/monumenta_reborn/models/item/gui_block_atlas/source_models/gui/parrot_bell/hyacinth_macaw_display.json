@@ -1,0 +1,6 @@
+{
+  "parent": "monumenta_reborn:item/gui_block_atlas/source_models/gui/parrot_bell/display_parrot_base",
+  "textures": {
+    "all": "monumenta_reborn:block/source_models/gui/parrot_bell/parrots/parrot_blue"
+  }
+}

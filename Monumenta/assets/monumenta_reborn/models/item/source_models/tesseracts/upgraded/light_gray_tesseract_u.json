@@ -1,0 +1,10 @@
+﻿{
+    "credit":  "kokyotos is a bitch lol",
+    "parent":  "monumenta_reborn:item/source_models/tesseracts/tesseract_base",
+    "textures":  {
+                     "texture":  "monumenta_reborn:item/optifine/cit/celsian_isles/artifact/upgraded_tesseracts/light_gray/light_gray_tesseract_u",
+                     "inside":  "monumenta_reborn:item/optifine/cit/celsian_isles/artifact/upgraded_tesseracts/light_gray/light_gray_tesseract_inside_u",
+                     "effect":  "monumenta_reborn:item/optifine/cit/celsian_isles/artifact/upgraded_tesseracts/light_gray/light_gray_tesseract_effects_u",
+                     "particle":  "monumenta_reborn:item/optifine/cit/celsian_isles/artifact/upgraded_tesseracts/light_gray/light_gray_tesseract_u"
+                 }
+}

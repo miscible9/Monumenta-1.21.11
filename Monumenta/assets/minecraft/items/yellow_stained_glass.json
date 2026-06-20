@@ -1,0 +1,154 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Tesseract of the Elements",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/yellow_tesseract"
+                                              }
+                                },
+                                {
+                                    "when":  "Tesseract of the Elements (u)",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/upgraded/yellow_tesseract_u"
+                                              }
+                                },
+                                {
+                                    "when":  "Tesseract of the Elements - Configured",
+                                    "model":  {
+                                                  "type":  "minecraft:select",
+                                                  "property":  "monumenta:custom_data",
+                                                  "path":  "display.Lore",
+                                                  "fallback_paths":  [
+                                                                         "plain.display.Lore"
+                                                                     ],
+                                                  "matches":  [
+                                                                  {
+                                                                      "contains":  "Class: Alchemist",
+                                                                      "value":  "Alchemist"
+                                                                  },
+                                                                  {
+                                                                      "contains":  "Class: Cleric",
+                                                                      "value":  "Cleric"
+                                                                  },
+                                                                  {
+                                                                      "contains":  "Class: Mage",
+                                                                      "value":  "Mage"
+                                                                  },
+                                                                  {
+                                                                      "contains":  "Class: Rogue",
+                                                                      "value":  "Rogue"
+                                                                  },
+                                                                  {
+                                                                      "contains":  "Class: Scout",
+                                                                      "value":  "Scout"
+                                                                  },
+                                                                  {
+                                                                      "contains":  "Class: Shaman",
+                                                                      "value":  "Shaman"
+                                                                  },
+                                                                  {
+                                                                      "contains":  "Class: Warlock",
+                                                                      "value":  "Warlock"
+                                                                  },
+                                                                  {
+                                                                      "contains":  "Class: Warrior",
+                                                                      "value":  "Warrior"
+                                                                  },
+                                                                  {
+                                                                      "contains":  "Class: No Class",
+                                                                      "value":  "No Class"
+                                                                  },
+                                                                  {
+                                                                      "contains":  "Class: ???",
+                                                                      "value":  "???"
+                                                                  }
+                                                              ],
+                                                  "cases":  [
+                                                                {
+                                                                    "when":  "Alchemist",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/yellow_tesseract_alchemist"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "Cleric",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/yellow_tesseract_cleric"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "Mage",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/yellow_tesseract_mage"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "Rogue",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/yellow_tesseract_rogue"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "Scout",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/yellow_tesseract_scout"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "Shaman",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/yellow_tesseract_shaman"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "Warlock",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/yellow_tesseract_warlock"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  "Warrior",
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/yellow_tesseract_warrior"
+                                                                              }
+                                                                },
+                                                                {
+                                                                    "when":  [
+                                                                                 "No Class",
+                                                                                 "???",
+                                                                                 "Classless"
+                                                                             ],
+                                                                    "model":  {
+                                                                                  "type":  "minecraft:model",
+                                                                                  "model":  "monumenta_reborn:item/source_models/tesseracts/yellow_tesseract_classless"
+                                                                              }
+                                                                }
+                                                            ],
+                                                  "fallback":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/source_models/tesseracts/yellow_tesseract_classless"
+                                                               }
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:model",
+                                   "model":  "minecraft:block/yellow_stained_glass"
+                               }
+              },
+    "oversized_in_gui":  true
+}

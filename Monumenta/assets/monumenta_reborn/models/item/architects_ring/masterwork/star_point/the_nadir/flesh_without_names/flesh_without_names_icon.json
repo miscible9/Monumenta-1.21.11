@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/star_point/the_nadir/flesh_without_names/flesh_without_names_icon"
+                 }
+}

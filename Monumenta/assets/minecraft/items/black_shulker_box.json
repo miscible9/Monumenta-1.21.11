@@ -1,0 +1,53 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Iridium Injector",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_black"
+                                              }
+                                },
+                                {
+                                    "when":  "Carrier of Emotion",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                                              }
+                                },
+                                {
+                                    "when":  "Remnant of the Rose",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/black/remnant_of_the_rose_black"
+                                              }
+                                },
+                                {
+                                    "when":  "Box of Endless Echoes",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/black/box_of_endless_echoes_black"
+                                              }
+                                },
+                                {
+                                    "when":  "Potion Injector",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_black"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:special",
+                                   "base":  "minecraft:item/black_shulker_box",
+                                   "model":  {
+                                                 "type":  "minecraft:shulker_box",
+                                                 "texture":  "minecraft:shulker_black"
+                                             }
+                               }
+              },
+    "oversized_in_gui":  true
+}

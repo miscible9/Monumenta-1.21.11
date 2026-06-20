@@ -1,0 +1,974 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Alchemist (No Specialization)",
+                                      "value":  "Alchemist (No Specialization)"
+                                  },
+                                  {
+                                      "contains":  "Alchemist (Apothecary)",
+                                      "value":  "Alchemist (Apothecary)"
+                                  },
+                                  {
+                                      "contains":  "Alchemist Class Skills",
+                                      "value":  "Alchemist Class Skills"
+                                  },
+                                  {
+                                      "contains":  "Alchemist (Harbinger)",
+                                      "value":  "Alchemist (Harbinger)"
+                                  },
+                                  {
+                                      "contains":  "Alchemist",
+                                      "value":  "Alchemist"
+                                  },
+                                  {
+                                      "contains":  "Forgeflame Liquor",
+                                      "value":  "Forgeflame Liquor"
+                                  },
+                                  {
+                                      "contains":  "Mountain\u0027s Dew",
+                                      "value":  "Mountain\u0027s Dew"
+                                  },
+                                  {
+                                      "contains":  "Serebrian Godbrew",
+                                      "value":  "Serebrian Godbrew"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Alchemist",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/alchemist"
+                                              }
+                                },
+                                {
+                                    "when":  "Alchemist (Apothecary)",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/apothecary2"
+                                              }
+                                },
+                                {
+                                    "when":  "Alchemist (Harbinger)",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/harbinger2"
+                                              }
+                                },
+                                {
+                                    "when":  "Alchemist (No Specialization)",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/alchemist2"
+                                              }
+                                },
+                                {
+                                    "when":  "Alchemist Class Skills",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/alchemist"
+                                              }
+                                },
+                                {
+                                    "when":  "Forgeflame Liquor",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor"
+                                              }
+                                },
+                                {
+                                    "when":  "Mountain\u0027s Dew",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew"
+                                              }
+                                },
+                                {
+                                    "when":  "Serebrian Godbrew",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Mountain\u0027s Dew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/mountains_dew/mountains_dew"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Forgeflame Liquor",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/forgeflame_liquor/forgeflame_liquor"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Venom of the Broodmother",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/venom_of_the_broodmother/venom_of_the_broodmother"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Bonedust Brew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/rare/celestial_zenith/bonedust_brew"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Breathtaker Draught",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/rare/celestial_zenith/breathtaker_draught"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Distilled Bloodrage",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/rare/celestial_zenith/distilled_bloodrage"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Essence of the Obscure",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/rare/celestial_zenith/essence_of_the_obscure"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Firewater Fuel",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/rare/celestial_zenith/firewater_fuel"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Immovable Libation",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/rare/celestial_zenith/immovable_libation"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Silvertouch Rotgut",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/rare/celestial_zenith/silvertouch_rotgut"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Stardancer Ectoplasm",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/rare/celestial_zenith/stardancer_ectoplasm"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Unquenchable Thirst",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/rare/celestial_zenith/unquenchable_thirst"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Uriddan\u0027s Apology",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/rare/celestial_zenith/uriddans_apology"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Verminkiller",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/rare/celestial_zenith/verminkiller"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Vial of Empty Stars",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/rare/celestial_zenith/vial_of_empty_stars"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Awful Ale",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/awful_ale/awful_ale"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Azure Mixture",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/azure_mixture/azure_mixture"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Bastion of Will",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/bastion_of_will/bastion_of_will"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Bastion\u0027s Brew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/bastions_brew/bastions_brew"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Black Cat Brew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/black_cat_brew/black_cat_brew"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Blackroot Brew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/blackroot_brew/blackroot_brew"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Blaze\u0027s Whiskey",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/blazes_whiskey/blazes_whiskey"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Blue Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/blue_potion/blue_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Blur Brew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/blur_brew/blur_brew"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Bottled Water",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/bottled_water/bottled_water"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Brittle-Ice Brew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/brittle_ice_brew/brittle_ice_brew"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Caramel Mocha",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/caramel_mocha/caramel_mocha"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Charger\u0027s Lager",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/chargers_lager/chargers_lager"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Cheap Beer",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/cheap_beer/cheap_beer"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Cheaper Beer",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/cheaper_beer/cheaper_beer"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Cheapest Beer",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/cheapest_beer/cheapest_beer"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Chillwind Cocktail",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/chillwind_cocktail/chillwind_cocktail"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Colossal Cognac",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/colossal_cognac/colossal_cognac"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Craft Beer",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/craft_beer/craft_beer"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Cream",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/cream/cream"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Creamy Cream",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/cream/creamy_cream"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Crow\u0027s Nest Concoction",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/crows_nest_concoction/crows_nest_concoction"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Dark Roast",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/dark_roast/dark_roast"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Very Dark Roast",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/dark_roast/very_dark_roast"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Darksight Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/darksight_potion/darksight_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Dendweller\u0027s Decoction",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/dendwellers_decoction/dendwellers_decoction"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Dichen Energy Brew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/dichen_energy_brew/dichen_energy_brew"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Dreadful Damassine",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/dreadful_damassine/dreadful_damassine"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Empowered Azure Mixture",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/empowered_azure_mixture/empowered_azure_mixture"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Enderblood",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/enderblood/enderblood"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Enderpox",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/enderpox/enderpox"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Expensive Beer",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/expensive_beer/expensive_beer"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Fever Buster",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/fever_buster/fever_buster"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Fisherman\u0027s Folly",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/fishermans_folly/fishermans_folly"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Fissure Tonic",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/fissure_tonic/fissure_tonic"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Flamekissed Ichor",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/flamekissed_ichor/flamekissed_ichor"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Fresh Salty Swill",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/fresh_salty_swill/fresh_salty_swill"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Frosted Philter",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/frosted_philter/frosted_philter"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Gate\u0027s Ale",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/gates_ale/gates_ale"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Golden Ale",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/golden_ale/golden_ale"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Guard\u0027s Chill",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/guards_chill/guards_chill"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Hangover Cure",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/hangover_cure/hangover_cure"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Health Pot",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/health_pot/health_pot"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Imperial Stout",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/imperial_stout/imperial_stout"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Infernal Izarra",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/infernal_izarra/infernal_izarra"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Less Cheap Beer",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/less_cheap_beer/less_cheap_beer"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Light Roast",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/light_roast/light_roast"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Supreme Light Roast",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/light_roast/supreme_light_roast"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Major Strength Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/major_strength_potion/major_strength_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Major Swiftness Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/major_swiftness_potion/major_swiftness_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Miner\u0027s Brew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/miners_brew/miners_brew"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Minor Darksight Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/minor_darksight_potion/minor_darksight_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Minor Regeneration Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/minor_regeneration_potion/minor_regeneration_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Minor Strength Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/minor_strength_potion/minor_strength_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Minor Swiftness Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/minor_swiftness_potion/minor_swiftness_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Myriad\u0027s Martini",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/myriads_martini/myriads_martini"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Nereid Essence",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/nereid_essence/nereid_essence"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Phantom Brew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/phantom_brew/phantom_brew"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Pinot Grigio Wine",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/pinot_grigio_wine/pinot_grigio_wine"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Pirate\u0027s Brew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/pirates_brew/pirates_brew"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Potion of Agility",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/potion_of_agility/potion_of_agility"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Potion of Masterful Agility",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/potion_of_masterful_agility/potion_of_masterful_agility"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Potion of Might",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/potion_of_might/potion_of_might"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Potion of Warcry",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/potion_of_warcry/potion_of_warcry"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Ragebrew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/ragebrew/ragebrew"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Rakija",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/rakija/rakija"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Red Mushroom Tincture",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/red_mushroom_tincture/red_mushroom_tincture"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Red Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/red_potion/red_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Regeneration Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/regeneration_potion/regeneration_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "River\u0027s Malt",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/rivers_malt/rivers_malt"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Rose Wine",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/rose_wine/rose_wine"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Royalty\u0027s Stout",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/royaltys_stout/royaltys_stout"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Saltwater Pint",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/saltwater_pint/saltwater_pint"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Scoundrel\u0027s Courage",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/scoundrels_courage/scoundrels_courage"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Sea Gills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/sea_gills/sea_gills"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Shade Hunter\u0027s Draught",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/shade_hunters_draught/shade_hunters_draught"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Silvari Holy Bomb",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/silvari_holy_bomb/silvari_holy_bomb"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Spectral Schnapps",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/spectral_schnapps/spectral_schnapps"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Spectre Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/spectre_potion/spectre_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Strength Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/strength_potion/strength_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Strong Dichen Energy Brew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/strong_dichen_energy_brew/strong_dichen_energy_brew"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Strong Potion of Warcry",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/strong_potion_of_warcry/strong_potion_of_warcry"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Sunfish Rum",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/sunfish_rum/sunfish_rum"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Swamp Goo",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/swamp_goo/swamp_goo"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Swiftness Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/swiftness_potion/swiftness_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "The Ex-Wife",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/the_ex_wife/the_ex_wife"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Twisted Tepache",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/twisted_tepache/twisted_tepache"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Viridian Cream",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/viridian_cream/viridian_cream"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Volkamph\u0027s Snake Oil",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/volkamphs_snake_oil/volkamphs_snake_oil"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Water Lily Mixture",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/water_lily_mixture/water_lily_mixture"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Waterwalking Elixir",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/waterwalking_elixir/waterwalking_elixir"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Weak Azure Mixture",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/weak_azure_mixture/weak_azure_mixture"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Wolfswood\u0027s Fury",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/wolfswoods_fury/wolfswoods_fury"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Wolfswood\u0027s Rage",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/wolfswoods_rage/wolfswoods_rage"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Worker\u0027s Pale Ale",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/workers_pale_ale/workers_pale_ale"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Yellow Potion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/yellow_potion/yellow_potion"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Zinfandel Wine",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/potions/zinfandel_wine/zinfandel_wine"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Alchemist",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/alchemist"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Alchemist Class Skills",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/alchemist"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Alchemist (No Specialization)",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/alchemist2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Alchemist (Apothecary)",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/apothecary2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Alchemist (Harbinger)",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/harbinger2"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Serebrian Godbrew",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/serebrian_godbrew/serebrian_godbrew"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:select",
+                                                    "property":  "monumenta:custom_data",
+                                                    "path":  "Gui.texture",
+                                                    "cases":  [
+                                                                  {
+                                                                      "when":  "trigger_detail_hold_potion_false",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_potion_false"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "trigger_detail_hold_potion_true",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_potion_true"
+                                                                                }
+                                                                  },
+                                                                  {
+                                                                      "when":  "Soul Rend",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/warlock/skills/soul_rend"
+                                                                                }
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:model",
+                                                                     "model":  "monumenta_reborn:item/fallback/potion",
+                                                                     "tints":  [
+                                                                                   {
+                                                                                       "type":  "minecraft:potion",
+                                                                                       "default":  -13083194
+                                                                                   }
+                                                                               ]
+                                                                 }
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

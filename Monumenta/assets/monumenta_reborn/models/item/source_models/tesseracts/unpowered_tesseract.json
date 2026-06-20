@@ -1,0 +1,10 @@
+﻿{
+    "credit":  "i cant come up with something unique here",
+    "parent":  "monumenta_reborn:item/source_models/tesseracts/tesseract_base",
+    "textures":  {
+                     "texture":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/unpowered/unpowered_tesseract",
+                     "inside":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/unpowered/unpowered_tesseract_inside",
+                     "effect":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/blank_effects",
+                     "particle":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/unpowered/unpowered_tesseract"
+                 }
+}

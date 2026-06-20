@@ -1,0 +1,84 @@
+﻿{
+    "credit":  "Made with Blockbench",
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/charm/cleric/rare/emerald_lens/emerald_lens"
+                 },
+    "display":  {
+                    "thirdperson_righthand":  {
+                                                  "rotation":  [
+                                                                   65,
+                                                                   180,
+                                                                   0
+                                                               ],
+                                                  "translation":  [
+                                                                      0,
+                                                                      -2.75,
+                                                                      -2.75
+                                                                  ],
+                                                  "scale":  [
+                                                                0.55,
+                                                                0.55,
+                                                                0.55
+                                                            ]
+                                              },
+                    "thirdperson_lefthand":  {
+                                                 "rotation":  [
+                                                                  65,
+                                                                  180,
+                                                                  0
+                                                              ],
+                                                 "translation":  [
+                                                                     0,
+                                                                     -2.75,
+                                                                     -2.75
+                                                                 ],
+                                                 "scale":  [
+                                                               0.55,
+                                                               0.55,
+                                                               0.55
+                                                           ]
+                                             },
+                    "firstperson_righthand":  {
+                                                  "rotation":  [
+                                                                   0,
+                                                                   90,
+                                                                   5
+                                                               ],
+                                                  "translation":  [
+                                                                      1.5,
+                                                                      2,
+                                                                      1.25
+                                                                  ],
+                                                  "scale":  [
+                                                                0.68,
+                                                                0.68,
+                                                                0.68
+                                                            ]
+                                              },
+                    "firstperson_lefthand":  {
+                                                 "rotation":  [
+                                                                  0,
+                                                                  -90,
+                                                                  -5
+                                                              ],
+                                                 "translation":  [
+                                                                     1.5,
+                                                                     2,
+                                                                     1
+                                                                 ],
+                                                 "scale":  [
+                                                               0.68,
+                                                               0.68,
+                                                               0.68
+                                                           ]
+                                             },
+                    "head":  {
+                                 "translation":  [
+                                                     0,
+                                                     -13.25,
+                                                     -4.5
+                                                 ]
+                             }
+                }
+}

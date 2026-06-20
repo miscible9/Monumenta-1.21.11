@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/hexfall/greaves_of_sunken_faith/greaves_of_sunken_faith_icon"
+                 }
+}

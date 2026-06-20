@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/overworld/coral_carapace/coral_carapace_icon",
+                     "layer1":  "monumenta_reborn:item/architects_ring/masterwork/overworld/coral_carapace/coral_carapace_icon_overlay"
+                 }
+}

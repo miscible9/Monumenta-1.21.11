@@ -1,0 +1,7 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/star_point/chittering_gutters/vilepriest_garment/vilepriest_garments_icon",
+                     "layer1":  "monumenta_reborn:item/architects_ring/masterwork/star_point/chittering_gutters/vilepriest_garment/vilepriest_garments_icon_overlay"
+                 }
+}

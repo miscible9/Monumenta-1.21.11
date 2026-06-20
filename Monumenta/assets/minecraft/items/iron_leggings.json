@@ -1,0 +1,160 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "minecraft:component",
+                  "component":  "minecraft:custom_name",
+                  "cases":  [
+                                {
+                                    "when":  "Belt of the Tyrant",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/sanguine_halls/belt_of_the_tyrant/belt_of_the_tyrant_icon"
+                                              }
+                                },
+                                {
+                                    "when":  "Greaves of Sunken Faith",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/hexfall/greaves_of_sunken_faith/greaves_of_sunken_faith_icon"
+                                              }
+                                },
+                                {
+                                    "when":  "Reforged Greaves",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/reforged_greaves/reforged_greaves_icon"
+                                              }
+                                },
+                                {
+                                    "when":  "Pelias\u0027 Greaves",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/doomed_encampment/pelias_greaves/pelias_greaves_icon"
+                                              }
+                                },
+                                {
+                                    "when":  "Circuit Breaker",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/portal/circuit_breaker/circuit_breaker_icon"
+                                              }
+                                },
+                                {
+                                    "when":  "Immortal Flame",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/immortal_flame/immortal_flame_icon"
+                                              }
+                                },
+                                {
+                                    "when":  "Dignified Greaves",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/bewitched_dominion/dignified_greaves/dignified_greaves_icon"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "monumenta:custom_data",
+                                   "path":  "Monumenta.Invisible",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "1",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/leggings_invisible_icon_overlay"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:select",
+                                                    "cases":  [
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/iron_leggings_quartz_trim"
+                                                                                },
+                                                                      "when":  "minecraft:quartz"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/iron_leggings_iron_trim"
+                                                                                },
+                                                                      "when":  "minecraft:iron"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/iron_leggings_netherite_trim"
+                                                                                },
+                                                                      "when":  "minecraft:netherite"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/iron_leggings_redstone_trim"
+                                                                                },
+                                                                      "when":  "minecraft:redstone"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/iron_leggings_copper_trim"
+                                                                                },
+                                                                      "when":  "minecraft:copper"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/iron_leggings_gold_trim"
+                                                                                },
+                                                                      "when":  "minecraft:gold"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/iron_leggings_emerald_trim"
+                                                                                },
+                                                                      "when":  "minecraft:emerald"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/iron_leggings_diamond_trim"
+                                                                                },
+                                                                      "when":  "minecraft:diamond"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/iron_leggings_lapis_trim"
+                                                                                },
+                                                                      "when":  "minecraft:lapis"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/iron_leggings_amethyst_trim"
+                                                                                },
+                                                                      "when":  "minecraft:amethyst"
+                                                                  },
+                                                                  {
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/iron_leggings_resin_trim"
+                                                                                },
+                                                                      "when":  "minecraft:resin"
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:model",
+                                                                     "model":  "minecraft:item/iron_leggings"
+                                                                 },
+                                                    "property":  "minecraft:trim_material"
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

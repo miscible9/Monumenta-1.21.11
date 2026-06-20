@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "monumenta_reborn:item/source_models/items/worldshapers_loom/worldshapers_loom_base",
+    "textures":  {
+                     "texture":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
+                 }
+}

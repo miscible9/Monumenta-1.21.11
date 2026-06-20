@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/submerged_citadel/the_cascades_ignorance/the_cascades_ignorance_icon"
+                 }
+}

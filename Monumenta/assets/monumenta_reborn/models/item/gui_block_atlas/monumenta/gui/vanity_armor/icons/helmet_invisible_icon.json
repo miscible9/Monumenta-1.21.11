@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "monumenta_reborn:block/monumenta/gui/vanity_armor/icons/helmet_invisible_icon",
+    "layer1": "monumenta_reborn:block/monumenta/gui/vanity_armor/icons/helmet_invisible_icon_overlay"
+  }
+}

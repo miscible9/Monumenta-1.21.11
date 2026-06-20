@@ -1,0 +1,255 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Ixume\u0027s Hunt",
+                                      "value":  "Ixume\u0027s Hunt"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Ixume\u0027s Hunt",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/kings_valley/epic/delves/ixumes_hunt/ixumes_hunt_icon"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Aradian Secrecy",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/aradian_secrecy/aradian_secrecy_icon"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Striking Torrent",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/striking_torrent/striking_torrent_icon"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Lamellic Delusion",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/godspore/lamellic_delusion/lamellic_delusion_icon"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Vilepriest Garments",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/chittering_gutters/vilepriest_garment/vilepriest_garments_icon"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Protomartyr Remains",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/the_nadir/protomartyr_remains/protomartyr_remains_icon"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Laboratory Apron",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/amanita_colony/laboratory_apron/laboratory_apron_icon"
+                                                               }
+                                                 },
+                                                 {
+                                                     "when":  "Ixume\u0027s Hunt",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/ixumes_hunt/ixumes_hunt_icon"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:select",
+                                                    "property":  "monumenta:custom_data",
+                                                    "path":  "Monumenta.Invisible",
+                                                    "cases":  [
+                                                                  {
+                                                                      "when":  "1",
+                                                                      "model":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/leggings_invisible_icon"
+                                                                                }
+                                                                  }
+                                                              ],
+                                                    "fallback":  {
+                                                                     "type":  "minecraft:select",
+                                                                     "cases":  [
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_leggings_quartz_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:quartz"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_leggings_iron_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:iron"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_leggings_netherite_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:netherite"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_leggings_redstone_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:redstone"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_leggings_copper_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:copper"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_leggings_gold_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:gold"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_leggings_emerald_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:emerald"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_leggings_diamond_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:diamond"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_leggings_lapis_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:lapis"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_leggings_amethyst_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:amethyst"
+                                                                                   },
+                                                                                   {
+                                                                                       "model":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/leather_leggings_resin_trim",
+                                                                                                     "tints":  [
+                                                                                                                   {
+                                                                                                                       "type":  "minecraft:dye",
+                                                                                                                       "default":  -6265536
+                                                                                                                   }
+                                                                                                               ]
+                                                                                                 },
+                                                                                       "when":  "minecraft:resin"
+                                                                                   }
+                                                                               ],
+                                                                     "fallback":  {
+                                                                                      "type":  "minecraft:model",
+                                                                                      "model":  "minecraft:item/leather_leggings",
+                                                                                      "tints":  [
+                                                                                                    {
+                                                                                                        "type":  "minecraft:dye",
+                                                                                                        "default":  -6265536
+                                                                                                    }
+                                                                                                ]
+                                                                                  },
+                                                                     "property":  "minecraft:trim_material"
+                                                                 }
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

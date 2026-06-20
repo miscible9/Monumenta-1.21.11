@@ -1,0 +1,10 @@
+﻿{
+    "credit":  "is czanil a furry",
+    "parent":  "monumenta_reborn:item/source_models/tesseracts/tesseract_base",
+    "textures":  {
+                     "texture":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/orange/orange_tesseract",
+                     "inside":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/orange/orange_tesseract_inside",
+                     "effect":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/blank_effects",
+                     "particle":  "monumenta_reborn:item/optifine/cit/celsian_isles/unique/tesseracts/orange/orange_tesseract"
+                 }
+}

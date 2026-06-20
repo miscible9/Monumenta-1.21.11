@@ -1,0 +1,48 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:select",
+                  "property":  "monumenta:custom_data",
+                  "path":  "plain.display.Name",
+                  "fallback_paths":  [
+                                         "display.Name"
+                                     ],
+                  "matches":  [
+                                  {
+                                      "contains":  "Esoteric Enhancements",
+                                      "value":  "Esoteric Enhancements"
+                                  }
+                              ],
+                  "cases":  [
+                                {
+                                    "when":  "Esoteric Enhancements",
+                                    "model":  {
+                                                  "type":  "minecraft:model",
+                                                  "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/skills/esoteric_enhancements"
+                                              }
+                                }
+                            ],
+                  "fallback":  {
+                                   "type":  "minecraft:select",
+                                   "property":  "minecraft:component",
+                                   "component":  "minecraft:custom_name",
+                                   "cases":  [
+                                                 {
+                                                     "when":  "Esoteric Enhancements",
+                                                     "model":  {
+                                                                   "type":  "minecraft:model",
+                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/alchemist/skills/esoteric_enhancements"
+                                                               }
+                                                 }
+                                             ],
+                                   "fallback":  {
+                                                    "type":  "minecraft:special",
+                                                    "base":  "minecraft:item/template_skull",
+                                                    "model":  {
+                                                                  "type":  "minecraft:head",
+                                                                  "kind":  "creeper"
+                                                              }
+                                                }
+                               }
+              },
+    "oversized_in_gui":  true
+}

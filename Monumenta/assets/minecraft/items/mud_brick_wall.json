@@ -1,0 +1,7 @@
+﻿{
+    "model":  {
+                  "type":  "minecraft:model",
+                  "model":  "minecraft:block/mud_brick_wall"
+              },
+    "oversized_in_gui":  true
+}

@@ -1,0 +1,6 @@
+﻿{
+    "parent":  "minecraft:item/generated",
+    "textures":  {
+                     "layer0":  "monumenta_reborn:item/architects_ring/charm/alchemist/rare/teliko_theama/teliko_theama"
+                 }
+}
