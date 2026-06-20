@@ -6,7 +6,8 @@
                      ],
     "textures":  {
                      "1":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector",
-                     "layer0":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector"
+                     "layer0":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector",
+                     "particle":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector"
                  },
     "elements":  [
                      {

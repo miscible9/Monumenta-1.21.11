@@ -8,29 +8,41 @@
                                     "when":  "7fa51014-8fbb-4c23-8615-179892652238",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Gladiolus",
-                                                                      "value":  "Gladiolus"
-                                                                  }
-                                                              ],
-                                                  "cases":  [
-                                                                {
-                                                                    "when":  "Gladiolus",
-                                                                    "model":  {
-                                                                                  "type":  "minecraft:model",
-                                                                                  "model":  "monumenta_reborn:item/kings_valley/skin/patron/alychemists_gladiolus/alychemists_gladiolus"
-                                                                              }
-                                                                }
-                                                            ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
+                                                  "cases":  {
+                                                                "when":  "Gladiolus",
+                                                                "model":  {
+                                                                              "type":  "minecraft:model",
+                                                                              "model":  "monumenta_reborn:item/kings_valley/skin/patron/alychemists_gladiolus/alychemists_gladiolus"
+                                                                          }
+                                                            },
                                                   "fallback":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "minecraft:item/azure_bluet"
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Gladiolus",
+                                                                                       "value":  "Gladiolus"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Gladiolus",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/kings_valley/skin/patron/alychemists_gladiolus/alychemists_gladiolus"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/azure_bluet"
+                                                                                }
                                                                }
                                               }
                                 }

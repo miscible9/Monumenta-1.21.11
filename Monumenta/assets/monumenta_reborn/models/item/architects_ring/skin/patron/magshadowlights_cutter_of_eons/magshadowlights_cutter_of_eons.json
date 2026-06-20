@@ -6,7 +6,9 @@
                      ],
     "textures":  {
                      "all":  "monumenta_reborn:item/architects_ring/skin/patron/magshadowlights_cutter_of_eons/magshadowlights_cutter_of_eons",
-                     "layer0":  "monumenta_reborn:item/architects_ring/skin/patron/magshadowlights_cutter_of_eons/magshadowlights_cutter_of_eons"
+                     "layer0":  "monumenta_reborn:item/architects_ring/skin/patron/magshadowlights_cutter_of_eons/magshadowlights_cutter_of_eons",
+                     "missing":  "monumenta_reborn:item/source_models/misc/empty",
+                     "particle":  "monumenta_reborn:item/architects_ring/skin/patron/magshadowlights_cutter_of_eons/magshadowlights_cutter_of_eons"
                  },
     "elements":  [
                      {

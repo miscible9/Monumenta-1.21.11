@@ -5,7 +5,8 @@
                          8
                      ],
     "textures":  {
-                     "7":  "monumenta_reborn:item/architects_ring/skin/patron/suscatha_forgeflame_liquor/suscatha_forgeflame_liquor"
+                     "7":  "monumenta_reborn:item/architects_ring/skin/patron/suscatha_forgeflame_liquor/suscatha_forgeflame_liquor",
+                     "particle":  "monumenta_reborn:item/architects_ring/skin/patron/suscatha_forgeflame_liquor/suscatha_forgeflame_liquor"
                  },
     "elements":  [
                      {

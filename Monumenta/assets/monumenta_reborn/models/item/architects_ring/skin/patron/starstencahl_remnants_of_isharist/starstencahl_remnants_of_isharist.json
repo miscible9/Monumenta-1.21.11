@@ -5,7 +5,8 @@
                          64
                      ],
     "textures":  {
-                     "all":  "monumenta_reborn:item/architects_ring/skin/patron/starstencahl_remnants_of_isharist/starstencahl_remnants_of_isharist"
+                     "all":  "monumenta_reborn:item/architects_ring/skin/patron/starstencahl_remnants_of_isharist/starstencahl_remnants_of_isharist",
+                     "particle":  "monumenta_reborn:item/architects_ring/skin/patron/starstencahl_remnants_of_isharist/starstencahl_remnants_of_isharist"
                  },
     "elements":  [
                      {

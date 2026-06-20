@@ -8,17 +8,8 @@
                                     "when":  "4e465a68-b4d2-45b8-ad42-460a653cfa1b",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Epoch Hammer",
-                                                                      "value":  "Epoch Hammer"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Epoch Hammer",
@@ -37,95 +28,41 @@
                                                                                       ],
                                                                    "matches":  [
                                                                                    {
-                                                                                       "contains":  "Frost Giant\u0027s Crusher",
-                                                                                       "value":  "Frost Giant\u0027s Crusher"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Fleshbreaker",
-                                                                                       "value":  "Fleshbreaker"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "King\u0027s Dolabra",
-                                                                                       "value":  "King\u0027s Dolabra"
+                                                                                       "contains":  "Epoch Hammer",
+                                                                                       "value":  "Epoch Hammer"
                                                                                    }
                                                                                ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "Frost Giant\u0027s Crusher",
+                                                                                     "when":  "Epoch Hammer",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_crusher/frost_giant_crusher"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Fleshbreaker",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/delves/fleshbreaker/fleshbreaker"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "King\u0027s Dolabra",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/kings_dolabra/kings_dolabra_axe"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/cyanoix_epoch_hammer/cyanoix_epoch_hammer"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
                                                                                     "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "plain.display.Name",
+                                                                                    "fallback_paths":  [
+                                                                                                           "display.Name"
+                                                                                                       ],
+                                                                                    "matches":  [
+                                                                                                    {
+                                                                                                        "contains":  "Frost Giant\u0027s Crusher",
+                                                                                                        "value":  "Frost Giant\u0027s Crusher"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Fleshbreaker",
+                                                                                                        "value":  "Fleshbreaker"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "King\u0027s Dolabra",
+                                                                                                        "value":  "King\u0027s Dolabra"
+                                                                                                    }
+                                                                                                ],
                                                                                     "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Wrench of the Perfect Atrium",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/wrench_of_the_perfect_atrium/wrench_of_the_perfect_atrium"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "The Knucklebones",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/hexfall/the_knucklebones/the_knucklebones"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Tactician\u0027s Axe",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/tacticians_axe/tacticians_axe"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Shroombane",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/shroombane/shroombane"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Epoch Hammer",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/locum_vernantia/epoch_hammer/epoch_hammer"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Aspect of the Axe",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_axe/aspect_of_the_axe"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Mega Hammer",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/mega_hammer/mega_hammer"
-                                                                                                                }
-                                                                                                  },
                                                                                                   {
                                                                                                       "when":  "Frost Giant\u0027s Crusher",
                                                                                                       "model":  {
@@ -150,34 +87,111 @@
                                                                                               ],
                                                                                     "fallback":  {
                                                                                                      "type":  "minecraft:select",
-                                                                                                     "property":  "monumenta:custom_data",
-                                                                                                     "path":  "Gui.texture",
+                                                                                                     "property":  "minecraft:component",
+                                                                                                     "component":  "minecraft:custom_name",
                                                                                                      "cases":  [
                                                                                                                    {
-                                                                                                                       "when":  "trigger_detail_hold_axe_false",
+                                                                                                                       "when":  "Wrench of the Perfect Atrium",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_axe_false"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/wrench_of_the_perfect_atrium/wrench_of_the_perfect_atrium"
                                                                                                                                  }
                                                                                                                    },
                                                                                                                    {
-                                                                                                                       "when":  "trigger_detail_hold_axe_true",
+                                                                                                                       "when":  "The Knucklebones",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_axe_true"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/hexfall/the_knucklebones/the_knucklebones"
                                                                                                                                  }
                                                                                                                    },
                                                                                                                    {
-                                                                                                                       "when":  "Challenge",
+                                                                                                                       "when":  "Tactician\u0027s Axe",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/challenge"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/tacticians_axe/tacticians_axe"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Shroombane",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/shroombane/shroombane"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Epoch Hammer",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/locum_vernantia/epoch_hammer/epoch_hammer"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Aspect of the Axe",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_axe/aspect_of_the_axe"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Mega Hammer",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/mega_hammer/mega_hammer"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Frost Giant\u0027s Crusher",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_crusher/frost_giant_crusher"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Fleshbreaker",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/celsian_isles/epic/delves/fleshbreaker/fleshbreaker"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "King\u0027s Dolabra",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/kings_valley/epic/kings_dolabra/kings_dolabra_axe"
                                                                                                                                  }
                                                                                                                    }
                                                                                                                ],
                                                                                                      "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/iron_axe"
+                                                                                                                      "type":  "minecraft:select",
+                                                                                                                      "property":  "monumenta:custom_data",
+                                                                                                                      "path":  "Gui.texture",
+                                                                                                                      "cases":  [
+                                                                                                                                    {
+                                                                                                                                        "when":  "trigger_detail_hold_axe_false",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_axe_false"
+                                                                                                                                                  }
+                                                                                                                                    },
+                                                                                                                                    {
+                                                                                                                                        "when":  "trigger_detail_hold_axe_true",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_axe_true"
+                                                                                                                                                  }
+                                                                                                                                    },
+                                                                                                                                    {
+                                                                                                                                        "when":  "Challenge",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/challenge"
+                                                                                                                                                  }
+                                                                                                                                    }
+                                                                                                                                ],
+                                                                                                                      "fallback":  {
+                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                       "model":  "minecraft:item/iron_axe"
+                                                                                                                                   }
                                                                                                                   }
                                                                                                  }
                                                                                 }
@@ -188,17 +202,8 @@
                                     "when":  "1cab3cbf-f557-44f2-b55c-e754adf59354",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Epoch Hammer",
-                                                                      "value":  "Epoch Hammer"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Epoch Hammer",
@@ -217,95 +222,41 @@
                                                                                       ],
                                                                    "matches":  [
                                                                                    {
-                                                                                       "contains":  "Frost Giant\u0027s Crusher",
-                                                                                       "value":  "Frost Giant\u0027s Crusher"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Fleshbreaker",
-                                                                                       "value":  "Fleshbreaker"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "King\u0027s Dolabra",
-                                                                                       "value":  "King\u0027s Dolabra"
+                                                                                       "contains":  "Epoch Hammer",
+                                                                                       "value":  "Epoch Hammer"
                                                                                    }
                                                                                ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "Frost Giant\u0027s Crusher",
+                                                                                     "when":  "Epoch Hammer",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_crusher/frost_giant_crusher"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Fleshbreaker",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/delves/fleshbreaker/fleshbreaker"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "King\u0027s Dolabra",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/kings_dolabra/kings_dolabra_axe"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/nebz_epoch_hammer/nebz_epoch_hammer"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
                                                                                     "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "plain.display.Name",
+                                                                                    "fallback_paths":  [
+                                                                                                           "display.Name"
+                                                                                                       ],
+                                                                                    "matches":  [
+                                                                                                    {
+                                                                                                        "contains":  "Frost Giant\u0027s Crusher",
+                                                                                                        "value":  "Frost Giant\u0027s Crusher"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Fleshbreaker",
+                                                                                                        "value":  "Fleshbreaker"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "King\u0027s Dolabra",
+                                                                                                        "value":  "King\u0027s Dolabra"
+                                                                                                    }
+                                                                                                ],
                                                                                     "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Wrench of the Perfect Atrium",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/wrench_of_the_perfect_atrium/wrench_of_the_perfect_atrium"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "The Knucklebones",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/hexfall/the_knucklebones/the_knucklebones"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Tactician\u0027s Axe",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/tacticians_axe/tacticians_axe"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Shroombane",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/shroombane/shroombane"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Epoch Hammer",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/locum_vernantia/epoch_hammer/epoch_hammer"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Aspect of the Axe",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_axe/aspect_of_the_axe"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Mega Hammer",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/mega_hammer/mega_hammer"
-                                                                                                                }
-                                                                                                  },
                                                                                                   {
                                                                                                       "when":  "Frost Giant\u0027s Crusher",
                                                                                                       "model":  {
@@ -330,34 +281,111 @@
                                                                                               ],
                                                                                     "fallback":  {
                                                                                                      "type":  "minecraft:select",
-                                                                                                     "property":  "monumenta:custom_data",
-                                                                                                     "path":  "Gui.texture",
+                                                                                                     "property":  "minecraft:component",
+                                                                                                     "component":  "minecraft:custom_name",
                                                                                                      "cases":  [
                                                                                                                    {
-                                                                                                                       "when":  "trigger_detail_hold_axe_false",
+                                                                                                                       "when":  "Wrench of the Perfect Atrium",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_axe_false"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/brown/wrench_of_the_perfect_atrium/wrench_of_the_perfect_atrium"
                                                                                                                                  }
                                                                                                                    },
                                                                                                                    {
-                                                                                                                       "when":  "trigger_detail_hold_axe_true",
+                                                                                                                       "when":  "The Knucklebones",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_axe_true"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/hexfall/the_knucklebones/the_knucklebones"
                                                                                                                                  }
                                                                                                                    },
                                                                                                                    {
-                                                                                                                       "when":  "Challenge",
+                                                                                                                       "when":  "Tactician\u0027s Axe",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/challenge"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/masqueraders_ruin/tacticians_axe/tacticians_axe"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Shroombane",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/shroombane/shroombane"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Epoch Hammer",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/wolfswood/locum_vernantia/epoch_hammer/epoch_hammer"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Aspect of the Axe",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/depths/aspects/aspect_of_the_axe/aspect_of_the_axe"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Mega Hammer",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/depths/celestial_gifts/mega_hammer/mega_hammer"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Frost Giant\u0027s Crusher",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/celsian_isles/epic/boss/frost_giants_crusher/frost_giant_crusher"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Fleshbreaker",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/celsian_isles/epic/delves/fleshbreaker/fleshbreaker"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "King\u0027s Dolabra",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/kings_valley/epic/kings_dolabra/kings_dolabra_axe"
                                                                                                                                  }
                                                                                                                    }
                                                                                                                ],
                                                                                                      "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/iron_axe"
+                                                                                                                      "type":  "minecraft:select",
+                                                                                                                      "property":  "monumenta:custom_data",
+                                                                                                                      "path":  "Gui.texture",
+                                                                                                                      "cases":  [
+                                                                                                                                    {
+                                                                                                                                        "when":  "trigger_detail_hold_axe_false",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_axe_false"
+                                                                                                                                                  }
+                                                                                                                                    },
+                                                                                                                                    {
+                                                                                                                                        "when":  "trigger_detail_hold_axe_true",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_hold_axe_true"
+                                                                                                                                                  }
+                                                                                                                                    },
+                                                                                                                                    {
+                                                                                                                                        "when":  "Challenge",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/challenge"
+                                                                                                                                                  }
+                                                                                                                                    }
+                                                                                                                                ],
+                                                                                                                      "fallback":  {
+                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                       "model":  "minecraft:item/iron_axe"
+                                                                                                                                   }
                                                                                                                   }
                                                                                                  }
                                                                                 }

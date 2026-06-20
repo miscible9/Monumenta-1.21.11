@@ -8,17 +8,8 @@
                                     "when":  "a690d23d-1551-43d6-9896-e82ac9bac3bb",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Abisso Ancestrale",
-                                                                      "value":  "Abisso Ancestrale"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Abisso Ancestrale",
@@ -37,138 +28,49 @@
                                                                                       ],
                                                                    "matches":  [
                                                                                    {
-                                                                                       "contains":  "Rogue (No Specialization)",
-                                                                                       "value":  "Rogue (No Specialization)"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue Class Skills",
-                                                                                       "value":  "Rogue Class Skills"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue (Swordsage)",
-                                                                                       "value":  "Rogue (Swordsage)"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue (Assassin)",
-                                                                                       "value":  "Rogue (Assassin)"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue",
-                                                                                       "value":  "Rogue"
+                                                                                       "contains":  "Abisso Ancestrale",
+                                                                                       "value":  "Abisso Ancestrale"
                                                                                    }
                                                                                ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "Rogue",
+                                                                                     "when":  "Abisso Ancestrale",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue (Assassin)",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue (No Specialization)",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue2"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue (Swordsage)",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage2"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue Class Skills",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/melancholiy_abisso_ancestrale/melancholiy_abisso_ancestrale"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
                                                                                     "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "plain.display.Name",
+                                                                                    "fallback_paths":  [
+                                                                                                           "display.Name"
+                                                                                                       ],
+                                                                                    "matches":  [
+                                                                                                    {
+                                                                                                        "contains":  "Rogue (No Specialization)",
+                                                                                                        "value":  "Rogue (No Specialization)"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue Class Skills",
+                                                                                                        "value":  "Rogue Class Skills"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue (Swordsage)",
+                                                                                                        "value":  "Rogue (Swordsage)"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue (Assassin)",
+                                                                                                        "value":  "Rogue (Assassin)"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue",
+                                                                                                        "value":  "Rogue"
+                                                                                                    }
+                                                                                                ],
                                                                                     "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Holy Vitriol",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/holy_vitriol/holy_vitriol"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Vacant Dagger",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/vacant_dagger/vacant_dagger"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Wolfswood\u0027s Reach",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/wolfswoods_reach/wolfswoods_reach"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Scoundrel\u0027s Appendage",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/celestial_zenith/scoundrels_appendage/scoundrels_appendage"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Fading Horizon",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/fading_horizon/fading_horizon"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Hollow Gladius",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/doomed_encampment/hollow_gladius/hollow_gladius"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Abisso Ancestrale",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/abisso_ancestrale/abisso_ancestrale"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Hungering Moonbeams",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/constellation_tower/hungering_moonbeams/hungering_moonbeams"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Brutalize",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/brutalize/brutalize"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Rogue (Assassin)",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
-                                                                                                                }
-                                                                                                  },
                                                                                                   {
                                                                                                       "when":  "Rogue",
                                                                                                       "model":  {
@@ -177,10 +79,10 @@
                                                                                                                 }
                                                                                                   },
                                                                                                   {
-                                                                                                      "when":  "Rogue Class Skills",
+                                                                                                      "when":  "Rogue (Assassin)",
                                                                                                       "model":  {
                                                                                                                     "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
                                                                                                                 }
                                                                                                   },
                                                                                                   {
@@ -196,31 +98,143 @@
                                                                                                                     "type":  "minecraft:model",
                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage2"
                                                                                                                 }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Rogue Class Skills",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                }
                                                                                                   }
                                                                                               ],
                                                                                     "fallback":  {
                                                                                                      "type":  "minecraft:select",
-                                                                                                     "property":  "monumenta:custom_data",
-                                                                                                     "path":  "Gui.texture",
+                                                                                                     "property":  "minecraft:component",
+                                                                                                     "component":  "minecraft:custom_name",
                                                                                                      "cases":  [
                                                                                                                    {
-                                                                                                                       "when":  "Swift Cuts",
+                                                                                                                       "when":  "Holy Vitriol",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/swift_cuts"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/holy_vitriol/holy_vitriol"
                                                                                                                                  }
                                                                                                                    },
                                                                                                                    {
-                                                                                                                       "when":  "Weapon Mastery",
+                                                                                                                       "when":  "Vacant Dagger",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/weapon_mastery"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/vacant_dagger/vacant_dagger"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Wolfswood\u0027s Reach",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/wolfswoods_reach/wolfswoods_reach"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Scoundrel\u0027s Appendage",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/celestial_zenith/scoundrels_appendage/scoundrels_appendage"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Fading Horizon",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/fading_horizon/fading_horizon"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Hollow Gladius",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/doomed_encampment/hollow_gladius/hollow_gladius"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Abisso Ancestrale",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/abisso_ancestrale/abisso_ancestrale"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Hungering Moonbeams",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/constellation_tower/hungering_moonbeams/hungering_moonbeams"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Brutalize",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/brutalize/brutalize"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue (Assassin)",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue Class Skills",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue (No Specialization)",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue2"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue (Swordsage)",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage2"
                                                                                                                                  }
                                                                                                                    }
                                                                                                                ],
                                                                                                      "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/stone_sword"
+                                                                                                                      "type":  "minecraft:select",
+                                                                                                                      "property":  "monumenta:custom_data",
+                                                                                                                      "path":  "Gui.texture",
+                                                                                                                      "cases":  [
+                                                                                                                                    {
+                                                                                                                                        "when":  "Swift Cuts",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/swift_cuts"
+                                                                                                                                                  }
+                                                                                                                                    },
+                                                                                                                                    {
+                                                                                                                                        "when":  "Weapon Mastery",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/weapon_mastery"
+                                                                                                                                                  }
+                                                                                                                                    }
+                                                                                                                                ],
+                                                                                                                      "fallback":  {
+                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                       "model":  "minecraft:item/stone_sword"
+                                                                                                                                   }
                                                                                                                   }
                                                                                                  }
                                                                                 }
@@ -231,17 +245,8 @@
                                     "when":  "dc5f8802-eeab-43fc-86ea-39b850ea4e84",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Abisso Ancestrale",
-                                                                      "value":  "Abisso Ancestrale"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Abisso Ancestrale",
@@ -260,138 +265,49 @@
                                                                                       ],
                                                                    "matches":  [
                                                                                    {
-                                                                                       "contains":  "Rogue (No Specialization)",
-                                                                                       "value":  "Rogue (No Specialization)"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue Class Skills",
-                                                                                       "value":  "Rogue Class Skills"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue (Swordsage)",
-                                                                                       "value":  "Rogue (Swordsage)"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue (Assassin)",
-                                                                                       "value":  "Rogue (Assassin)"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue",
-                                                                                       "value":  "Rogue"
+                                                                                       "contains":  "Abisso Ancestrale",
+                                                                                       "value":  "Abisso Ancestrale"
                                                                                    }
                                                                                ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "Rogue",
+                                                                                     "when":  "Abisso Ancestrale",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue (Assassin)",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue (No Specialization)",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue2"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue (Swordsage)",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage2"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue Class Skills",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/slyyams_abisso_ancestrale/slyyam_abisso_ancestrale"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
                                                                                     "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "plain.display.Name",
+                                                                                    "fallback_paths":  [
+                                                                                                           "display.Name"
+                                                                                                       ],
+                                                                                    "matches":  [
+                                                                                                    {
+                                                                                                        "contains":  "Rogue (No Specialization)",
+                                                                                                        "value":  "Rogue (No Specialization)"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue Class Skills",
+                                                                                                        "value":  "Rogue Class Skills"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue (Swordsage)",
+                                                                                                        "value":  "Rogue (Swordsage)"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue (Assassin)",
+                                                                                                        "value":  "Rogue (Assassin)"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue",
+                                                                                                        "value":  "Rogue"
+                                                                                                    }
+                                                                                                ],
                                                                                     "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Holy Vitriol",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/holy_vitriol/holy_vitriol"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Vacant Dagger",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/vacant_dagger/vacant_dagger"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Wolfswood\u0027s Reach",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/wolfswoods_reach/wolfswoods_reach"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Scoundrel\u0027s Appendage",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/celestial_zenith/scoundrels_appendage/scoundrels_appendage"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Fading Horizon",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/fading_horizon/fading_horizon"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Hollow Gladius",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/doomed_encampment/hollow_gladius/hollow_gladius"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Abisso Ancestrale",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/abisso_ancestrale/abisso_ancestrale"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Hungering Moonbeams",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/constellation_tower/hungering_moonbeams/hungering_moonbeams"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Brutalize",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/brutalize/brutalize"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Rogue (Assassin)",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
-                                                                                                                }
-                                                                                                  },
                                                                                                   {
                                                                                                       "when":  "Rogue",
                                                                                                       "model":  {
@@ -400,10 +316,10 @@
                                                                                                                 }
                                                                                                   },
                                                                                                   {
-                                                                                                      "when":  "Rogue Class Skills",
+                                                                                                      "when":  "Rogue (Assassin)",
                                                                                                       "model":  {
                                                                                                                     "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
                                                                                                                 }
                                                                                                   },
                                                                                                   {
@@ -419,31 +335,143 @@
                                                                                                                     "type":  "minecraft:model",
                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage2"
                                                                                                                 }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Rogue Class Skills",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                }
                                                                                                   }
                                                                                               ],
                                                                                     "fallback":  {
                                                                                                      "type":  "minecraft:select",
-                                                                                                     "property":  "monumenta:custom_data",
-                                                                                                     "path":  "Gui.texture",
+                                                                                                     "property":  "minecraft:component",
+                                                                                                     "component":  "minecraft:custom_name",
                                                                                                      "cases":  [
                                                                                                                    {
-                                                                                                                       "when":  "Swift Cuts",
+                                                                                                                       "when":  "Holy Vitriol",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/swift_cuts"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/holy_vitriol/holy_vitriol"
                                                                                                                                  }
                                                                                                                    },
                                                                                                                    {
-                                                                                                                       "when":  "Weapon Mastery",
+                                                                                                                       "when":  "Vacant Dagger",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/weapon_mastery"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/vacant_dagger/vacant_dagger"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Wolfswood\u0027s Reach",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/wolfswoods_reach/wolfswoods_reach"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Scoundrel\u0027s Appendage",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/celestial_zenith/scoundrels_appendage/scoundrels_appendage"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Fading Horizon",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/fading_horizon/fading_horizon"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Hollow Gladius",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/doomed_encampment/hollow_gladius/hollow_gladius"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Abisso Ancestrale",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/abisso_ancestrale/abisso_ancestrale"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Hungering Moonbeams",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/constellation_tower/hungering_moonbeams/hungering_moonbeams"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Brutalize",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/brutalize/brutalize"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue (Assassin)",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue Class Skills",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue (No Specialization)",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue2"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue (Swordsage)",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage2"
                                                                                                                                  }
                                                                                                                    }
                                                                                                                ],
                                                                                                      "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/stone_sword"
+                                                                                                                      "type":  "minecraft:select",
+                                                                                                                      "property":  "monumenta:custom_data",
+                                                                                                                      "path":  "Gui.texture",
+                                                                                                                      "cases":  [
+                                                                                                                                    {
+                                                                                                                                        "when":  "Swift Cuts",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/swift_cuts"
+                                                                                                                                                  }
+                                                                                                                                    },
+                                                                                                                                    {
+                                                                                                                                        "when":  "Weapon Mastery",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/weapon_mastery"
+                                                                                                                                                  }
+                                                                                                                                    }
+                                                                                                                                ],
+                                                                                                                      "fallback":  {
+                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                       "model":  "minecraft:item/stone_sword"
+                                                                                                                                   }
                                                                                                                   }
                                                                                                  }
                                                                                 }
@@ -454,21 +482,8 @@
                                     "when":  "9acbc0eb-f09b-4843-805a-2e1bdb85daba",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Fading Horizon",
-                                                                      "value":  "Fading Horizon"
-                                                                  },
-                                                                  {
-                                                                      "contains":  "Hollow Gladius",
-                                                                      "value":  "Hollow Gladius"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Fading Horizon",
@@ -494,138 +509,60 @@
                                                                                       ],
                                                                    "matches":  [
                                                                                    {
-                                                                                       "contains":  "Rogue (No Specialization)",
-                                                                                       "value":  "Rogue (No Specialization)"
+                                                                                       "contains":  "Fading Horizon",
+                                                                                       "value":  "Fading Horizon"
                                                                                    },
                                                                                    {
-                                                                                       "contains":  "Rogue Class Skills",
-                                                                                       "value":  "Rogue Class Skills"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue (Swordsage)",
-                                                                                       "value":  "Rogue (Swordsage)"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue (Assassin)",
-                                                                                       "value":  "Rogue (Assassin)"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue",
-                                                                                       "value":  "Rogue"
+                                                                                       "contains":  "Hollow Gladius",
+                                                                                       "value":  "Hollow Gladius"
                                                                                    }
                                                                                ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "Rogue",
+                                                                                     "when":  "Fading Horizon",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/spoopykay_fading_horizon/spoopykay_fading_horizon"
                                                                                                }
                                                                                  },
                                                                                  {
-                                                                                     "when":  "Rogue (Assassin)",
+                                                                                     "when":  "Hollow Gladius",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue (No Specialization)",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue2"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue (Swordsage)",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage2"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue Class Skills",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/spoopykay_hollow_gladius/spoopykay_hollow_gladius"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
                                                                                     "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "plain.display.Name",
+                                                                                    "fallback_paths":  [
+                                                                                                           "display.Name"
+                                                                                                       ],
+                                                                                    "matches":  [
+                                                                                                    {
+                                                                                                        "contains":  "Rogue (No Specialization)",
+                                                                                                        "value":  "Rogue (No Specialization)"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue Class Skills",
+                                                                                                        "value":  "Rogue Class Skills"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue (Swordsage)",
+                                                                                                        "value":  "Rogue (Swordsage)"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue (Assassin)",
+                                                                                                        "value":  "Rogue (Assassin)"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue",
+                                                                                                        "value":  "Rogue"
+                                                                                                    }
+                                                                                                ],
                                                                                     "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Holy Vitriol",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/holy_vitriol/holy_vitriol"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Vacant Dagger",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/vacant_dagger/vacant_dagger"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Wolfswood\u0027s Reach",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/wolfswoods_reach/wolfswoods_reach"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Scoundrel\u0027s Appendage",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/celestial_zenith/scoundrels_appendage/scoundrels_appendage"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Fading Horizon",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/fading_horizon/fading_horizon"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Hollow Gladius",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/doomed_encampment/hollow_gladius/hollow_gladius"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Abisso Ancestrale",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/abisso_ancestrale/abisso_ancestrale"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Hungering Moonbeams",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/constellation_tower/hungering_moonbeams/hungering_moonbeams"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Brutalize",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/brutalize/brutalize"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Rogue (Assassin)",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
-                                                                                                                }
-                                                                                                  },
                                                                                                   {
                                                                                                       "when":  "Rogue",
                                                                                                       "model":  {
@@ -634,10 +571,10 @@
                                                                                                                 }
                                                                                                   },
                                                                                                   {
-                                                                                                      "when":  "Rogue Class Skills",
+                                                                                                      "when":  "Rogue (Assassin)",
                                                                                                       "model":  {
                                                                                                                     "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
                                                                                                                 }
                                                                                                   },
                                                                                                   {
@@ -653,31 +590,143 @@
                                                                                                                     "type":  "minecraft:model",
                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage2"
                                                                                                                 }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Rogue Class Skills",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                }
                                                                                                   }
                                                                                               ],
                                                                                     "fallback":  {
                                                                                                      "type":  "minecraft:select",
-                                                                                                     "property":  "monumenta:custom_data",
-                                                                                                     "path":  "Gui.texture",
+                                                                                                     "property":  "minecraft:component",
+                                                                                                     "component":  "minecraft:custom_name",
                                                                                                      "cases":  [
                                                                                                                    {
-                                                                                                                       "when":  "Swift Cuts",
+                                                                                                                       "when":  "Holy Vitriol",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/swift_cuts"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/holy_vitriol/holy_vitriol"
                                                                                                                                  }
                                                                                                                    },
                                                                                                                    {
-                                                                                                                       "when":  "Weapon Mastery",
+                                                                                                                       "when":  "Vacant Dagger",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/weapon_mastery"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/vacant_dagger/vacant_dagger"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Wolfswood\u0027s Reach",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/wolfswoods_reach/wolfswoods_reach"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Scoundrel\u0027s Appendage",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/celestial_zenith/scoundrels_appendage/scoundrels_appendage"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Fading Horizon",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/fading_horizon/fading_horizon"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Hollow Gladius",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/doomed_encampment/hollow_gladius/hollow_gladius"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Abisso Ancestrale",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/abisso_ancestrale/abisso_ancestrale"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Hungering Moonbeams",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/constellation_tower/hungering_moonbeams/hungering_moonbeams"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Brutalize",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/brutalize/brutalize"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue (Assassin)",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue Class Skills",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue (No Specialization)",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue2"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue (Swordsage)",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage2"
                                                                                                                                  }
                                                                                                                    }
                                                                                                                ],
                                                                                                      "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/stone_sword"
+                                                                                                                      "type":  "minecraft:select",
+                                                                                                                      "property":  "monumenta:custom_data",
+                                                                                                                      "path":  "Gui.texture",
+                                                                                                                      "cases":  [
+                                                                                                                                    {
+                                                                                                                                        "when":  "Swift Cuts",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/swift_cuts"
+                                                                                                                                                  }
+                                                                                                                                    },
+                                                                                                                                    {
+                                                                                                                                        "when":  "Weapon Mastery",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/weapon_mastery"
+                                                                                                                                                  }
+                                                                                                                                    }
+                                                                                                                                ],
+                                                                                                                      "fallback":  {
+                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                       "model":  "minecraft:item/stone_sword"
+                                                                                                                                   }
                                                                                                                   }
                                                                                                  }
                                                                                 }
@@ -688,17 +737,8 @@
                                     "when":  "a9ee61fb-16f4-40a0-9d05-d9dd0e16b3b5",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Telum Immoriel",
-                                                                      "value":  "Telum Immoriel"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Telum Immoriel",
@@ -717,138 +757,49 @@
                                                                                       ],
                                                                    "matches":  [
                                                                                    {
-                                                                                       "contains":  "Rogue (No Specialization)",
-                                                                                       "value":  "Rogue (No Specialization)"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue Class Skills",
-                                                                                       "value":  "Rogue Class Skills"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue (Swordsage)",
-                                                                                       "value":  "Rogue (Swordsage)"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue (Assassin)",
-                                                                                       "value":  "Rogue (Assassin)"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Rogue",
-                                                                                       "value":  "Rogue"
+                                                                                       "contains":  "Telum Immoriel",
+                                                                                       "value":  "Telum Immoriel"
                                                                                    }
                                                                                ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "Rogue",
+                                                                                     "when":  "Telum Immoriel",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue (Assassin)",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue (No Specialization)",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue2"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue (Swordsage)",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage2"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Rogue Class Skills",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/tuesdaysharks_telum_immoriel/tuesdaysharks_telum_immoriel"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
                                                                                     "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "plain.display.Name",
+                                                                                    "fallback_paths":  [
+                                                                                                           "display.Name"
+                                                                                                       ],
+                                                                                    "matches":  [
+                                                                                                    {
+                                                                                                        "contains":  "Rogue (No Specialization)",
+                                                                                                        "value":  "Rogue (No Specialization)"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue Class Skills",
+                                                                                                        "value":  "Rogue Class Skills"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue (Swordsage)",
+                                                                                                        "value":  "Rogue (Swordsage)"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue (Assassin)",
+                                                                                                        "value":  "Rogue (Assassin)"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Rogue",
+                                                                                                        "value":  "Rogue"
+                                                                                                    }
+                                                                                                ],
                                                                                     "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Holy Vitriol",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/holy_vitriol/holy_vitriol"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Vacant Dagger",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/vacant_dagger/vacant_dagger"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Wolfswood\u0027s Reach",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/wolfswoods_reach/wolfswoods_reach"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Scoundrel\u0027s Appendage",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/celestial_zenith/scoundrels_appendage/scoundrels_appendage"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Fading Horizon",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/fading_horizon/fading_horizon"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Hollow Gladius",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/doomed_encampment/hollow_gladius/hollow_gladius"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Abisso Ancestrale",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/abisso_ancestrale/abisso_ancestrale"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Hungering Moonbeams",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/constellation_tower/hungering_moonbeams/hungering_moonbeams"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Brutalize",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/brutalize/brutalize"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Rogue (Assassin)",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
-                                                                                                                }
-                                                                                                  },
                                                                                                   {
                                                                                                       "when":  "Rogue",
                                                                                                       "model":  {
@@ -857,10 +808,10 @@
                                                                                                                 }
                                                                                                   },
                                                                                                   {
-                                                                                                      "when":  "Rogue Class Skills",
+                                                                                                      "when":  "Rogue (Assassin)",
                                                                                                       "model":  {
                                                                                                                     "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
                                                                                                                 }
                                                                                                   },
                                                                                                   {
@@ -876,31 +827,143 @@
                                                                                                                     "type":  "minecraft:model",
                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage2"
                                                                                                                 }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Rogue Class Skills",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                }
                                                                                                   }
                                                                                               ],
                                                                                     "fallback":  {
                                                                                                      "type":  "minecraft:select",
-                                                                                                     "property":  "monumenta:custom_data",
-                                                                                                     "path":  "Gui.texture",
+                                                                                                     "property":  "minecraft:component",
+                                                                                                     "component":  "minecraft:custom_name",
                                                                                                      "cases":  [
                                                                                                                    {
-                                                                                                                       "when":  "Swift Cuts",
+                                                                                                                       "when":  "Holy Vitriol",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/swift_cuts"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/quelled_convent/holy_vitriol/holy_vitriol"
                                                                                                                                  }
                                                                                                                    },
                                                                                                                    {
-                                                                                                                       "when":  "Weapon Mastery",
+                                                                                                                       "when":  "Vacant Dagger",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/weapon_mastery"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/vacant_dagger/vacant_dagger"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Wolfswood\u0027s Reach",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/bounty/wolfswoods_reach/wolfswoods_reach"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Scoundrel\u0027s Appendage",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/celestial_zenith/scoundrels_appendage/scoundrels_appendage"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Fading Horizon",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/gallery_of_fear/marina_noir/fading_horizon/fading_horizon"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Hollow Gladius",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/doomed_encampment/hollow_gladius/hollow_gladius"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Abisso Ancestrale",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/skt/abisso_ancestrale/abisso_ancestrale"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Hungering Moonbeams",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/constellation_tower/hungering_moonbeams/hungering_moonbeams"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Brutalize",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/depths/shadowdancer/brutalize/brutalize"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue (Assassin)",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/assassin2"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue Class Skills",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue (No Specialization)",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/rogue2"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rogue (Swordsage)",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage2"
                                                                                                                                  }
                                                                                                                    }
                                                                                                                ],
                                                                                                      "fallback":  {
-                                                                                                                      "type":  "minecraft:model",
-                                                                                                                      "model":  "minecraft:item/stone_sword"
+                                                                                                                      "type":  "minecraft:select",
+                                                                                                                      "property":  "monumenta:custom_data",
+                                                                                                                      "path":  "Gui.texture",
+                                                                                                                      "cases":  [
+                                                                                                                                    {
+                                                                                                                                        "when":  "Swift Cuts",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/class/icons/scout/skills/swift_cuts"
+                                                                                                                                                  }
+                                                                                                                                    },
+                                                                                                                                    {
+                                                                                                                                        "when":  "Weapon Mastery",
+                                                                                                                                        "model":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/weapon_mastery"
+                                                                                                                                                  }
+                                                                                                                                    }
+                                                                                                                                ],
+                                                                                                                      "fallback":  {
+                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                       "model":  "minecraft:item/stone_sword"
+                                                                                                                                   }
                                                                                                                   }
                                                                                                  }
                                                                                 }

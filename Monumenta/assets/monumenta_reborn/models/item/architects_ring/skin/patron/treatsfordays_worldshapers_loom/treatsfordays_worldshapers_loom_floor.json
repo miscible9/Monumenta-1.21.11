@@ -6,7 +6,8 @@
                          128
                      ],
     "textures":  {
-                     "0":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom"
+                     "0":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom",
+                     "particle":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom"
                  },
     "elements":  [
                      {

@@ -5,7 +5,8 @@
                          64
                      ],
     "textures":  {
-                     "1":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom"
+                     "1":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom",
+                     "particle":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom"
                  },
     "elements":  [
                      {

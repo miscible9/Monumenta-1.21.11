@@ -1,7 +1,9 @@
 ﻿{
     "credit":  "Made with Blockbench",
     "textures":  {
-                     "0":  "monumenta_reborn:item/architects_ring/skin/patron/gasp97_pureshard_adze/gasp97_pureshard_adze"
+                     "0":  "monumenta_reborn:item/architects_ring/skin/patron/gasp97_pureshard_adze/gasp97_pureshard_adze",
+                     "missing":  "monumenta_reborn:item/source_models/misc/empty",
+                     "particle":  "monumenta_reborn:item/architects_ring/skin/patron/gasp97_pureshard_adze/gasp97_pureshard_adze"
                  },
     "elements":  [
                      {

@@ -8,17 +8,8 @@
                                     "when":  "b8e3615f-9bc2-4f6d-b22c-9888c4ec2955",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Iridium Injector",
-                                                                      "value":  "Iridium Injector"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Iridium Injector",
@@ -30,52 +21,75 @@
                                                             ],
                                                   "fallback":  {
                                                                    "type":  "minecraft:select",
-                                                                   "property":  "minecraft:component",
-                                                                   "component":  "minecraft:custom_name",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Iridium Injector",
+                                                                                       "value":  "Iridium Injector"
+                                                                                   }
+                                                                               ],
                                                                    "cases":  [
                                                                                  {
                                                                                      "when":  "Iridium Injector",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightblue"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Carrier of Emotion",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Remnant of the Rose",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_blue/remnant_of_the_rose_light_blue"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Box of Endless Echoes",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_blue/box_of_endless_echoes_light_blue"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Potion Injector",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_blue"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/klaetius_iridium_injector/klaetius_iridium_injector_blue"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
-                                                                                    "type":  "minecraft:special",
-                                                                                    "base":  "minecraft:item/light_blue_shulker_box",
-                                                                                    "model":  {
-                                                                                                  "type":  "minecraft:shulker_box",
-                                                                                                  "texture":  "minecraft:shulker_light_blue"
-                                                                                              }
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Iridium Injector",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightblue"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Carrier of Emotion",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Remnant of the Rose",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_blue/remnant_of_the_rose_light_blue"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Box of Endless Echoes",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_blue/box_of_endless_echoes_light_blue"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Potion Injector",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_blue"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:special",
+                                                                                                     "base":  "minecraft:item/light_blue_shulker_box",
+                                                                                                     "model":  {
+                                                                                                                   "type":  "minecraft:shulker_box",
+                                                                                                                   "texture":  "minecraft:shulker_light_blue"
+                                                                                                               }
+                                                                                                 }
                                                                                 }
                                                                }
                                               }
@@ -84,17 +98,8 @@
                                     "when":  "78b8630f-7a8c-418e-b26d-79226fb755f4",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Iridium Injector",
-                                                                      "value":  "Iridium Injector"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Iridium Injector",
@@ -106,52 +111,75 @@
                                                             ],
                                                   "fallback":  {
                                                                    "type":  "minecraft:select",
-                                                                   "property":  "minecraft:component",
-                                                                   "component":  "minecraft:custom_name",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Iridium Injector",
+                                                                                       "value":  "Iridium Injector"
+                                                                                   }
+                                                                               ],
                                                                    "cases":  [
                                                                                  {
                                                                                      "when":  "Iridium Injector",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightblue"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Carrier of Emotion",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Remnant of the Rose",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_blue/remnant_of_the_rose_light_blue"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Box of Endless Echoes",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_blue/box_of_endless_echoes_light_blue"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Potion Injector",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_blue"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/manmonkes_iridium_injector/manmonkes_iridium_injector"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
-                                                                                    "type":  "minecraft:special",
-                                                                                    "base":  "minecraft:item/light_blue_shulker_box",
-                                                                                    "model":  {
-                                                                                                  "type":  "minecraft:shulker_box",
-                                                                                                  "texture":  "minecraft:shulker_light_blue"
-                                                                                              }
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Iridium Injector",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightblue"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Carrier of Emotion",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Remnant of the Rose",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_blue/remnant_of_the_rose_light_blue"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Box of Endless Echoes",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_blue/box_of_endless_echoes_light_blue"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Potion Injector",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_blue"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:special",
+                                                                                                     "base":  "minecraft:item/light_blue_shulker_box",
+                                                                                                     "model":  {
+                                                                                                                   "type":  "minecraft:shulker_box",
+                                                                                                                   "texture":  "minecraft:shulker_light_blue"
+                                                                                                               }
+                                                                                                 }
                                                                                 }
                                                                }
                                               }
@@ -160,17 +188,8 @@
                                     "when":  "a7d27ed3-54fb-4d9f-becf-615c283c34e9",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Iridium Injector",
-                                                                      "value":  "Iridium Injector"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Iridium Injector",
@@ -378,52 +397,271 @@
                                                             ],
                                                   "fallback":  {
                                                                    "type":  "minecraft:select",
-                                                                   "property":  "minecraft:component",
-                                                                   "component":  "minecraft:custom_name",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Iridium Injector",
+                                                                                       "value":  "Iridium Injector"
+                                                                                   }
+                                                                               ],
                                                                    "cases":  [
                                                                                  {
                                                                                      "when":  "Iridium Injector",
                                                                                      "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightblue"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Carrier of Emotion",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Remnant of the Rose",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_blue/remnant_of_the_rose_light_blue"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Box of Endless Echoes",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_blue/box_of_endless_echoes_light_blue"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Potion Injector",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_blue"
+                                                                                                   "type":  "minecraft:select",
+                                                                                                   "property":  "monumenta:custom_data",
+                                                                                                   "path":  "BlockEntityTag.Items.count",
+                                                                                                   "cases":  [
+                                                                                                                 {
+                                                                                                                     "when":  "1",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_1"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "10",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_10"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "11",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_11"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "12",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_12"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "13",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_13"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "14",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_14"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "15",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_15"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "16",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_16"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "17",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_17"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "18",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_18"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "19",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_19"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "2",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_2"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "20",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_20"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "21",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_21"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "22",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_22"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "23",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_23"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "24",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_24"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "25",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_25"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "26",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_26"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "27",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_27"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "3",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_3"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "4",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_4"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "5",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_5"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "6",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_6"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "7",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_7"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "8",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_8"
+                                                                                                                               }
+                                                                                                                 },
+                                                                                                                 {
+                                                                                                                     "when":  "9",
+                                                                                                                     "model":  {
+                                                                                                                                   "type":  "minecraft:model",
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_9"
+                                                                                                                               }
+                                                                                                                 }
+                                                                                                             ],
+                                                                                                   "fallback":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/noelles_iridium_injector/ashen_estus_flask/ashen_estus_flask_0"
+                                                                                                                }
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
-                                                                                    "type":  "minecraft:special",
-                                                                                    "base":  "minecraft:item/light_blue_shulker_box",
-                                                                                    "model":  {
-                                                                                                  "type":  "minecraft:shulker_box",
-                                                                                                  "texture":  "minecraft:shulker_light_blue"
-                                                                                              }
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "minecraft:component",
+                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "Iridium Injector",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/iridium_injector/iridium_injector_lightblue"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Carrier of Emotion",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/source_models/items/carriers/carrier_of_emotion"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Remnant of the Rose",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/celsian_isles/epic/remnant_of_the_rose/light_blue/remnant_of_the_rose_light_blue"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Box of Endless Echoes",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/delves/box_of_endless_echoes/light_blue/box_of_endless_echoes_light_blue"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "Potion Injector",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/kings_valley/epic/potion_injector/potion_injector_light_blue"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:special",
+                                                                                                     "base":  "minecraft:item/light_blue_shulker_box",
+                                                                                                     "model":  {
+                                                                                                                   "type":  "minecraft:shulker_box",
+                                                                                                                   "texture":  "minecraft:shulker_light_blue"
+                                                                                                               }
+                                                                                                 }
                                                                                 }
                                                                }
                                               }

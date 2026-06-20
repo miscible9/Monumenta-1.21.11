@@ -6,7 +6,8 @@
                          64
                      ],
     "textures":  {
-                     "0":  "monumenta_reborn:item/architects_ring/skin/patron/felinkaas_mountains_dew/felinkaas_mountains_dew_cooldown"
+                     "0":  "monumenta_reborn:item/architects_ring/skin/patron/felinkaas_mountains_dew/felinkaas_mountains_dew_cooldown",
+                     "particle":  "monumenta_reborn:item/architects_ring/skin/patron/felinkaas_mountains_dew/felinkaas_mountains_dew_cooldown"
                  },
     "elements":  [
                      {

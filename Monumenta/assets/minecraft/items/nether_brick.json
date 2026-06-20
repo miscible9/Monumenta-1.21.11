@@ -8,17 +8,8 @@
                                     "when":  "5271d135-3e29-4ed3-bd09-1c40c0195585",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Deepslate Chunk",
-                                                                      "value":  "Deepslate Chunk"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Deepslate Chunk",
@@ -37,23 +28,32 @@
                                                                                       ],
                                                                    "matches":  [
                                                                                    {
-                                                                                       "contains":  "Crucus Gauntlet",
-                                                                                       "value":  "Crucus Gauntlet"
+                                                                                       "contains":  "Deepslate Chunk",
+                                                                                       "value":  "Deepslate Chunk"
                                                                                    }
                                                                                ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "Crucus Gauntlet",
+                                                                                     "when":  "Deepslate Chunk",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/charm/warrior/epic/crucus_gauntlet/crucus_gauntlet"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/mscr_deepslate_chunk/mscr_deepslate_chunk"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
                                                                                     "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "plain.display.Name",
+                                                                                    "fallback_paths":  [
+                                                                                                           "display.Name"
+                                                                                                       ],
+                                                                                    "matches":  [
+                                                                                                    {
+                                                                                                        "contains":  "Crucus Gauntlet",
+                                                                                                        "value":  "Crucus Gauntlet"
+                                                                                                    }
+                                                                                                ],
                                                                                     "cases":  [
                                                                                                   {
                                                                                                       "when":  "Crucus Gauntlet",
@@ -64,8 +64,22 @@
                                                                                                   }
                                                                                               ],
                                                                                     "fallback":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/nether_brick"
+                                                                                                     "type":  "minecraft:select",
+                                                                                                     "property":  "minecraft:component",
+                                                                                                     "component":  "minecraft:custom_name",
+                                                                                                     "cases":  [
+                                                                                                                   {
+                                                                                                                       "when":  "Crucus Gauntlet",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/charm/warrior/epic/crucus_gauntlet/crucus_gauntlet"
+                                                                                                                                 }
+                                                                                                                   }
+                                                                                                               ],
+                                                                                                     "fallback":  {
+                                                                                                                      "type":  "minecraft:model",
+                                                                                                                      "model":  "minecraft:item/nether_brick"
+                                                                                                                  }
                                                                                                  }
                                                                                 }
                                                                }
@@ -75,17 +89,8 @@
                                     "when":  "b92bc43d-d7d8-4d7a-ba45-2cbf669f0809",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Deepslate Chunk",
-                                                                      "value":  "Deepslate Chunk"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Deepslate Chunk",
@@ -104,23 +109,32 @@
                                                                                       ],
                                                                    "matches":  [
                                                                                    {
-                                                                                       "contains":  "Crucus Gauntlet",
-                                                                                       "value":  "Crucus Gauntlet"
+                                                                                       "contains":  "Deepslate Chunk",
+                                                                                       "value":  "Deepslate Chunk"
                                                                                    }
                                                                                ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "Crucus Gauntlet",
+                                                                                     "when":  "Deepslate Chunk",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/architects_ring/charm/warrior/epic/crucus_gauntlet/crucus_gauntlet"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/mscr_deepslate_chunk/mscr_deepslate_chunk2"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
                                                                                     "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "plain.display.Name",
+                                                                                    "fallback_paths":  [
+                                                                                                           "display.Name"
+                                                                                                       ],
+                                                                                    "matches":  [
+                                                                                                    {
+                                                                                                        "contains":  "Crucus Gauntlet",
+                                                                                                        "value":  "Crucus Gauntlet"
+                                                                                                    }
+                                                                                                ],
                                                                                     "cases":  [
                                                                                                   {
                                                                                                       "when":  "Crucus Gauntlet",
@@ -131,8 +145,22 @@
                                                                                                   }
                                                                                               ],
                                                                                     "fallback":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:item/nether_brick"
+                                                                                                     "type":  "minecraft:select",
+                                                                                                     "property":  "minecraft:component",
+                                                                                                     "component":  "minecraft:custom_name",
+                                                                                                     "cases":  [
+                                                                                                                   {
+                                                                                                                       "when":  "Crucus Gauntlet",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/charm/warrior/epic/crucus_gauntlet/crucus_gauntlet"
+                                                                                                                                 }
+                                                                                                                   }
+                                                                                                               ],
+                                                                                                     "fallback":  {
+                                                                                                                      "type":  "minecraft:model",
+                                                                                                                      "model":  "minecraft:item/nether_brick"
+                                                                                                                  }
                                                                                                  }
                                                                                 }
                                                                }

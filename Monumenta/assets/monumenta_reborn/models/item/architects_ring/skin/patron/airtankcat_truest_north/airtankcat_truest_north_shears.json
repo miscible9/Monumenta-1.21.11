@@ -2,7 +2,8 @@
     "credit":  "Made with Blockbench",
     "textures":  {
                      "2":  "monumenta_reborn:item/architects_ring/skin/patron/airtankcat_truest_north/punchtexture",
-                     "3":  "monumenta_reborn:item/architects_ring/skin/patron/airtankcat_truest_north/spring"
+                     "3":  "monumenta_reborn:item/architects_ring/skin/patron/airtankcat_truest_north/spring",
+                     "particle":  "monumenta_reborn:item/architects_ring/skin/patron/airtankcat_truest_north/punchtexture"
                  },
     "elements":  [
                      {

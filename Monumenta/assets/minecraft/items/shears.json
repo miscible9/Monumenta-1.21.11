@@ -8,17 +8,8 @@
                                     "when":  "762b3203-5c3c-4731-b192-79e87d7d566f",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Truest North",
-                                                                      "value":  "Truest North"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Truest North",
@@ -31,26 +22,49 @@
                                                   "fallback":  {
                                                                    "type":  "minecraft:select",
                                                                    "property":  "monumenta:custom_data",
-                                                                   "path":  "Gui.texture",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Truest North",
+                                                                                       "value":  "Truest North"
+                                                                                   }
+                                                                               ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "trigger_detail_dclick_false",
+                                                                                     "when":  "Truest North",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_false"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "trigger_detail_dclick_true",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_true"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/airtankcat_truest_north/airtankcat_truest_north_shears"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/shears"
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "Gui.texture",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "trigger_detail_dclick_false",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_false"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "trigger_detail_dclick_true",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_true"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/shears"
+                                                                                                 }
                                                                                 }
                                                                }
                                               }
@@ -59,17 +73,8 @@
                                     "when":  "3f1692ff-62fa-4646-bcc1-60c58961ddb0",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Truest North",
-                                                                      "value":  "Truest North"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Truest North",
@@ -82,26 +87,49 @@
                                                   "fallback":  {
                                                                    "type":  "minecraft:select",
                                                                    "property":  "monumenta:custom_data",
-                                                                   "path":  "Gui.texture",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Truest North",
+                                                                                       "value":  "Truest North"
+                                                                                   }
+                                                                               ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "trigger_detail_dclick_false",
+                                                                                     "when":  "Truest North",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_false"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "trigger_detail_dclick_true",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_true"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/anons_truestnorth/anons_truestnorth_standard"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/shears"
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "Gui.texture",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "trigger_detail_dclick_false",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_false"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "trigger_detail_dclick_true",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_true"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/shears"
+                                                                                                 }
                                                                                 }
                                                                }
                                               }
@@ -110,17 +138,8 @@
                                     "when":  "5bec603a-1e09-4812-9598-3504116f635c",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Truest North",
-                                                                      "value":  "Truest North"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Truest North",
@@ -133,26 +152,49 @@
                                                   "fallback":  {
                                                                    "type":  "minecraft:select",
                                                                    "property":  "monumenta:custom_data",
-                                                                   "path":  "Gui.texture",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Truest North",
+                                                                                       "value":  "Truest North"
+                                                                                   }
+                                                                               ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "trigger_detail_dclick_false",
+                                                                                     "when":  "Truest North",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_false"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "trigger_detail_dclick_true",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_true"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/eshpeon_truestnorth/eshpeon_truestnorth_closed"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/shears"
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "Gui.texture",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "trigger_detail_dclick_false",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_false"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "trigger_detail_dclick_true",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_true"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/shears"
+                                                                                                 }
                                                                                 }
                                                                }
                                               }
@@ -161,17 +203,8 @@
                                     "when":  "9922aae8-ec9c-4866-9cd6-6b7a22bd865a",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Truest North",
-                                                                      "value":  "Truest North"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Truest North",
@@ -184,26 +217,49 @@
                                                   "fallback":  {
                                                                    "type":  "minecraft:select",
                                                                    "property":  "monumenta:custom_data",
-                                                                   "path":  "Gui.texture",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Truest North",
+                                                                                       "value":  "Truest North"
+                                                                                   }
+                                                                               ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "trigger_detail_dclick_false",
+                                                                                     "when":  "Truest North",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_false"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "trigger_detail_dclick_true",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_true"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/h4ikiris_truest_north/h4ikiris_truest_north_shears"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/shears"
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "Gui.texture",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "trigger_detail_dclick_false",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_false"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "trigger_detail_dclick_true",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_true"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/shears"
+                                                                                                 }
                                                                                 }
                                                                }
                                               }
@@ -212,17 +268,8 @@
                                     "when":  "0f4cd590-1356-4742-bdda-693e73bdfe41",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Truest North",
-                                                                      "value":  "Truest North"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Truest North",
@@ -235,26 +282,49 @@
                                                   "fallback":  {
                                                                    "type":  "minecraft:select",
                                                                    "property":  "monumenta:custom_data",
-                                                                   "path":  "Gui.texture",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Truest North",
+                                                                                       "value":  "Truest North"
+                                                                                   }
+                                                                               ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "trigger_detail_dclick_false",
+                                                                                     "when":  "Truest North",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_false"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "trigger_detail_dclick_true",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_true"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/vxynk_truest_north/vxynk_truest_north_scissors"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
-                                                                                    "type":  "minecraft:model",
-                                                                                    "model":  "minecraft:item/shears"
+                                                                                    "type":  "minecraft:select",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "Gui.texture",
+                                                                                    "cases":  [
+                                                                                                  {
+                                                                                                      "when":  "trigger_detail_dclick_false",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_false"
+                                                                                                                }
+                                                                                                  },
+                                                                                                  {
+                                                                                                      "when":  "trigger_detail_dclick_true",
+                                                                                                      "model":  {
+                                                                                                                    "type":  "minecraft:model",
+                                                                                                                    "model":  "monumenta_reborn:item/monumenta/gui/class_selection/trigger_detail/trigger_detail_dclick_true"
+                                                                                                                }
+                                                                                                  }
+                                                                                              ],
+                                                                                    "fallback":  {
+                                                                                                     "type":  "minecraft:model",
+                                                                                                     "model":  "minecraft:item/shears"
+                                                                                                 }
                                                                                 }
                                                                }
                                               }

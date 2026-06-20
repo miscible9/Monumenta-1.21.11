@@ -8,17 +8,8 @@
                                     "when":  "9d14885f-4418-48b1-ab7c-e59636b98be4",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Iridium Crown",
-                                                                      "value":  "Iridium Crown"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Iridium Crown",
@@ -37,67 +28,41 @@
                                                                                       ],
                                                                    "matches":  [
                                                                                    {
-                                                                                       "contains":  "Swordsage Specialization Skills",
-                                                                                       "value":  "Swordsage Specialization Skills"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Swordsage",
-                                                                                       "value":  "Swordsage"
-                                                                                   },
-                                                                                   {
-                                                                                       "contains":  "Frost Giant\u0027s Crown",
-                                                                                       "value":  "Frost Giant\u0027s Crown"
+                                                                                       "contains":  "Iridium Crown",
+                                                                                       "value":  "Iridium Crown"
                                                                                    }
                                                                                ],
                                                                    "cases":  [
                                                                                  {
-                                                                                     "when":  "Swordsage",
+                                                                                     "when":  "Iridium Crown",
                                                                                      "model":  {
                                                                                                    "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Swordsage Specialization Skills",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage"
-                                                                                               }
-                                                                                 },
-                                                                                 {
-                                                                                     "when":  "Frost Giant\u0027s Crown",
-                                                                                     "model":  {
-                                                                                                   "type":  "minecraft:model",
-                                                                                                   "model":  "monumenta_reborn:item/celsian_isles/epic/frost_giants_crown/frost_giant_crown_icon"
+                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/onion_iridium_crown/onion_iridium_crown_icon"
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
                                                                                     "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "plain.display.Name",
+                                                                                    "fallback_paths":  [
+                                                                                                           "display.Name"
+                                                                                                       ],
+                                                                                    "matches":  [
+                                                                                                    {
+                                                                                                        "contains":  "Swordsage Specialization Skills",
+                                                                                                        "value":  "Swordsage Specialization Skills"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Swordsage",
+                                                                                                        "value":  "Swordsage"
+                                                                                                    },
+                                                                                                    {
+                                                                                                        "contains":  "Frost Giant\u0027s Crown",
+                                                                                                        "value":  "Frost Giant\u0027s Crown"
+                                                                                                    }
+                                                                                                ],
                                                                                     "cases":  [
-                                                                                                  {
-                                                                                                      "when":  "Stonewrought Helmet",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/arx_spirensis/stonewrought_helmet/stonewrought_helmet_icon"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Uriddan\u0027s Legacy",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/uriddans_legacy/uriddans_legacy_icon"
-                                                                                                                }
-                                                                                                  },
-                                                                                                  {
-                                                                                                      "when":  "Rotting Skullcap",
-                                                                                                      "model":  {
-                                                                                                                    "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/chittering_gutters/rotting_skullcap/rotting_skullcap_icon"
-                                                                                                                }
-                                                                                                  },
                                                                                                   {
                                                                                                       "when":  "Swordsage",
                                                                                                       "model":  {
@@ -122,117 +87,166 @@
                                                                                               ],
                                                                                     "fallback":  {
                                                                                                      "type":  "minecraft:select",
-                                                                                                     "property":  "monumenta:custom_data",
-                                                                                                     "path":  "Monumenta.Invisible",
+                                                                                                     "property":  "minecraft:component",
+                                                                                                     "component":  "minecraft:custom_name",
                                                                                                      "cases":  [
                                                                                                                    {
-                                                                                                                       "when":  "1",
+                                                                                                                       "when":  "Stonewrought Helmet",
                                                                                                                        "model":  {
                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/helmet_invisible_icon_overlay"
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/pelias_keep/arx_spirensis/stonewrought_helmet/stonewrought_helmet_icon"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Uriddan\u0027s Legacy",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/quest_reward/uriddans_legacy/uriddans_legacy_icon"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Rotting Skullcap",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/masterwork/star_point/chittering_gutters/rotting_skullcap/rotting_skullcap_icon"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Swordsage",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Swordsage Specialization Skills",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/monumenta/class/icons/rogue/swordsage"
+                                                                                                                                 }
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "when":  "Frost Giant\u0027s Crown",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                     "model":  "monumenta_reborn:item/celsian_isles/epic/frost_giants_crown/frost_giant_crown_icon"
                                                                                                                                  }
                                                                                                                    }
                                                                                                                ],
                                                                                                      "fallback":  {
                                                                                                                       "type":  "minecraft:select",
+                                                                                                                      "property":  "monumenta:custom_data",
+                                                                                                                      "path":  "Monumenta.Invisible",
                                                                                                                       "cases":  [
                                                                                                                                     {
+                                                                                                                                        "when":  "1",
                                                                                                                                         "model":  {
                                                                                                                                                       "type":  "minecraft:model",
-                                                                                                                                                      "model":  "minecraft:item/iron_helmet_quartz_trim"
-                                                                                                                                                  },
-                                                                                                                                        "when":  "minecraft:quartz"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "model":  {
-                                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                                      "model":  "minecraft:item/iron_helmet_iron_trim"
-                                                                                                                                                  },
-                                                                                                                                        "when":  "minecraft:iron"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "model":  {
-                                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                                      "model":  "minecraft:item/iron_helmet_netherite_trim"
-                                                                                                                                                  },
-                                                                                                                                        "when":  "minecraft:netherite"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "model":  {
-                                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                                      "model":  "minecraft:item/iron_helmet_redstone_trim"
-                                                                                                                                                  },
-                                                                                                                                        "when":  "minecraft:redstone"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "model":  {
-                                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                                      "model":  "minecraft:item/iron_helmet_copper_trim"
-                                                                                                                                                  },
-                                                                                                                                        "when":  "minecraft:copper"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "model":  {
-                                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                                      "model":  "minecraft:item/iron_helmet_gold_trim"
-                                                                                                                                                  },
-                                                                                                                                        "when":  "minecraft:gold"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "model":  {
-                                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                                      "model":  "minecraft:item/iron_helmet_emerald_trim"
-                                                                                                                                                  },
-                                                                                                                                        "when":  "minecraft:emerald"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "model":  {
-                                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                                      "model":  "minecraft:item/iron_helmet_diamond_trim"
-                                                                                                                                                  },
-                                                                                                                                        "when":  "minecraft:diamond"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "model":  {
-                                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                                      "model":  "minecraft:item/iron_helmet_lapis_trim"
-                                                                                                                                                  },
-                                                                                                                                        "when":  "minecraft:lapis"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "model":  {
-                                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                                      "model":  "minecraft:item/iron_helmet_amethyst_trim"
-                                                                                                                                                  },
-                                                                                                                                        "when":  "minecraft:amethyst"
-                                                                                                                                    },
-                                                                                                                                    {
-                                                                                                                                        "model":  {
-                                                                                                                                                      "type":  "minecraft:model",
-                                                                                                                                                      "model":  "minecraft:item/iron_helmet_resin_trim"
-                                                                                                                                                  },
-                                                                                                                                        "when":  "minecraft:resin"
+                                                                                                                                                      "model":  "monumenta_reborn:item/monumenta/gui/vanity_armor/icons/helmet_invisible_icon_overlay"
+                                                                                                                                                  }
                                                                                                                                     }
                                                                                                                                 ],
                                                                                                                       "fallback":  {
                                                                                                                                        "type":  "minecraft:select",
-                                                                                                                                       "property":  "monumenta:custom_data",
-                                                                                                                                       "path":  "Gui.texture",
                                                                                                                                        "cases":  [
                                                                                                                                                      {
-                                                                                                                                                         "when":  "Toughness",
                                                                                                                                                          "model":  {
                                                                                                                                                                        "type":  "minecraft:model",
-                                                                                                                                                                       "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/toughness"
-                                                                                                                                                                   }
+                                                                                                                                                                       "model":  "minecraft:item/iron_helmet_quartz_trim"
+                                                                                                                                                                   },
+                                                                                                                                                         "when":  "minecraft:quartz"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "model":  {
+                                                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                                                       "model":  "minecraft:item/iron_helmet_iron_trim"
+                                                                                                                                                                   },
+                                                                                                                                                         "when":  "minecraft:iron"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "model":  {
+                                                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                                                       "model":  "minecraft:item/iron_helmet_netherite_trim"
+                                                                                                                                                                   },
+                                                                                                                                                         "when":  "minecraft:netherite"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "model":  {
+                                                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                                                       "model":  "minecraft:item/iron_helmet_redstone_trim"
+                                                                                                                                                                   },
+                                                                                                                                                         "when":  "minecraft:redstone"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "model":  {
+                                                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                                                       "model":  "minecraft:item/iron_helmet_copper_trim"
+                                                                                                                                                                   },
+                                                                                                                                                         "when":  "minecraft:copper"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "model":  {
+                                                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                                                       "model":  "minecraft:item/iron_helmet_gold_trim"
+                                                                                                                                                                   },
+                                                                                                                                                         "when":  "minecraft:gold"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "model":  {
+                                                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                                                       "model":  "minecraft:item/iron_helmet_emerald_trim"
+                                                                                                                                                                   },
+                                                                                                                                                         "when":  "minecraft:emerald"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "model":  {
+                                                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                                                       "model":  "minecraft:item/iron_helmet_diamond_trim"
+                                                                                                                                                                   },
+                                                                                                                                                         "when":  "minecraft:diamond"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "model":  {
+                                                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                                                       "model":  "minecraft:item/iron_helmet_lapis_trim"
+                                                                                                                                                                   },
+                                                                                                                                                         "when":  "minecraft:lapis"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "model":  {
+                                                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                                                       "model":  "minecraft:item/iron_helmet_amethyst_trim"
+                                                                                                                                                                   },
+                                                                                                                                                         "when":  "minecraft:amethyst"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "model":  {
+                                                                                                                                                                       "type":  "minecraft:model",
+                                                                                                                                                                       "model":  "minecraft:item/iron_helmet_resin_trim"
+                                                                                                                                                                   },
+                                                                                                                                                         "when":  "minecraft:resin"
                                                                                                                                                      }
                                                                                                                                                  ],
                                                                                                                                        "fallback":  {
-                                                                                                                                                        "type":  "minecraft:model",
-                                                                                                                                                        "model":  "minecraft:item/iron_helmet"
-                                                                                                                                                    }
-                                                                                                                                   },
-                                                                                                                      "property":  "minecraft:trim_material"
+                                                                                                                                                        "type":  "minecraft:select",
+                                                                                                                                                        "property":  "monumenta:custom_data",
+                                                                                                                                                        "path":  "Gui.texture",
+                                                                                                                                                        "cases":  [
+                                                                                                                                                                      {
+                                                                                                                                                                          "when":  "Toughness",
+                                                                                                                                                                          "model":  {
+                                                                                                                                                                                        "type":  "minecraft:model",
+                                                                                                                                                                                        "model":  "monumenta_reborn:item/monumenta/class/icons/warrior/skills/toughness"
+                                                                                                                                                                                    }
+                                                                                                                                                                      }
+                                                                                                                                                                  ],
+                                                                                                                                                        "fallback":  {
+                                                                                                                                                                         "type":  "minecraft:model",
+                                                                                                                                                                         "model":  "minecraft:item/iron_helmet"
+                                                                                                                                                                     }
+                                                                                                                                                    },
+                                                                                                                                       "property":  "minecraft:trim_material"
+                                                                                                                                   }
                                                                                                                   }
                                                                                                  }
                                                                                 }

@@ -8,21 +8,8 @@
                                     "when":  "48aaf20b-7fe2-4c6a-9bc5-9f602ff0a2cb",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Eternal Bloom",
-                                                                      "value":  "Eternal Bloom"
-                                                                  },
-                                                                  {
-                                                                      "contains":  "Teewie\u0027s Eternal Tulip",
-                                                                      "value":  "Teewie\u0027s Eternal Tulip"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Eternal Bloom",
@@ -40,8 +27,42 @@
                                                                 }
                                                             ],
                                                   "fallback":  {
-                                                                   "type":  "minecraft:model",
-                                                                   "model":  "minecraft:item/pink_tulip"
+                                                                   "type":  "minecraft:select",
+                                                                   "property":  "monumenta:custom_data",
+                                                                   "path":  "plain.display.Name",
+                                                                   "fallback_paths":  [
+                                                                                          "display.Name"
+                                                                                      ],
+                                                                   "matches":  [
+                                                                                   {
+                                                                                       "contains":  "Eternal Bloom",
+                                                                                       "value":  "Eternal Bloom"
+                                                                                   },
+                                                                                   {
+                                                                                       "contains":  "Teewie\u0027s Eternal Tulip",
+                                                                                       "value":  "Teewie\u0027s Eternal Tulip"
+                                                                                   }
+                                                                               ],
+                                                                   "cases":  [
+                                                                                 {
+                                                                                     "when":  "Eternal Bloom",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/kings_valley/skin/patron/lordgeeks_teewies_eternal_tulip/lordgeeks_teewies_eternal_tulip"
+                                                                                               }
+                                                                                 },
+                                                                                 {
+                                                                                     "when":  "Teewie\u0027s Eternal Tulip",
+                                                                                     "model":  {
+                                                                                                   "type":  "minecraft:model",
+                                                                                                   "model":  "monumenta_reborn:item/kings_valley/skin/patron/lordgeeks_teewies_eternal_tulip/lordgeeks_teewies_eternal_tulip2"
+                                                                                               }
+                                                                                 }
+                                                                             ],
+                                                                   "fallback":  {
+                                                                                    "type":  "minecraft:model",
+                                                                                    "model":  "minecraft:item/pink_tulip"
+                                                                                }
                                                                }
                                               }
                                 }

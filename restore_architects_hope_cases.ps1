@@ -83,7 +83,7 @@ function New-ModelMapping {
     }
 }
 
-function New-NameSelect {
+function New-LegacyNameSelect {
     param([object] $Fallback)
 
     return [ordered]@{
@@ -94,6 +94,18 @@ function New-NameSelect {
         matches = @()
         cases = @()
         fallback = $Fallback
+    }
+}
+
+function New-NameSelect {
+    param([object] $Fallback)
+
+    return [ordered]@{
+        type = "minecraft:select"
+        property = "minecraft:component"
+        component = "minecraft:custom_name"
+        cases = @()
+        fallback = New-LegacyNameSelect -Fallback $Fallback
     }
 }
 
@@ -195,8 +207,15 @@ function Add-Match {
         [string] $Name
     )
 
+    if (-not $Select.Contains("matches")) {
+        $Select["matches"] = @()
+    }
+
     $matches = @($Select["matches"])
     foreach ($match in $matches) {
+        if ($null -eq $match) {
+            continue
+        }
         if ($match["value"] -eq $Name) {
             $Select["matches"] = $matches
             return
@@ -208,6 +227,80 @@ function Add-Match {
         value = $Name
     }
     $Select["matches"] = $matches
+}
+
+function Is-LegacyNameSelect {
+    param([object] $Node)
+
+    return ($Node -is [System.Collections.IDictionary] -and
+        $Node.Contains("type") -and $Node["type"] -eq "minecraft:select" -and
+        $Node.Contains("property") -and $Node["property"] -eq "monumenta:custom_data" -and
+        $Node.Contains("path") -and $Node["path"] -eq "plain.display.Name")
+}
+
+function Is-ComponentNameSelect {
+    param([object] $Node)
+
+    return ($Node -is [System.Collections.IDictionary] -and
+        $Node.Contains("type") -and $Node["type"] -eq "minecraft:select" -and
+        $Node.Contains("property") -and $Node["property"] -eq "minecraft:component" -and
+        $Node.Contains("component") -and $Node["component"] -eq "minecraft:custom_name")
+}
+
+function Get-LegacyNameSelect {
+    param([object] $Node)
+
+    if (Is-LegacyNameSelect -Node $Node) {
+        return $Node
+    }
+
+    $isComponentNameSelect = Is-ComponentNameSelect -Node $Node
+    $hasLegacyFallback = ($Node -is [System.Collections.IDictionary] -and
+        $Node.Contains("fallback") -and
+        (Is-LegacyNameSelect -Node $Node["fallback"]))
+    if ($isComponentNameSelect -and $hasLegacyFallback) {
+        return $Node["fallback"]
+    }
+
+    return $null
+}
+
+function Add-NameCase {
+    param(
+        [System.Collections.IDictionary] $NameSelect,
+        [string] $Name,
+        [object[]] $ExtraConditions,
+        [object] $RuleModel
+    )
+
+    if ($NameSelect.Contains("matches")) {
+        Add-Match -Select $NameSelect -Name $Name
+    }
+
+    $nameCases = @($NameSelect["cases"])
+    for ($i = 0; $i -lt $nameCases.Count; $i++) {
+        if ($nameCases[$i]["when"] -eq $Name) {
+            if ($ExtraConditions.Count -eq 0) {
+                $nameCases[$i]["model"] = Set-BaseFallback -Model $nameCases[$i]["model"] -BaseModel $RuleModel
+            } else {
+                $nameCases[$i]["model"] = Add-ConditionModel -CurrentModel $nameCases[$i]["model"] -Conditions $ExtraConditions -RuleModel $RuleModel
+            }
+            $NameSelect["cases"] = $nameCases
+            return
+        }
+    }
+
+    $caseModel = if ($ExtraConditions.Count -eq 0) {
+        $RuleModel
+    } else {
+        Add-ConditionModel -CurrentModel $NameSelect["fallback"] -Conditions $ExtraConditions -RuleModel $RuleModel
+    }
+
+    $nameCases += [ordered]@{
+        when = $Name
+        model = $caseModel
+    }
+    $NameSelect["cases"] = $nameCases
 }
 
 function Is-CustomDataSelectForPath {
@@ -403,38 +496,26 @@ function Add-HopeCase {
     } elseif (-not ($uuidCase["model"] -is [System.Collections.IDictionary]) -or
         -not $uuidCase["model"].Contains("type") -or
         $uuidCase["model"]["type"] -ne "minecraft:select" -or
-        $uuidCase["model"]["property"] -ne "monumenta:custom_data" -or
-        $uuidCase["model"]["path"] -ne "plain.display.Name") {
+        -not ((Is-ComponentNameSelect -Node $uuidCase["model"]) -or (Is-LegacyNameSelect -Node $uuidCase["model"]))) {
         $uuidCase["model"] = New-NameSelect -Fallback $hope["fallback"]
-    }
-
-    $nameSelect = $uuidCase["model"]
-    Add-Match -Select $nameSelect -Name $Name
-
-    $nameCases = @($nameSelect["cases"])
-    for ($i = 0; $i -lt $nameCases.Count; $i++) {
-        if ($nameCases[$i]["when"] -eq $Name) {
-            if ($ExtraConditions.Count -eq 0) {
-                $nameCases[$i]["model"] = Set-BaseFallback -Model $nameCases[$i]["model"] -BaseModel $RuleModel
-            } else {
-                $nameCases[$i]["model"] = Add-ConditionModel -CurrentModel $nameCases[$i]["model"] -Conditions $ExtraConditions -RuleModel $RuleModel
-            }
-            $nameSelect["cases"] = $nameCases
-            return
+    } elseif (Is-LegacyNameSelect -Node $uuidCase["model"]) {
+        $legacySelect = $uuidCase["model"]
+        $uuidCase["model"] = [ordered]@{
+            type = "minecraft:select"
+            property = "minecraft:component"
+            component = "minecraft:custom_name"
+            cases = @()
+            fallback = $legacySelect
         }
     }
 
-    $caseModel = if ($ExtraConditions.Count -eq 0) {
-        $RuleModel
-    } else {
-        Add-ConditionModel -CurrentModel $nameSelect["fallback"] -Conditions $ExtraConditions -RuleModel $RuleModel
-    }
+    $nameSelect = $uuidCase["model"]
+    Add-NameCase -NameSelect $nameSelect -Name $Name -ExtraConditions $ExtraConditions -RuleModel $RuleModel
 
-    $nameCases += [ordered]@{
-        when = $Name
-        model = $caseModel
+    $legacyNameSelect = Get-LegacyNameSelect -Node $nameSelect
+    if ($null -ne $legacyNameSelect) {
+        Add-NameCase -NameSelect $legacyNameSelect -Name $Name -ExtraConditions $ExtraConditions -RuleModel $RuleModel
     }
-    $nameSelect["cases"] = $nameCases
 }
 
 $cache = @{}

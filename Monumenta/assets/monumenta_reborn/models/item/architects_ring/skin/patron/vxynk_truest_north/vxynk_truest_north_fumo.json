@@ -5,7 +5,8 @@
                          64
                      ],
     "textures":  {
-                     "0":  "monumenta_reborn:item/architects_ring/skin/patron/vxynk_truest_north/vxynk_truest_north"
+                     "0":  "monumenta_reborn:item/architects_ring/skin/patron/vxynk_truest_north/vxynk_truest_north",
+                     "particle":  "monumenta_reborn:item/architects_ring/skin/patron/vxynk_truest_north/vxynk_truest_north"
                  },
     "elements":  [
                      {

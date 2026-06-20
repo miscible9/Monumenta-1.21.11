@@ -8,17 +8,8 @@
                                     "when":  "8a350042-ed6a-474b-a4b1-86e6126e0be1",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Worldshaper\u0027s Loom",
-                                                                      "value":  "Worldshaper\u0027s Loom"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Worldshaper\u0027s Loom",
@@ -104,68 +95,77 @@
                                                                                                    "type":  "minecraft:select",
                                                                                                    "property":  "monumenta:custom_data",
                                                                                                    "path":  "display.Lore",
-                                                                                                   "fallback_paths":  [
-                                                                                                                          "plain.display.Lore"
-                                                                                                                      ],
-                                                                                                   "matches":  [
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Wall",
-                                                                                                                       "value":  "Wall"
-                                                                                                                   },
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Stairs",
-                                                                                                                       "value":  "Stairs"
-                                                                                                                   },
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Floor",
-                                                                                                                       "value":  "Floor"
-                                                                                                                   },
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Bridge",
-                                                                                                                       "value":  "Bridge"
-                                                                                                                   }
-                                                                                                               ],
                                                                                                    "cases":  [
                                                                                                                  {
-                                                                                                                     "when":  "Wall",
+                                                                                                                     "when":  "Selected Mode: Bridge",
                                                                                                                      "model":  {
                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_bridge"
                                                                                                                                }
                                                                                                                  },
                                                                                                                  {
-                                                                                                                     "when":  "Stairs",
+                                                                                                                     "when":  "Selected Mode: Floor",
                                                                                                                      "model":  {
                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_floor"
                                                                                                                                }
                                                                                                                  },
                                                                                                                  {
-                                                                                                                     "when":  "Floor",
+                                                                                                                     "when":  "Selected Mode: Stairs",
                                                                                                                      "model":  {
                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_stairs"
                                                                                                                                }
                                                                                                                  },
                                                                                                                  {
-                                                                                                                     "when":  "Bridge",
+                                                                                                                     "when":  "Selected Mode: Wall",
                                                                                                                      "model":  {
                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom_wall"
                                                                                                                                }
                                                                                                                  }
                                                                                                              ],
                                                                                                    "fallback":  {
                                                                                                                     "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
-                                                                                                                }
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/cigaretteafters_worldshapers_loom/cigaretteafters_worldshapers_loom"
+                                                                                                                },
+                                                                                                   "fallback_paths":  [
+                                                                                                                          "plain.display.Lore"
+                                                                                                                      ],
+                                                                                                   "matches":  [
+                                                                                                                   {
+                                                                                                                       "contains":  "Selected Mode: Bridge",
+                                                                                                                       "value":  "Selected Mode: Bridge"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "contains":  "Selected Mode: Floor",
+                                                                                                                       "value":  "Selected Mode: Floor"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "contains":  "Selected Mode: Stairs",
+                                                                                                                       "value":  "Selected Mode: Stairs"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "contains":  "Selected Mode: Wall",
+                                                                                                                       "value":  "Selected Mode: Wall"
+                                                                                                                   }
+                                                                                                               ]
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
                                                                                     "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "plain.display.Name",
+                                                                                    "fallback_paths":  [
+                                                                                                           "display.Name"
+                                                                                                       ],
+                                                                                    "matches":  [
+                                                                                                    {
+                                                                                                        "contains":  "Worldshaper\u0027s Loom",
+                                                                                                        "value":  "Worldshaper\u0027s Loom"
+                                                                                                    }
+                                                                                                ],
                                                                                     "cases":  [
                                                                                                   {
                                                                                                       "when":  "Worldshaper\u0027s Loom",
@@ -232,8 +232,78 @@
                                                                                                   }
                                                                                               ],
                                                                                     "fallback":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:block/loom"
+                                                                                                     "type":  "minecraft:select",
+                                                                                                     "property":  "minecraft:component",
+                                                                                                     "component":  "minecraft:custom_name",
+                                                                                                     "cases":  [
+                                                                                                                   {
+                                                                                                                       "when":  "Worldshaper\u0027s Loom",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:select",
+                                                                                                                                     "property":  "monumenta:custom_data",
+                                                                                                                                     "path":  "display.Lore",
+                                                                                                                                     "fallback_paths":  [
+                                                                                                                                                            "plain.display.Lore"
+                                                                                                                                                        ],
+                                                                                                                                     "matches":  [
+                                                                                                                                                     {
+                                                                                                                                                         "contains":  "Selected Mode: Wall",
+                                                                                                                                                         "value":  "Wall"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "contains":  "Selected Mode: Stairs",
+                                                                                                                                                         "value":  "Stairs"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "contains":  "Selected Mode: Floor",
+                                                                                                                                                         "value":  "Floor"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "contains":  "Selected Mode: Bridge",
+                                                                                                                                                         "value":  "Bridge"
+                                                                                                                                                     }
+                                                                                                                                                 ],
+                                                                                                                                     "cases":  [
+                                                                                                                                                   {
+                                                                                                                                                       "when":  "Wall",
+                                                                                                                                                       "model":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
+                                                                                                                                                                 }
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "when":  "Stairs",
+                                                                                                                                                       "model":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
+                                                                                                                                                                 }
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "when":  "Floor",
+                                                                                                                                                       "model":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
+                                                                                                                                                                 }
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "when":  "Bridge",
+                                                                                                                                                       "model":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
+                                                                                                                                                                 }
+                                                                                                                                                   }
+                                                                                                                                               ],
+                                                                                                                                     "fallback":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
+                                                                                                                                                  }
+                                                                                                                                 }
+                                                                                                                   }
+                                                                                                               ],
+                                                                                                     "fallback":  {
+                                                                                                                      "type":  "minecraft:model",
+                                                                                                                      "model":  "minecraft:block/loom"
+                                                                                                                  }
                                                                                                  }
                                                                                 }
                                                                }
@@ -243,17 +313,8 @@
                                     "when":  "dcb82b45-d5dd-4bf2-a7d4-4036a656eef3",
                                     "model":  {
                                                   "type":  "minecraft:select",
-                                                  "property":  "monumenta:custom_data",
-                                                  "path":  "plain.display.Name",
-                                                  "fallback_paths":  [
-                                                                         "display.Name"
-                                                                     ],
-                                                  "matches":  [
-                                                                  {
-                                                                      "contains":  "Worldshaper\u0027s Loom",
-                                                                      "value":  "Worldshaper\u0027s Loom"
-                                                                  }
-                                                              ],
+                                                  "property":  "minecraft:component",
+                                                  "component":  "minecraft:custom_name",
                                                   "cases":  [
                                                                 {
                                                                     "when":  "Worldshaper\u0027s Loom",
@@ -339,68 +400,77 @@
                                                                                                    "type":  "minecraft:select",
                                                                                                    "property":  "monumenta:custom_data",
                                                                                                    "path":  "display.Lore",
-                                                                                                   "fallback_paths":  [
-                                                                                                                          "plain.display.Lore"
-                                                                                                                      ],
-                                                                                                   "matches":  [
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Wall",
-                                                                                                                       "value":  "Wall"
-                                                                                                                   },
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Stairs",
-                                                                                                                       "value":  "Stairs"
-                                                                                                                   },
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Floor",
-                                                                                                                       "value":  "Floor"
-                                                                                                                   },
-                                                                                                                   {
-                                                                                                                       "contains":  "Selected Mode: Bridge",
-                                                                                                                       "value":  "Bridge"
-                                                                                                                   }
-                                                                                                               ],
                                                                                                    "cases":  [
                                                                                                                  {
-                                                                                                                     "when":  "Wall",
+                                                                                                                     "when":  "Selected Mode: Bridge",
                                                                                                                      "model":  {
                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_bridge"
                                                                                                                                }
                                                                                                                  },
                                                                                                                  {
-                                                                                                                     "when":  "Stairs",
+                                                                                                                     "when":  "Selected Mode: Floor",
                                                                                                                      "model":  {
                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_floor"
                                                                                                                                }
                                                                                                                  },
                                                                                                                  {
-                                                                                                                     "when":  "Floor",
+                                                                                                                     "when":  "Selected Mode: Stairs",
                                                                                                                      "model":  {
                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_stairs"
                                                                                                                                }
                                                                                                                  },
                                                                                                                  {
-                                                                                                                     "when":  "Bridge",
+                                                                                                                     "when":  "Selected Mode: Wall",
                                                                                                                      "model":  {
                                                                                                                                    "type":  "minecraft:model",
-                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
+                                                                                                                                   "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom_wall"
                                                                                                                                }
                                                                                                                  }
                                                                                                              ],
                                                                                                    "fallback":  {
                                                                                                                     "type":  "minecraft:model",
-                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
-                                                                                                                }
+                                                                                                                    "model":  "monumenta_reborn:item/architects_ring/skin/patron/treatsfordays_worldshapers_loom/treatsfordays_worldshapers_loom"
+                                                                                                                },
+                                                                                                   "fallback_paths":  [
+                                                                                                                          "plain.display.Lore"
+                                                                                                                      ],
+                                                                                                   "matches":  [
+                                                                                                                   {
+                                                                                                                       "contains":  "Selected Mode: Bridge",
+                                                                                                                       "value":  "Selected Mode: Bridge"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "contains":  "Selected Mode: Floor",
+                                                                                                                       "value":  "Selected Mode: Floor"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "contains":  "Selected Mode: Stairs",
+                                                                                                                       "value":  "Selected Mode: Stairs"
+                                                                                                                   },
+                                                                                                                   {
+                                                                                                                       "contains":  "Selected Mode: Wall",
+                                                                                                                       "value":  "Selected Mode: Wall"
+                                                                                                                   }
+                                                                                                               ]
                                                                                                }
                                                                                  }
                                                                              ],
                                                                    "fallback":  {
                                                                                     "type":  "minecraft:select",
-                                                                                    "property":  "minecraft:component",
-                                                                                    "component":  "minecraft:custom_name",
+                                                                                    "property":  "monumenta:custom_data",
+                                                                                    "path":  "plain.display.Name",
+                                                                                    "fallback_paths":  [
+                                                                                                           "display.Name"
+                                                                                                       ],
+                                                                                    "matches":  [
+                                                                                                    {
+                                                                                                        "contains":  "Worldshaper\u0027s Loom",
+                                                                                                        "value":  "Worldshaper\u0027s Loom"
+                                                                                                    }
+                                                                                                ],
                                                                                     "cases":  [
                                                                                                   {
                                                                                                       "when":  "Worldshaper\u0027s Loom",
@@ -467,8 +537,78 @@
                                                                                                   }
                                                                                               ],
                                                                                     "fallback":  {
-                                                                                                     "type":  "minecraft:model",
-                                                                                                     "model":  "minecraft:block/loom"
+                                                                                                     "type":  "minecraft:select",
+                                                                                                     "property":  "minecraft:component",
+                                                                                                     "component":  "minecraft:custom_name",
+                                                                                                     "cases":  [
+                                                                                                                   {
+                                                                                                                       "when":  "Worldshaper\u0027s Loom",
+                                                                                                                       "model":  {
+                                                                                                                                     "type":  "minecraft:select",
+                                                                                                                                     "property":  "monumenta:custom_data",
+                                                                                                                                     "path":  "display.Lore",
+                                                                                                                                     "fallback_paths":  [
+                                                                                                                                                            "plain.display.Lore"
+                                                                                                                                                        ],
+                                                                                                                                     "matches":  [
+                                                                                                                                                     {
+                                                                                                                                                         "contains":  "Selected Mode: Wall",
+                                                                                                                                                         "value":  "Wall"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "contains":  "Selected Mode: Stairs",
+                                                                                                                                                         "value":  "Stairs"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "contains":  "Selected Mode: Floor",
+                                                                                                                                                         "value":  "Floor"
+                                                                                                                                                     },
+                                                                                                                                                     {
+                                                                                                                                                         "contains":  "Selected Mode: Bridge",
+                                                                                                                                                         "value":  "Bridge"
+                                                                                                                                                     }
+                                                                                                                                                 ],
+                                                                                                                                     "cases":  [
+                                                                                                                                                   {
+                                                                                                                                                       "when":  "Wall",
+                                                                                                                                                       "model":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_wall"
+                                                                                                                                                                 }
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "when":  "Stairs",
+                                                                                                                                                       "model":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_stairs"
+                                                                                                                                                                 }
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "when":  "Floor",
+                                                                                                                                                       "model":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_floor"
+                                                                                                                                                                 }
+                                                                                                                                                   },
+                                                                                                                                                   {
+                                                                                                                                                       "when":  "Bridge",
+                                                                                                                                                       "model":  {
+                                                                                                                                                                     "type":  "minecraft:model",
+                                                                                                                                                                     "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray_bridge"
+                                                                                                                                                                 }
+                                                                                                                                                   }
+                                                                                                                                               ],
+                                                                                                                                     "fallback":  {
+                                                                                                                                                      "type":  "minecraft:model",
+                                                                                                                                                      "model":  "monumenta_reborn:item/architects_ring/epic/worldshapers_loom/light_gray/worldshapers_loom_light_gray"
+                                                                                                                                                  }
+                                                                                                                                 }
+                                                                                                                   }
+                                                                                                               ],
+                                                                                                     "fallback":  {
+                                                                                                                      "type":  "minecraft:model",
+                                                                                                                      "model":  "minecraft:block/loom"
+                                                                                                                  }
                                                                                                  }
                                                                                 }
                                                                }
